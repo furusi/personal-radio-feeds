@@ -8,7 +8,7 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/kamamiku.xml" rel="self" type="application/rss+xml"/>
     <description>かまどとみくのしんのかまみく（前身のかまってみくのしん、ながみくを含む）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:44:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:45:17 +0000</lastBuildDate>
     <itunes:author>かまど / みくのしん</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
@@ -304,7 +304,7 @@
       <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
-      <title>【15】かまみく「怪奇！怒れるストーム叉焼！」</title>
+      <title>【15】かまみく「怪奇！怒れるストーム叉焼！」 （その1）</title>
       <link>https://omocoro.jp/radio/580446/</link>
       <guid isPermaLink="false">omocoro-radio-580446</guid>
       <pubDate>Thu, 09 Jul 2026 15:00:37 +0000</pubDate>
@@ -1547,7 +1547,7 @@
       <enclosure url="https://omocoro.heteml.net/radio/kamamicu/nm8_08_saigosaigo/nm8_08_saigosaigo.mp3" length="0" type="audio/mpeg"/>
     </item>
     <item>
-      <title>【01】かまみく「かまどが育休から復帰しました！」</title>
+      <title>【01】かまみく「かまどが育休から復帰しました！」 （その1）</title>
       <link>https://omocoro.jp/radio/433730/</link>
       <guid isPermaLink="false">omocoro-radio-433730</guid>
       <pubDate>Thu, 11 Jan 2024 15:00:10 +0000</pubDate>

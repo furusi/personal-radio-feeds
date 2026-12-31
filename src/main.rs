@@ -655,6 +655,7 @@ fn parse_post_parts(post: &Post) -> Vec<Episode> {
             ep.part = part;
             ep.mp3 = Some(mp3);
             ep.title = format!("{}{}", base.title, part_suffix(&anchor, part, total));
+            let _ = anchor;
             ep
         })
         .collect()
@@ -965,6 +966,17 @@ fn sync_missing_parts(episodes: &mut Vec<Episode>, post: &Post) -> usize {
             let header_image = marker.header_image.clone();
             *marker = parts[0].clone();
             marker.header_image = header_image;
+        }
+    }
+    // 既存の part1 に接尾辞が無ければ付ける（分割表記の統一）
+    if parts.len() > 1 {
+        for ep in episodes
+            .iter_mut()
+            .filter(|e| e.id == post.id && e.part == 1)
+        {
+            if ep.title == parts[0].title.replace(&part_suffix("", 1, parts.len()), "") {
+                ep.title = parts[0].title.clone();
+            }
         }
     }
     let mut added = 0;
