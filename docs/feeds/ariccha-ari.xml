@@ -8,7 +8,7 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/ariccha-ari.xml" rel="self" type="application/rss+xml"/>
     <description>原宿と室木おすしのありっちゃありシリーズ（アワー／スパーク／スパーク・梵／スパークYEAH！）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:44:40 +0000</lastBuildDate>
     <itunes:author>原宿 / 室木おすし</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
@@ -269,6 +269,7 @@
 公式記事ページ: https://omocoro.jp/radio/583769/</description>
       <enclosure url="https://omocoro.heteml.net/radio/ariyeah/042/yeah042.mp3" length="101689507" type="audio/mpeg"/>
       <itunes:duration>0:52:57</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/07/17850732717ajhf-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！041「ガス人間とパーフィニー」</title>
@@ -398,7 +399,9 @@
       <pubDate>Sun, 03 May 2026 15:00:06 +0000</pubDate>
       <description>オールナイトニッポンの違法アップロードにはお気をつけください。 24:15～　メールコーナー「あの事件」を読んでいます。       ↓室木おすし「たまに取り出せる褒め」発売中！！！ &amp;nb […]
 公式記事ページ: https://omocoro.jp/radio/572021/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/030/yeah030.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/030/yeah030.mp3" length="95833683" type="audio/mpeg"/>
+      <itunes:duration>0:49:54</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/05/177773086239z1x-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！029「しりとりをしたくない親が子どもとやるゲーム」</title>
@@ -407,7 +410,9 @@
       <pubDate>Sun, 26 Apr 2026 15:00:27 +0000</pubDate>
       <description>子どもとのしりとりに限界がきた方、無理はしないでください。 20:48～　メールコーナー「いる人」を読んでいます。       ↓室木おすし「たまに取り出せる褒め」発売中！！！   […]
 公式記事ページ: https://omocoro.jp/radio/570944/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/029/yeah029.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/029/yeah029.mp3" length="47462174" type="audio/mpeg"/>
+      <itunes:duration>0:49:33</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/04/17772095328hy78-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！028「いち早くモナキをチェックした男」</title>
@@ -416,7 +421,9 @@
       <pubDate>Sun, 19 Apr 2026 15:00:13 +0000</pubDate>
       <description>突発的にビデオポッドキャストを試してみた回。モナキがなんか今、すごいらしい。 そして4/20（月）原宿がキタニタツヤさんのオールナイトニッポンに出るのでよろしくお願いします！ https://www.allnightni […]
 公式記事ページ: https://omocoro.jp/radio/569610/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/028/028yeah.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/028/028yeah.mp3" length="45857020" type="audio/mpeg"/>
+      <itunes:duration>0:51:27</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/04/17763975054ym0p-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！027「テ。　～手応えの持つ問題について～」</title>
@@ -425,7 +432,9 @@
       <pubDate>Sun, 12 Apr 2026 15:00:33 +0000</pubDate>
       <description>手応えがあるもないも、些末なことなのかもしれない。 「今じゃない企画室」の鳥羽和久さん回、面白かったので聞いてね！     23:44～　メールコーナー「いる人」を読んでいます。   &amp;nb […]
 公式記事ページ: https://omocoro.jp/radio/568996/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/027/yeah027.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/027/yeah027.mp3" length="92089683" type="audio/mpeg"/>
+      <itunes:duration>0:47:57</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/04/17759886766fsrr-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！026「絶海の孤島:ありっちゃカルチャーアイランド」</title>
@@ -434,7 +443,9 @@
       <pubDate>Sat, 04 Apr 2026 15:00:07 +0000</pubDate>
       <description>おすしには、ヘイルメアリーも届かない。 4/10公開の長久允さんの映画「炎上」の感想などお話しています！   34:36～　メールコーナー「あの事件」を読んでいます。        […]
 公式記事ページ: https://omocoro.jp/radio/568245/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/026/yeah026.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/026/yeah026.mp3" length="98113082" type="audio/mpeg"/>
+      <itunes:duration>0:51:06</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/04/17753952119irc4-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！025「子育ての光と影をお話します」</title>
@@ -443,7 +454,9 @@
       <pubDate>Sun, 29 Mar 2026 15:00:46 +0000</pubDate>
       <description>子育てにとって鬼門のもの、スマホとスキー。   ■室木おすしのクライシスチャンネル   ↓室木おすし「たまに取り出せる褒め」発売中！！！     ※ラジオ音声版ダウンロードはこちら […]
 公式記事ページ: https://omocoro.jp/radio/567792/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/025/yeah025.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/025/yeah025.mp3" length="87212707" type="audio/mpeg"/>
+      <itunes:duration>0:45:25</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/03/17747887698gwen-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！024「恐怖！野球を見ないのにNetflixの独占にだけ文句を言う男！」</title>
@@ -452,7 +465,9 @@
       <pubDate>Sun, 22 Mar 2026 15:00:05 +0000</pubDate>
       <description>WBCのNetflix独占配信に「ウッ」となったけど、これはこれで公平になっている部分もあるのだと今は思っています！ 19:10～　メールコーナー「いる人」を読んでいます。   ■室木おすしのクライシスチャンネ […]
 公式記事ページ: https://omocoro.jp/radio/566997/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/024/yeah024.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/024/yeah024.mp3" length="90704979" type="audio/mpeg"/>
+      <itunes:duration>0:47:14</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/03/1774180193botpd-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！023「君はもうクライシスチャンネルを目撃したか」</title>
@@ -461,7 +476,9 @@
       <pubDate>Sun, 15 Mar 2026 15:00:55 +0000</pubDate>
       <description>室木おすしのクライシスチャンネル、出足快調！ これで三人娘の学費も賄いたいので、応援よろしくお願いいたします！     ↓室木おすし「たまに取り出せる褒め」発売中！！！     ※ […]
 公式記事ページ: https://omocoro.jp/radio/566160/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/023/yeah023.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/023/yeah023.mp3" length="95882067" type="audio/mpeg"/>
+      <itunes:duration>0:49:56</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/03/177362675429lc7-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！022「競馬、いる人、コスタノヴァ」</title>
@@ -470,7 +487,9 @@
       <pubDate>Sun, 08 Mar 2026 16:20:55 +0000</pubDate>
       <description>投稿コーナー「いる人」を味わう合間に、競馬のG1・フェブラリーステークスを観戦としゃれこみます。   ↓室木おすしクライシスチャンネルが開設開設ゥ！   ↓室木おすし「たまに取り出せる褒め」発売中！！ […]
 公式記事ページ: https://omocoro.jp/radio/564837/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/022/yeah022.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/022/yeah022.mp3" length="112581283" type="audio/mpeg"/>
+      <itunes:duration>0:58:38</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/03/177298652414di2-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！021「オモコロ編集長を引退した男からの提言『音を出せ、素直な音を』」</title>
@@ -479,7 +498,9 @@
       <pubDate>Sun, 01 Mar 2026 15:00:46 +0000</pubDate>
       <description>原宿が14年間務めたオモコロ編集長を退任！ その時、歴史が動いた……。 歴史の証人として、新オモコロ編集部をよろしくお願いいたします！   ↓室木おすしクライシスチャンネルが開設開設ゥ！   ↓室木お […]
 公式記事ページ: https://omocoro.jp/radio/563500/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/021/yeah021.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/021/yeah021.mp3" length="82752931" type="audio/mpeg"/>
+      <itunes:duration>0:43:06</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/03/17723714109m2ax-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！020「ひーこらひーこらばひんばひん」</title>
@@ -488,7 +509,9 @@
       <pubDate>Sun, 22 Feb 2026 15:00:04 +0000</pubDate>
       <description>45歳からの加速度的な老いにおびえるものたちのラジオをお届けします。 10:51～　メールコーナー「いる人」を読んでいます。     ↓室木おすし「たまに取り出せる褒め」発売中！！！   &amp; […]
 公式記事ページ: https://omocoro.jp/radio/562186/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/020/yeah020.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/020/yeah020.mp3" length="90941523" type="audio/mpeg"/>
+      <itunes:duration>0:47:21</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/02/1771761131cscie-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！019「人生で初めて被害届を出すに至った経緯」</title>
@@ -497,7 +520,9 @@
       <pubDate>Sun, 15 Feb 2026 15:00:28 +0000</pubDate>
       <description>交番で被害届を出すというプロセスについて。いつか自分も出す日が来るかも……リュック返してっ！   ↓室木おすし「たまに取り出せる褒め」発売中！！！     ※ラジオ音声版ダウンロードはこちら […]
 公式記事ページ: https://omocoro.jp/radio/561166/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/019/yeah019.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/019/yeah019.mp3" length="99378595" type="audio/mpeg"/>
+      <itunes:duration>0:51:45</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/02/1771160196cx553-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！018「野暮用を片付けよう」</title>
@@ -506,7 +531,9 @@
       <pubDate>Sun, 08 Feb 2026 15:00:27 +0000</pubDate>
       <description>本当は車載動画をお届けする予定だったのですが、音声のみになってしまいました…。 最後だけちょっと動画になります！   ↓野暮用を果たされたオオノマサフミさんの所属するネジフセルズはこちらから。 https:// […]
 公式記事ページ: https://omocoro.jp/radio/559751/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/018/yeah018.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/018/yeah018.mp3" length="64830914" type="audio/mpeg"/>
+      <itunes:duration>0:33:45</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/02/1770539153co3cj-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！017「ベストベジタブル2026」</title>
@@ -515,7 +542,9 @@
       <pubDate>Sun, 01 Feb 2026 15:00:48 +0000</pubDate>
       <description>8年ぶり！満を持して、あのベストベジタブルが帰ってきた！   ↓以前のランキングはこちら。   原宿　ベストベジタブル2018 1位　セロリ 2位　ほうれん草 3位　白菜 4位　スナップエンドウ 5位 […]
 公式記事ページ: https://omocoro.jp/radio/559080/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/017/yeah017.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/017/yeah017.mp3" length="110173619" type="audio/mpeg"/>
+      <itunes:duration>0:57:22</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/02/176995731488woa-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！016「トップYouTuberからのトリクルダウンを期待する男たち」</title>
@@ -524,7 +553,9 @@
       <pubDate>Sun, 25 Jan 2026 15:00:18 +0000</pubDate>
       <description>年明け一発目の爆笑問題カーボーイが良かった話。 そして、室木おすしがついにアトリエ物件契約！？ 20:03～　メールコーナー「いる人」を読んでいます。     ↓室木おすし「たまに取り出せる褒め」発売 […]
 公式記事ページ: https://omocoro.jp/radio/557960/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/016/yeah016.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/016/yeah016.mp3" length="94151763" type="audio/mpeg"/>
+      <itunes:duration>0:49:02</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/01/17693268407psux-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！015「こちら室木前、おすし新事務所」</title>
@@ -533,7 +564,9 @@
       <pubDate>Sun, 18 Jan 2026 15:00:31 +0000</pubDate>
       <description>年明け一発目の爆笑問題カーボーイが良かった話。 そして、室木おすしがついにアトリエ物件契約！？ 20:03～　メールコーナー「いる人」を読んでいます。     ↓室木おすし「たまに取り出せる褒め」発売 […]
 公式記事ページ: https://omocoro.jp/radio/557020/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/015/yeah015.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/015/yeah015.mp3" length="103445331" type="audio/mpeg"/>
+      <itunes:duration>0:53:52</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/01/17687435982g0ss-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！014「歌人に短歌がハマりまくった男」</title>
@@ -542,7 +575,9 @@
       <pubDate>Sun, 11 Jan 2026 16:26:02 +0000</pubDate>
       <description>ありスパ10周年を迎える2026年、最初の通常回をお届け。 室木おすしがオモコロチャンネルに出た話、M-1の話、憂惧句会の話など。     32:43～　メールコーナー「いる人」を読んでいます。 &amp;n […]
 公式記事ページ: https://omocoro.jp/radio/556384/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/014/yeah014.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/014/yeah014.mp3" length="113429331" type="audio/mpeg"/>
+      <itunes:duration>0:59:04</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/01/1768148340e3pxv-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！013「2026年の大相撲は “三強” の関係性に注目すれば面白い！」</title>
@@ -551,7 +586,9 @@
       <pubDate>Sun, 04 Jan 2026 15:00:15 +0000</pubDate>
       <description>1月11日から始まる大相撲1月場所に向けて、相撲好きイラストレーター・オゼキイサムさんをお呼びして、注目して見るべきポイントを聞きました！ これを聞けば、2026年の大相撲がめちゃんこ面白くなること請け合い！ &amp;nbsp […]
 公式記事ページ: https://omocoro.jp/radio/555610/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/013/yeah013.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/013/yeah013.mp3" length="110881699" type="audio/mpeg"/>
+      <itunes:duration>0:57:45</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/01/17675278528ylil-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！012「年末最後に特別回をやると言ったな、あれは嘘だ」</title>
@@ -560,7 +597,9 @@
       <pubDate>Sun, 21 Dec 2025 15:00:49 +0000</pubDate>
       <description>編集する時間がなかったので、特別回は来年やります！他、2026年にやりたいことなど。 23:21～　メールコーナー「あの事件」読んでいます。     ↓室木おすし「たまに取り出せる褒め」発売中！！！  […]
 公式記事ページ: https://omocoro.jp/radio/552988/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/012/yeah012.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/012/yeah012.mp3" length="106452051" type="audio/mpeg"/>
+      <itunes:duration>0:55:26</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/12/17661023654igcq-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！011「ル・レクチェ&amp;秋王を食べた子供たちと、絵を買った男」</title>
@@ -569,7 +608,9 @@
       <pubDate>Sun, 14 Dec 2025 15:00:20 +0000</pubDate>
       <description>原宿がおすし家に送ったル・レクチェという洋梨、そして秋王という柿をおすしの娘たちが食べたようです。果たしてリアクションは…。 あと原宿が初めて絵画を買ったという話を。 31:15～　メールコーナー「あの事件」読んでいます […]
 公式記事ページ: https://omocoro.jp/radio/552131/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/011/yeah011.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/011/yeah011.mp3" length="113150547" type="audio/mpeg"/>
+      <itunes:duration>0:58:55</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/12/1765717142eg9zm-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！010「忘れられない人生の“あの事件”/大雪の無人駅で」</title>
@@ -578,7 +619,9 @@
       <pubDate>Sun, 07 Dec 2025 15:00:18 +0000</pubDate>
       <description>冒頭、「無害な死者」というドキュメンタリーの完全ネタバレありますのでお気をつけください。 https://video.unext.jp/title/SID0160682   23:45～　メールコーナー「あの事 […]
 公式記事ページ: https://omocoro.jp/radio/550271/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/010/yeah010.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/010/yeah010.mp3" length="106575750" type="audio/mpeg"/>
+      <itunes:duration>0:55:30</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/12/176511488322gc4-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！009「言うことなし！室木おすしの贅沢ゴルフ三昧ゴルフ旅行in沖縄」</title>
@@ -587,7 +630,9 @@
       <pubDate>Sun, 30 Nov 2025 15:00:11 +0000</pubDate>
       <description>室木おすしが雑誌社の金で、沖縄にゴルフ旅行に行ってきました！許せません！ 32:20～　メールコーナー「いる人」読んでいます。     ↓室木おすし「たまに取り出せる褒め」発売中！！！    […]
 公式記事ページ: https://omocoro.jp/radio/547854/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/009/yeah009.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/009/yeah009.mp3" length="115078712" type="audio/mpeg"/>
+      <itunes:duration>0:59:56</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/11/17642532673vt0n-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！008「とりとめなきトレードオフの話」</title>
@@ -596,7 +641,9 @@
       <pubDate>Sun, 23 Nov 2025 15:00:55 +0000</pubDate>
       <description>とりとめなき話をしてしまいました。       ↓室木おすし「たまに取り出せる褒め」発売中！！！     ※ラジオ音声版ダウンロードはこちらから   &amp;nbsp […]
 公式記事ページ: https://omocoro.jp/radio/547276/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/008/yeah008.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/008/yeah008.mp3" length="115046771" type="audio/mpeg"/>
+      <itunes:duration>0:59:55</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/11/17638800215z8w0-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！007「今日から始めるファーストセンキュー文化」</title>
@@ -605,7 +652,9 @@
       <pubDate>Sun, 16 Nov 2025 15:19:01 +0000</pubDate>
       <description>シャワーヘッドっていいよね。 18:01～　メールコーナー「あの事件」を読んでいます。   ↓室木おすし「たまに取り出せる褒め」発売中！！！     ※ラジオ音声版ダウンロードはこちらから  […]
 公式記事ページ: https://omocoro.jp/radio/546316/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/007/yeah007.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/007/yeah007.mp3" length="88595146" type="audio/mpeg"/>
+      <itunes:duration>0:46:08</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/11/17633063135sauu-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！006「能で絶対聞きたくない音」</title>
@@ -614,7 +663,9 @@
       <pubDate>Sun, 09 Nov 2025 15:00:06 +0000</pubDate>
       <description>室木おすしが「能」を初体験！上演中、とんでもない音が鳴ってしまいました…… 16:40～　メールコーナー「いる人」を読んでいます。   ↓室木おすし「たまに取り出せる褒め」発売中！！！   &amp;nbsp […]
 公式記事ページ: https://omocoro.jp/radio/545041/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/006/yeah006.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/006/yeah006.mp3" length="75651786" type="audio/mpeg"/>
+      <itunes:duration>0:39:24</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/11/17626503012wfsk-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！005「安すぎると思ったら。診療報酬の不正請求にお気をつけください」</title>
@@ -623,7 +674,9 @@
       <pubDate>Sun, 02 Nov 2025 15:00:40 +0000</pubDate>
       <description>おすしが通っていた安すぎる接骨院。「やってない？」と思ったら……。 22:26～　メールコーナー「あの事件」を読んでいます。   ↓室木おすし「たまに取り出せる褒め」発売中！！！     ※ […]
 公式記事ページ: https://omocoro.jp/radio/544538/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/005/005yeah.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/005/005yeah.mp3" length="96268876" type="audio/mpeg"/>
+      <itunes:duration>0:50:08</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/11/17620887164mbmr-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！004「いる人スペシャルのYEAH！」</title>
@@ -632,7 +685,9 @@
       <pubDate>Sun, 26 Oct 2025 15:00:23 +0000</pubDate>
       <description>本日は長年続いている名物企画、「いる人」を集中して読ませていただきます。いろ！   ↓室木おすし「たまに取り出せる褒め」発売中！！！     ※ラジオ音声版ダウンロードはこちらから &amp;nbs […]
 公式記事ページ: https://omocoro.jp/radio/543607/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/004/yeah004.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/004/yeah004.mp3" length="71378395" type="audio/mpeg"/>
+      <itunes:duration>0:37:10</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/10/17614864493qv6u-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！003「この整体、大丈夫なんですか？」</title>
@@ -641,7 +696,9 @@
       <pubDate>Sun, 19 Oct 2025 15:00:26 +0000</pubDate>
       <description>室木おすしが行ったとある整体、これって大丈夫なんでしょうか？なんか「やってる」感じがしてます。確証はないのですが……   ↓室木おすし「たまに取り出せる褒め」発売中！！！     ※ラジオ音 […]
 公式記事ページ: https://omocoro.jp/radio/542655/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/003/yeah003.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/003/yeah003.mp3" length="100939152" type="audio/mpeg"/>
+      <itunes:duration>0:52:34</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/10/17608797171qlpw-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！002「車で話す生活、炎上、宇宙の話」</title>
@@ -650,7 +707,9 @@
       <pubDate>Sun, 12 Oct 2025 15:00:15 +0000</pubDate>
       <description>都内から茨城県水戸まで、原宿がおすしを乗せて車を運転する機会があったので、2時間ほどの道行きで話したことを1時間10分に編集してお届けします！   ↓室木おすし「たまに取り出せる褒め」発売中！！！   […]
 公式記事ページ: https://omocoro.jp/radio/541407/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/002/yeah002.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/002/yeah002.mp3" length="138033866" type="audio/mpeg"/>
+      <itunes:duration>1:11:53</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/10/1760284572d7dj7-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパークYEAH！001「イェイは誰にもやってくる」</title>
@@ -659,7 +718,9 @@
       <pubDate>Sun, 05 Oct 2025 15:00:08 +0000</pubDate>
       <description>本日から「ありっちゃありスパークYeah！」が始まります！ 最初なので少しわかりきったことを話しておりますが、末永くお付き合いください！ 35:28～　メールコーナー「いる人」読んでいます。   ↓室木おすし「 […]
 公式記事ページ: https://omocoro.jp/radio/540151/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/001/yeah001.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/ariyeah/001/yeah001.mp3" length="105683825" type="audio/mpeg"/>
+      <itunes:duration>0:55:02</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/10/1759670887anjb1-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパーク・梵134「さらば梵、くるぜYeah」</title>
@@ -668,7 +729,9 @@
       <pubDate>Sun, 28 Sep 2025 15:24:15 +0000</pubDate>
       <description>ありっちゃありスパーク梵、これにて最終回！ 来週からは新シリーズ「ありっちゃありスパークYeah！」としてお送りいたします！梵よ、ありがとう！       「オープニングテーマAmenohi […]
 公式記事ページ: https://omocoro.jp/radio/538545/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/aribon/134/bon134.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/aribon/134/bon134.mp3" length="97845242" type="audio/mpeg"/>
+      <itunes:duration>0:50:57</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/09/17590730103jnt6-1120x630.jpg"/>
     </item>
     <item>
       <title>ありっちゃありスパーク・梵133「リニューアルしようと思うんだ」</title>
