@@ -8,13 +8,13 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/radio-kgb.xml" rel="self" type="application/rss+xml"/>
     <description>加藤とギャラクシーのラジオKGB（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
     <itunes:author>加藤 / ギャラクシー</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://furusi.github.io/personal-radio-feeds/feeds/radio-kgb.png"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     <image>
-      <url>https://furusi.github.io/personal-radio-feeds/feeds/radio-kgb.png</url>
+      <url>https://omocoro.jp/assets/uploads/cov_kgb.jpg</url>
       <title>加藤・ギャラクシーのラジオKGB</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
@@ -26,6 +26,7 @@
       <description>第56回「今度こそケーキを食べたい中年の末路」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/134335/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/056/056.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 055「44歳の男性が初めてウィスキーを飲むやつ」</title>
@@ -35,6 +36,7 @@
       <description>第55回「44歳の男性が初めてウィスキーを飲むやつ」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/133706/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/055/055.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 054「男の肉巻き対決」</title>
@@ -44,6 +46,7 @@
       <description>第54回「男の肉巻き対決」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/133428/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/054/054.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 053「カルディでジャケ買いする」</title>
@@ -53,6 +56,7 @@
       <description>第53回「カルディでジャケ買いする」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/132957/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/053/053.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 052「編集者が選ぶ『るろうに剣心』で一番ライターとして雇いたいキャラ」</title>
@@ -62,6 +66,7 @@
       <description>第52回「編集者が選ぶ『るろうに剣心』で一番ライターとして雇いたいキャラ」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！   […]
 公式記事ページ: https://omocoro.jp/radio/132397/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/052/052.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 051「最近Amazonで買ったものを見合う会」</title>
@@ -71,6 +76,7 @@
       <description>第51回「最近Amazonで買ったものを見合う会」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/131587/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/051/051.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 050「人のサイゼリヤセレクトをけなすな」</title>
@@ -80,6 +86,7 @@
       <description>第50回「人のサイゼリヤセレクトをけなすな」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/131114/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/050/050.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 049「交通事故にあったギャラクシー氏の会見」</title>
@@ -89,6 +96,7 @@
       <description>第49回「交通事故にあったギャラクシー氏の会見」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/129923/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/049/049.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 048「それぞれの最悪な正月」</title>
@@ -98,6 +106,7 @@
       <description>第48回「それぞれの最悪な正月」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/129922/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/048/048.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 047「最後の運試し」</title>
@@ -107,6 +116,7 @@
       <description>第47回「最後の運試し」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/128997/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/047/047.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 046「すごいガンプラが届いた！」</title>
@@ -116,6 +126,7 @@
       <description>第46回「すごいガンプラが届いた！」 ※ダウンロードはこちらから   2体並んですごい     加藤のジム・クゥエル。マジですごい     ギャラクシーのゲルググ。 […]
 公式記事ページ: https://omocoro.jp/radio/127816/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/046/046.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 045「スター・ウォーズ／最後のジェダイを見た人」</title>
@@ -125,6 +136,7 @@
       <description>第45回「スター・ウォーズ／最後のジェダイを見た人」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/127799/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/045/045.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 044「やってる？ どうぶつの森」</title>
@@ -134,6 +146,7 @@
       <description>第44回「やってる？ どうぶつの森」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/127189/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/044/044.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 043「ケーキを買いに行く」</title>
@@ -143,6 +156,7 @@
       <description>第43回「ケーキを買いに行く」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/126011/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/043/043.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 042「好きなゲームシステム」</title>
@@ -152,6 +166,7 @@
       <description>第42回「好きなゲームシステム」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/125707/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/042/042.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 041「チャイナと茂木」</title>
@@ -161,6 +176,7 @@
       <description>第41回「チャイナと茂木」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/125100/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/041/041.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 040「男の焼きそば対決」</title>
@@ -170,6 +186,7 @@
       <description>第40回「男の焼きそば対決」 ※ダウンロードはこちらから     ギャラクシーの作った「いか明太焼きそば」   加藤の作った「あんかけかた焼きそば」   残った具材で加藤が適当に […]
 公式記事ページ: https://omocoro.jp/radio/124089/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/040/040.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 039「理想の出身地とストレス社会」</title>
@@ -179,6 +196,7 @@
       <description>第39回「理想の出身地とストレス社会」 ※ダウンロードはこちらから       ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/124009/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/039/039.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 038「【関西・名古屋】お互いのご当地袋麺を食べ合おう」</title>
@@ -188,6 +206,7 @@
       <description>第38回「【関西・名古屋】お互いのご当地袋麺を食べ合おう」 ※ダウンロードはこちらから     ギャラクシーの地元袋麺「好きやねん」        ギャラクシーの地元袋麺「エース […]
 公式記事ページ: https://omocoro.jp/radio/123567/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/038/038.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 037「関西人のお好み焼きはやっぱり美味いのか!? オリジナルお好み焼き対決」</title>
@@ -197,6 +216,7 @@
       <description>第37回「関西人のお好み焼きはやっぱり美味いのか!? オリジナルお好み焼き対決」 ※ダウンロードはこちらから     ギャラクシーの焼いた「明太モチお好み焼き」     加藤の焼いた「豚かっぱ […]
 公式記事ページ: https://omocoro.jp/radio/122644/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/037/037.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 036「お便りを読む回」</title>
@@ -206,6 +226,7 @@
       <description>第36回「お便りを読む回」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/122635/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/036/036.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 035「ギャラクシーの母ラジオ」</title>
@@ -215,6 +236,7 @@
       <description>※先日行われたイベント「わっしょい！ オモコロ！ ラジオ祭！」の罰ゲーム「親とラジオを録る」を実行したため、今回は兵庫からお送りいたします。       第35回「ギャラクシーの母ラジオ」 ※ダウ […]
 公式記事ページ: https://omocoro.jp/radio/121365/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/035/035.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 034「ショッピングモールが最高」</title>
@@ -224,6 +246,7 @@
       <description>第33回「ショッピングモールが最高」 ※ダウンロードはこちらから       ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/120637/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/034/034.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 033「関西と中部のおでん事情」</title>
@@ -233,6 +256,7 @@
       <description>第33回「関西と中部のおでん事情」 ※ダウンロードはこちらから       ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/120248/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/033/033.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 032「黙って酔拳2を観よう」</title>
@@ -242,6 +266,7 @@
       <description>第32回「黙って酔拳2を観よう」 ※ダウンロードはこちらから       ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/119527/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/032/032.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 031「ジジイの趣味」</title>
@@ -251,6 +276,7 @@
       <description>第31回「ジジイの趣味」 ※ダウンロードはこちらから       ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/118824/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/031/031.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 030「ドラクエ11のベロニカに恋する40代」</title>
@@ -260,6 +286,7 @@
       <description>第30回「ドラクエ11のベロニカに恋する40代」 ※ダウンロードはこちらから         ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/118335/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/030/030.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 029「ドラクエ11はPS4でやるか3DSでやるか」</title>
@@ -269,6 +296,7 @@
       <description>第29回「ドラクエ11はPS4でやるか3DSでやるか」 ※ダウンロードはこちらから         ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/117660/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/029/029.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 028「男の手抜きチャーハン対決」</title>
@@ -278,6 +306,7 @@
       <description>第28回「男の手抜きチャーハン対決」 ※ダウンロードはこちらから     ギャラクシーの「焦がしバター醤油鮭チャーハン」     加藤の「あんかけカニ炒飯風チャーハン」   ご意 […]
 公式記事ページ: https://omocoro.jp/radio/116393/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/028/028.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 027「今、30日以上の夏休みがあったら何する？」</title>
@@ -287,6 +316,7 @@
       <description>第27回「今、30日以上の夏休みがあったら何する？」 ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/116389/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/027/027.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 026「この世にいらないもの」</title>
@@ -296,6 +326,7 @@
       <description>第26回「この世にいらないもの」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/115962/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/026/026.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 025「名古屋の魅力はまったくない…？」</title>
@@ -305,6 +336,7 @@
       <description>第25回「名古屋の魅力はまったくない…？」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/115443/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/025/025.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 024「ヤンキー漫画を読む気になれない」</title>
@@ -314,6 +346,7 @@
       <description>第24回「ヤンキー漫画を読む気になれない」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/114720/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/024/024.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 023「適当に作っている人にガンプラを習う」</title>
@@ -323,6 +356,7 @@
       <description>第23回「適当に作っている人にガンプラを習う」   ※ダウンロードはこちらから       初心者が手を出してはいけないMG（マスターグレード）       ギャラクシーが作ったガンダム    […]
 公式記事ページ: https://omocoro.jp/radio/114478/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/023/023.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 022「どん兵衛と赤いきつね、どっちが美味しいか」</title>
@@ -332,6 +366,7 @@
       <description>第22回「どん兵衛と赤いきつね、どっちが美味しいか」   ※ダウンロードはこちらから       どん兵衛と赤いきつね       加藤が推す「どん兵衛」       ギャラクシーが推す「赤い […]
 公式記事ページ: https://omocoro.jp/radio/113845/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/022/022.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 021「アニメを途中でやめちゃうパターン」</title>
@@ -341,6 +376,7 @@
       <description>第21回「アニメを途中でやめちゃうパターン」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/radio/113193/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/021/021.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 020「ホットサンドどっちが美味いのか対決」</title>
@@ -350,6 +386,7 @@
       <description>※今回は動画を前提とした回なので、動画推奨です。     第20回「ホットサンドどっちが美味いのか対決」   ※ダウンロードはこちらから     ギャラクシーの入れた「もつ煮」   もつ煮ホットサンド […]
 公式記事ページ: https://omocoro.jp/radio/112720/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/020/020.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 019「シーフードヌードルの残り汁レシピ、どっちが美味いのか対決」</title>
@@ -359,6 +396,7 @@
       <description>※今回は動画を前提とした回なので、動画推奨です。     第19回「シーフードヌードルの残り汁レシピ、どっちが美味いのか対決」   ※ダウンロードはこちらから       [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/112181/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/019/019.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 018「バラエティ番組はゴリゴリおもしろくなくてもいい」</title>
@@ -368,6 +406,7 @@
       <description>第18回「バラエティ番組はゴリゴリおもしろくなくてもいい」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/110847/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/018/018.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 017「デジタルネイティブ」</title>
@@ -377,6 +416,7 @@
       <description>第17回「デジタルネイティブ」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/110752/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/017/017.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 016「好きなヒロイン」</title>
@@ -386,6 +426,7 @@
       <description>第16回「好きなヒロイン」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/110573/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/016/016.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 015「リンガーハットにあまり来ない&amp;理想のランチが食べれる商店街」</title>
@@ -395,6 +436,7 @@
       <description>第15回「リンガーハットにあまり来ない&amp;理想のランチが食べれる商店街」   ※ダウンロードはこちらから   加藤の頼んだ長崎皿うどん    ビールと餃子3つを追加      ギャラクシーの [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/109966/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/015/015.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 014「喫茶店いる？」</title>
@@ -404,6 +446,7 @@
       <description>第14回「喫茶店いる？」   ※ダウンロードはこちらから       ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/109235/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/014/014.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 013「結婚指輪っていらないんじゃない？」</title>
@@ -413,6 +456,7 @@
       <description>第13回「結婚指輪っていらないんじゃない？」   ※ダウンロードはこちらから       ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/108558/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/013/013.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 012「とある魔術の禁書目録を薦めるギャラクシーと拒む加藤」</title>
@@ -422,6 +466,7 @@
       <description>第12回「”とあるシリーズ”を薦めるギャラクシーと拒む加藤」   ※ダウンロードはこちらから   とある魔術の禁書目録   とある科学の超電磁砲   ご意見ご感想 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/108242/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/012/012.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 011「王将の天津飯大好きだけど、全然意見が合わない2人」</title>
@@ -431,6 +476,7 @@
       <description>第11回「王将の天津飯大好きだけど、全然意見が合わない2人」   ※ダウンロードはこちらから     各々が頼んだ天津飯 加藤の天津炒飯セット。奥にから揚げが付いている   タ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/107551/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/011/011.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 010「話題の映画、観とかなきゃ感」</title>
@@ -440,6 +486,7 @@
       <description>第10回「話題の映画、観とかなきゃ感」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/107217/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/010/010.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 009「スポーツってどうにかしたらプロに勝てるんじゃないか」</title>
@@ -449,6 +496,7 @@
       <description>第9回「スポーツってどうにかしたらプロに勝てるんじゃないか」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/106711/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/009/009.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 008「子どものころの自分に言っても信じなさそうなこと」</title>
@@ -458,6 +506,7 @@
       <description>第8回「子どものころの自分に言っても信じなさそうなこと」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/106147/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/008/008.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 007「ラジオなんでちゃんと喋ってください」</title>
@@ -467,6 +516,7 @@
       <description>第7回「ラジオなんでちゃんと喋ってください」   ※ダウンロードはこちらから     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/105224/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/007/007.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 006「カラオケしまくる人と自分でカラオケ支払いしたことない人」</title>
@@ -476,6 +526,7 @@
       <description>第6回「カラオケしまくる人と自分でカラオケ支払いしたことない人」   ※ダウンロードはこちらから     ※オマケ。新婚となるギャラクシーさんの家へお宅訪問しています。   &amp; [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/104860/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/006/006.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 005「ガンダムで好きなキャラはクェス。噛むから」</title>
@@ -485,6 +536,7 @@
       <description>第5回「ガンダムで好きなキャラはクェス。噛むから」   ※ダウンロードはこちらから         ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/104345/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/005/005.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 004「ウーピーパイを食べる」</title>
@@ -494,6 +546,7 @@
       <description>第4回「ウーピーパイを食べる」   ※ダウンロードはこちらから     我々が食べたウーピーパイ     ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/103891/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/004/004.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 003「30年間続く妄想ファンタジー作品」</title>
@@ -503,6 +556,7 @@
       <description>第3回「30年間続く妄想ファンタジー作品」   ※ダウンロードはこちらから     ギャラクシーの妄想する主人公パーティ 主人公以外が女に見えるが 「ニンジャは少年です！！！！！そして賢 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/103238/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/003/003.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 002「ウーピーパイ売り」</title>
@@ -512,6 +566,7 @@
       <description>第2回「ウーピーパイ売り」   ※ダウンロードはこちらから   ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/102542/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/002/002.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
     <item>
       <title>加藤・ギャラクシーのラジオKGB 001「まったく噛み合わない2人のラジオがはじまりました」</title>
@@ -521,6 +576,7 @@
       <description>第1回「まったく噛み合わない2人のラジオがはじまりました」   ※ダウンロードはこちらから   ご意見ご感想お待ちしてます！
 公式記事ページ: https://omocoro.jp/rensai/101925/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kgb/001/001.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_kgb.jpg"/>
     </item>
   </channel>
 </rss>

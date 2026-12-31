@@ -8,13 +8,13 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/radio-mangaken.xml" rel="self" type="application/rss+xml"/>
     <description>ラジオ漫画犬（漂流編／血道編／咆哮編、終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
     <itunes:author>オモコロ</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://furusi.github.io/personal-radio-feeds/feeds/radio-mangaken.png"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     <image>
-      <url>https://furusi.github.io/personal-radio-feeds/feeds/radio-mangaken.png</url>
+      <url>https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg</url>
       <title>ラジオ漫画犬</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
@@ -26,6 +26,7 @@
       <description>ラジオ漫画犬咆哮編70「たったひとつの冴えたやりかたの巻」 ※ダウンロードはこちらから ラジオ漫画犬は今回で オモコロラジオを卒業します！！！ 6年以上にわたりご愛顧ありがとうございました！！！！！！！ 今 […]
 公式記事ページ: https://omocoro.jp/radio/378238/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/238/238.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編69「ツナマヨ、覚えてますかの巻」</title>
@@ -35,6 +36,7 @@
       <description>ラジオ漫画犬咆哮編69「ツナマヨ、覚えてますかの巻」 ※ダウンロードはこちらから   本日のお品書き ・新年のご挨拶 ・2022年の振り返り ・1年を長く感じる方法 ・1月の炎上を覚えていますか？ […]
 公式記事ページ: https://omocoro.jp/radio/378021/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/237/237.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編68「ぼくはむくわれたいの巻」</title>
@@ -44,6 +46,7 @@
       <description>ラジオ漫画犬咆哮編68「ぼくはむくわれたいの巻」 ※ダウンロードはこちらから   本日のお品書き ・M-1をオンタイムで見れなくなった ・M-1はパリコレとちゃいまっせ ・狼は生きろ、豚は…… ・ […]
 公式記事ページ: https://omocoro.jp/radio/377052/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/236/236.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編67「大阪のタクシー愛してるの巻」</title>
@@ -53,6 +56,7 @@
       <description>ラジオ漫画犬咆哮編67「大阪のタクシー愛してるの巻」 ※ダウンロードはこちらから   本日のお品書き ・わしゃ銀行強盗か？ ・大阪のタクシー ・いないいないばあは”やってる” ・披露宴って高っっっ […]
 公式記事ページ: https://omocoro.jp/radio/376016/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/235/235.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編66「じゃあお前がやってみろや、を考えるの巻」</title>
@@ -62,6 +66,7 @@
       <description>ラジオ漫画犬咆哮編66「じゃあお前がやってみろや、を考えるの巻」 ※ダウンロードはこちらから   本日のお品書き ・代わりに”發”になってくれてありがとう ・W杯の話をしてみます ・「じゃあお前が […]
 公式記事ページ: https://omocoro.jp/radio/374638/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/234/234.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編65「悪口も褒めもバリエーションが大切の巻」</title>
@@ -71,6 +76,7 @@
       <description>ラジオ漫画犬咆哮編65「悪口も褒めもバリエーションが大切の巻」 ※ダウンロードはこちらから   本日のお品書き ・動画ウケたね ・イケボ”風” ・tiktok文明 ・新しい悪口 ・石入れとるんかい […]
 公式記事ページ: https://omocoro.jp/radio/373155/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/233/233.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編64「世界は今、”發”の時代へ……の巻」</title>
@@ -80,6 +86,7 @@
       <description>ラジオ漫画犬咆哮編64「世界は今、”發”の時代へ……の巻」 ※ダウンロードはこちらから   本日のお品書き ・自分よりブチギレてる人を見て落ち着く現象 ・自己紹介を流すな ・25年ぶりのポケモン  […]
 公式記事ページ: https://omocoro.jp/radio/371855/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/232/232.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編63「W風邪おじさんの巻」</title>
@@ -89,6 +96,7 @@
       <description>ラジオ漫画犬咆哮編63「W風邪おじさんの巻」 ※ダウンロードはこちらから   本日のお品書き ・理解しようとする姿勢 ・W風邪おじさん ・”老い”の答え合わせ ・でもまだ大人にムカついてます ・マ […]
 公式記事ページ: https://omocoro.jp/radio/370689/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/231/231.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編62「スプラトゥーンに学ぶ、人生の巻」</title>
@@ -98,6 +106,7 @@
       <description>ラジオ漫画犬咆哮編62「スプラトゥーンに学ぶ、人生の巻」 ※ダウンロードはこちらから   本日のお品書き ・孔雀王が暗示していたもの ・「の、件。」ありがとうございました ・ライブ漫画犬不安な件  […]
 公式記事ページ: https://omocoro.jp/radio/369945/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/230/230.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編61「大人の保健体育 Extra Editionの巻」</title>
@@ -107,6 +116,7 @@
       <description>ラジオ漫画犬咆哮編61「大人の保健体育 Extra Editionの巻」 ※ダウンロードはこちらから   本日のお品書き ・インタビュイーのチョイス ・渋谷のライブカメラ ・心斎橋のライブカメラ  […]
 公式記事ページ: https://omocoro.jp/radio/369454/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/229/229.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編60「関ケ原から何年経ってんねんの巻」</title>
@@ -116,6 +126,7 @@
       <description>ラジオ漫画犬咆哮編60「関ケ原から何年経ってんねんの巻」 ※ダウンロードはこちらから   本日のお品書き ・大ぽかツイート ・誕生寿司 ・誕生竜バースデードラゴン ・毛言葉 ・ケンミンショーループ […]
 公式記事ページ: https://omocoro.jp/radio/368985/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/228/228.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編59「クーンプイムイ！の巻」</title>
@@ -125,6 +136,7 @@
       <description>ラジオ漫画犬咆哮編59「クーンプイムイ！の巻」 ※ダウンロードはこちらから   本日のお品書き ・เกินปุยมุ้ย! ・猫に雑 ・イカのゲーム ・PCエンジンの桃鉄 ・1ピクセルの興奮 ・熱 […]
 公式記事ページ: https://omocoro.jp/radio/368113/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/227/227.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編58「札幌の巻」</title>
@@ -134,6 +146,7 @@
       <description>ラジオ漫画犬咆哮編58「札幌の巻」 ※ダウンロードはこちらから   本日のお品書き ・札幌行く前からぐったり ・想像の8倍かっこいい本名 ・札幌感想あれこれ ・札幌デイブレイカーありがとうでした  […]
 公式記事ページ: https://omocoro.jp/radio/366973/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/226/226.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編57「ぼくらがジムリーダーになったならの巻」</title>
@@ -143,6 +156,7 @@
       <description>ラジオ漫画犬咆哮編57「ぼくらがジムリーダーになったならの巻」 ※ダウンロードはこちらから   本日のお品書き ・アフレコ行きたかったよう ・論破王の話はしないで下さい ・無神経×無神経 ・ぼくら […]
 公式記事ページ: https://omocoro.jp/radio/365322/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/225/225.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編56「九段下の割と長い日の巻」</title>
@@ -152,6 +166,7 @@
       <description>ラジオ漫画犬咆哮編56「九段下の割と長い日の巻」 ※ダウンロードはこちらから   本日のお品書き ・ギャル降臨 ・怪談イベント出てました ・国葬大パニック ・全国から”發”が集合 ・現場の大切さ  […]
 公式記事ページ: https://omocoro.jp/radio/364493/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/224/224.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編55「高ぇスーツを買うということの巻」</title>
@@ -161,6 +176,7 @@
       <description>ラジオ漫画犬咆哮編55「高ぇスーツを買うということの巻」 ※ダウンロードはこちらから   本日のお品書き ・ワシわい ・初心に返る ・ゆとりちゃん２周年 ・スーツの価値 ・経営者のコスプレ ・アジ […]
 公式記事ページ: https://omocoro.jp/radio/363289/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/223/223.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編54「今夜決定！言われて世界一嬉しい言葉の巻」</title>
@@ -170,6 +186,7 @@
       <description>ラジオ漫画犬咆哮編54「今夜決定！言われて世界一嬉しい言葉の巻」 ※ダウンロードはこちらから   本日のお品書き ・ホス狂い最前線 ・娘の怖いもの ・「言われて世界一嬉しい言葉」を決めよう ・イベ […]
 公式記事ページ: https://omocoro.jp/radio/362540/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/222/222.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編53「俺たちは一生のうちに一体あといくつのアカウントを作るんだろう……の巻」</title>
@@ -179,6 +196,7 @@
       <description>ラジオ漫画犬咆哮編53「俺たちは一生のうちに一体あといくつのアカウントを作るんだろう……の巻」 ※ダウンロードはこちらから   本日のお品書き ・今週一番笑いましたが何か？ ・ゆとりちゃんの流行  […]
 公式記事ページ: https://omocoro.jp/radio/359845/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/221/221.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編52「汝ちっさく盛るなかれの巻」</title>
@@ -188,6 +206,7 @@
       <description>ラジオ漫画犬咆哮編52「汝ちっさく盛るなかれの巻」 ※ダウンロードはこちらから   本日のお品書き ・時にはこういう気持ちで生きていきたい ・相手のルールに合わせる必要なくない？ ・「嘘喰い」は本 […]
 公式記事ページ: https://omocoro.jp/radio/362094/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/220/220.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編51「思考のクセの巻」</title>
@@ -197,6 +216,7 @@
       <description>ラジオ漫画犬咆哮編51「思考のクセの巻」 ※ダウンロードはこちらから   本日のお品書き ・クラクションを鳴らせ！ ・再現性の危機 ・思考のクセ ・スベっていかなあかんないうて ・漫画犬大学 ・ア […]
 公式記事ページ: https://omocoro.jp/radio/357708/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/219/219.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編50「業界激震・世界初の演奏法の巻」</title>
@@ -206,6 +226,7 @@
       <description>ラジオ漫画犬咆哮編50「業界激震・世界初の演奏法の巻」」 ※ダウンロードはこちらから   本日のお品書き ・全員なんでやねんって言うノリ ・ケツ哲学 ・友達から聞いたサイゼの話 ・理不尽でもええね […]
 公式記事ページ: https://omocoro.jp/radio/357161/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/218/218.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編49「歳をとるのもいいものね…の巻」</title>
@@ -215,6 +236,7 @@
       <description>ラジオ漫画犬咆哮編49「歳をとるのもいいものね…の巻」 ※ダウンロードはこちらから   本日のお品書き ・無言焼肉 ・価値があると言われたら価値を感じてしまうよね ・百合の気付き ・誕生日でした  […]
 公式記事ページ: https://omocoro.jp/radio/356372/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/217/217.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編48「説明の達人を目指そうの巻」</title>
@@ -224,6 +246,7 @@
       <description>ラジオ漫画犬咆哮編48「説明の達人を目指そうの巻」 ※ダウンロードはこちらから   本日のお品書き ・日本政府に狙われる ・説明の達人 ・ロックしか勝たんおじい ・止まった人を責めるべからず ・服 […]
 公式記事ページ: https://omocoro.jp/radio/355311/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/216/216.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編47「あの経験が今の私を作っているのねの巻」</title>
@@ -233,6 +256,7 @@
       <description>ラジオ漫画犬咆哮編47「あの経験が今の私を作っているのねの巻」 ※ダウンロードはこちらから   本日のお品書き ・名前を覚えてもらえるように… ・ディズニートーク再び ・ジャングルクルーズの思い出 […]
 公式記事ページ: https://omocoro.jp/radio/354732/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/215/215.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編46「粘らなくていいところで粘る童貞の巻」</title>
@@ -242,6 +266,7 @@
       <description>ラジオ漫画犬咆哮編46「粘らなくていいところで粘る童貞の巻」 ※ダウンロードはこちらから   本日のお品書き ・緊張しない人 ・ディズニーランドと無の娘 ・ディズニーランドとバッドエンド ・週末の […]
 公式記事ページ: https://omocoro.jp/radio/353760/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/214/214.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編45「幸せになりたければ靭くなれ、なってみてはいかがでしょうの巻」</title>
@@ -251,6 +276,7 @@
       <description>ラジオ漫画犬咆哮編45「幸せになりたければ靭くなれ、なってみてはいかがでしょうの巻」 ※ダウンロードはこちらから   本日のお品書き ・ガンダムのG ・夏の風物詩 ・「おめでとう」はちょっと怖かっ […]
 公式記事ページ: https://omocoro.jp/radio/352894/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/213/213.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編44「～梨水～の巻」</title>
@@ -260,6 +286,7 @@
       <description>ラジオ漫画犬咆哮編44「～梨水～の巻」 ※ダウンロードはこちらから   本日のお品書き ・後輩に汁を恐れられている ・梨水対決 ・さっき聞いた風俗ちょっといい話 ・劇場版梨水 ・ハンカチオオガマシ […]
 公式記事ページ: https://omocoro.jp/radio/351923/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/212/212.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編43「今、Pokemonのガーランドに起こっていることの巻」</title>
@@ -269,6 +296,7 @@
       <description>ラジオ漫画犬咆哮編43「今、Pokemonのガーランドに起こっていることの巻」 ※ダウンロードはこちらから 本日のお品書き ・ストリートテマンダー ・最近の試写会事情 ・すぐ気安くされる才能 ・Pokemo […]
 公式記事ページ: https://omocoro.jp/radio/351142/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/211/211.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編42「あらすじだけで興奮したい！の巻」</title>
@@ -278,6 +306,7 @@
       <description>ラジオ漫画犬咆哮編42「あらすじだけで興奮したい！の巻」 ※ダウンロードはこちらから 本日のお品書き ・マンゴーの食べ方 ・オモコロ……杯……？ ・戦場にようこそ ・三体の話をさせんかい ・狂四郎2030の […]
 公式記事ページ: https://omocoro.jp/radio/350115/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/210/210.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編41「学校は不合理の王城の巻」</title>
@@ -287,6 +316,7 @@
       <description>ラジオ漫画犬咆哮編41「学校は不合理の王城の巻」 ※ダウンロードはこちらから 本日のお品書き ・狩野英孝さんの番組に出ました ・一発15万円の仕事 ・新ジングル ・学校は不合理の王城 ・長男の湯引き ・最近 […]
 公式記事ページ: https://omocoro.jp/radio/349233/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/209/209.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編40「俺たちの家の話の巻」</title>
@@ -296,6 +326,7 @@
       <description>ラジオ漫画犬咆哮編40「俺たちの家の話の巻」 ※ダウンロードはこちらから 本日のお品書き ・水晶体ビジネス ・ジム妻 ・井上尚弥すごすぎ ・クイズ葬 ・良い方の痴皇 ・おばあちゃんに好かれてなかった ・善人 […]
 公式記事ページ: https://omocoro.jp/radio/347982/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/208/208.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編39「オモコロラジオの奥地に幻のニホンオオガマシを見た!!の巻」</title>
@@ -305,6 +336,7 @@
       <description>ラジオ漫画犬咆哮編39「オモコロラジオの奥地に幻のニホンオオガマシを見た!!の巻」 ※ダウンロードはこちらから 本日のお品書き ・プロップス失い ・凸ノは尖るのをやめたらしい ・正解の子育て ・巨大ブーメラ […]
 公式記事ページ: https://omocoro.jp/radio/346998/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/207/207.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編38「怪談奇談を語りますの巻22」</title>
@@ -314,6 +346,7 @@
       <description>ラジオ漫画犬咆哮編38「怪談奇談を語りますの巻22」 ※ダウンロードはこちらから 本日のお品書き ・怪談奇談回で是非ワンダーな体験を ・コピペ眉毛 ・元気のない叔母 ・元気のない叔母・追記 ・ひめゆり記念館 […]
 公式記事ページ: https://omocoro.jp/radio/346085/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/206/206.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編37「新企画・行って思ったことを言う～スーパーマーケット編～の巻」</title>
@@ -323,6 +356,7 @@
       <description>ラジオ漫画犬咆哮編37「新企画・行って思ったことを言う～スーパーマーケット編～の巻」 ※ダウンロードはこちらから 本日のお品書き ・ニチアサがすごいので「分かる」が来た ・スーパーに行って思ったことを言う  […]
 公式記事ページ: https://omocoro.jp/radio/345489/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/205/205.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編36「ライブ配信最新事情～企業（オトナ）の本気～の巻」</title>
@@ -332,6 +366,7 @@
       <description>ラジオ漫画犬咆哮編36「ライブ配信最新事情～企業（オトナ）の本気～の巻」 ※ダウンロードはこちらから 本日のお品書き ・ネイティブキャンプ ・場所は見かけによらない ・最新の課金事情2022 ・ニュースキャ […]
 公式記事ページ: https://omocoro.jp/radio/344472/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/204/204.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編35「Re:マクドナルドの巻」</title>
@@ -341,6 +376,7 @@
       <description>ラジオ漫画犬咆哮編35「Re:マクドナルドの巻」 ※ダウンロードはこちらから 本日のお品書き ・達し人再び ・Re:マクド ・ワッシャーが落ちてる理由 ・ガチャガチャのいいよな ・ロボットダンスバトルのいい […]
 公式記事ページ: https://omocoro.jp/radio/343128/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/203/203.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編34「新生活応援！ガチで役に立った先人の教えを話そうの巻」</title>
@@ -350,6 +386,7 @@
       <description>ラジオ漫画犬咆哮編34「新生活応援！ガチで役に立った先人の教えを話そうの巻」 ※ダウンロードはこちらから 本日のお品書き ・純粋な愚痴 ・物乞いのコーナー ・マジで使える真理 ・人を舐めるな ・受け手が全て […]
 公式記事ページ: https://omocoro.jp/radio/342311/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/202/202.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編33「天カス学園の話をしようや…の巻」</title>
@@ -359,6 +396,7 @@
       <description>ラジオ漫画犬咆哮編33「天カス学園の話をしようや…の巻」 ※ダウンロードはこちらから 本日のお品書き ・分娩台の中の人 ・天カス学園おもろすぎ話 ・拘束の目覚め ・あるんですぅ↑ ・あてがう ・隙スキル ・ […]
 公式記事ページ: https://omocoro.jp/radio/341326/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/201/201.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編32「通算200回！各界から御祝のメッセージゾクゾク！好き勝手祭りの巻」</title>
@@ -368,6 +406,7 @@
       <description>ラジオ漫画犬咆哮編32「通算200回！各界から御祝のメッセージゾクゾク！好き勝手祭りの巻」 ※ダウンロードはこちらから 本日のお品書き ・反権力でよかった ・200回ありがとう ・優しいジングル ・プロレス […]
 公式記事ページ: https://omocoro.jp/radio/340257/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/200/200.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編31「次回予告を、やりたい！の巻」</title>
@@ -377,6 +416,7 @@
       <description>ラジオ漫画犬咆哮編31「次回予告を、やりたい！の巻」 ※ダウンロードはこちらから 本日のお品書き ・先輩が聞いている ・自己防衛おじさんと婚期占い ・占いの効能 ・ウソ占いセラピー ・ラッキーアイテム ・次 […]
 公式記事ページ: https://omocoro.jp/radio/339280/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/199/199.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編30「企画会議の巻」</title>
@@ -386,6 +426,7 @@
       <description>ラジオ漫画犬咆哮編30「企画会議の巻」 ※ダウンロードはこちらから 本日のお品書き ・サラ金豆知識 ・噛んだの噛んでないだの ・企画会議 ・まだ言ってんの？ ・トリビアの種を撒きっぱなし ・雑納言 ・ライラ […]
 公式記事ページ: https://omocoro.jp/radio/338087/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/198/198.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編29「今が最高！の巻」</title>
@@ -395,6 +436,7 @@
       <description>ラジオ漫画犬咆哮編29「今が最高！巻」 ※ダウンロードはこちらから 本日のお品書き ・取り上げられたご利益 ・「あの頃は良かった」をぶっ飛ばせ ・停電の世界 ・10代とエナドリ ・世界崩壊を防ぐ弟 ・パラパ […]
 公式記事ページ: https://omocoro.jp/radio/337143/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/197/197.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編28「ゲーミング俺たちの巻」</title>
@@ -404,6 +446,7 @@
       <description>ラジオ漫画犬咆哮編28「ゲーミング俺たちの巻」 ※ダウンロードはこちらから 本日のお品書き ・大阪芸大はしっかりしろい ・しょうもない自慢 ・真正面からシンプルにゲームの話 ・ダークソウルを世界一楽しんだ男 […]
 公式記事ページ: https://omocoro.jp/radio/335905/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/196/196.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編27「あなたの劇場版ドラえもんの物語の巻」</title>
@@ -413,6 +456,7 @@
       <description>ラジオ漫画犬咆哮編27「あなたの劇場版ドラえもんの物語の巻」 ※ダウンロードはこちらから 本日のお品書き ・パンダさん組 ・わんにゃん時空伝 ・劇場版どらえもんの凄さ ・他のラジオがいつの間にか進化してる  […]
 公式記事ページ: https://omocoro.jp/radio/334850/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/195/195.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編26「新企画『一日』の巻」</title>
@@ -422,6 +466,7 @@
       <description>ラジオ漫画犬咆哮編26「新企画『一日』の巻」 ※ダウンロードはこちらから 本日のお品書き ・「懐」を刺激する一言 ・新企画「一日」特定の時期の一日を振り返ろう ・お品書きをつけろ ・褒めてくれるメール ・エ […]
 公式記事ページ: https://omocoro.jp/radio/333574/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/194/194.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編25「『自分の日じゃない』日に聴くラジオの巻」</title>
@@ -431,6 +476,7 @@
       <description>ラジオ漫画犬咆哮編24「怪談奇談を語りますの巻21」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/332239/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/193/193.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編24「怪談奇談を語りますの巻21」</title>
@@ -440,6 +486,7 @@
       <description>ラジオ漫画犬咆哮編24「怪談奇談を語りますの巻21」 ※ダウンロードはこちらから 本日のお品書き 「混線」 「見上げる」 「ミステリーサークル」 「10年経っても」 「地元の自動車学校」 「憑かれた？母」  […]
 公式記事ページ: https://omocoro.jp/radio/331128/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/192/192.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/02/164519860042k1k.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編23「爆発的エンゲル係数を小1時間問い詰めたいの巻」</title>
@@ -449,6 +496,7 @@
       <description>ラジオ漫画犬咆哮編23「爆発的エンゲル係数を小1時間問い詰めたいの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする […]
 公式記事ページ: https://omocoro.jp/radio/329813/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/191/191.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編22「バイトーーーーークの巻」</title>
@@ -458,6 +506,7 @@
       <description>ラジオ漫画犬咆哮編22「バイトーーーーークの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な […]
 公式記事ページ: https://omocoro.jp/radio/329218/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/190/190.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編21「みすくみクリエイション！の巻」</title>
@@ -467,6 +516,7 @@
       <description>ラジオ漫画犬咆哮編21「みすくみクリエイション！の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、 […]
 公式記事ページ: https://omocoro.jp/radio/328483/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/189/189.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編20「さいきょうのサービスエリアをつくろう！の巻」</title>
@@ -476,6 +526,7 @@
       <description>ラジオ漫画犬咆哮編20「さいきょうのサービスエリアをつくろう！の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話 […]
 公式記事ページ: https://omocoro.jp/radio/327955/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/188/188.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編19「婚クイズの巻」</title>
@@ -485,6 +536,7 @@
       <description>ラジオ漫画犬咆哮編19「婚クイズの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/327256/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/187/187.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編18「新春！OCC大喜利の巻」</title>
@@ -494,6 +546,7 @@
       <description>ラジオ漫画犬咆哮編18「新春！OCC大喜利の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な […]
 公式記事ページ: https://omocoro.jp/radio/326280/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/186/186.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編17「そういえばあったね大賞2021の巻」</title>
@@ -503,6 +556,7 @@
       <description>ラジオ漫画犬咆哮編17「そういえばあったね大賞2021の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議 […]
 公式記事ページ: https://omocoro.jp/radio/324809/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/185/185.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編16「原宿さんに見つかったゾの巻」</title>
@@ -512,6 +566,7 @@
       <description>ラジオ漫画犬咆哮編16「原宿さんに見つかったゾの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/322767/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/184/184.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編15「めばえ…の巻」</title>
@@ -521,6 +576,7 @@
       <description>ラジオ漫画犬咆哮編15「めばえ…の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/320364/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/183/183.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編14「未解決ゾロリの巻」</title>
@@ -530,6 +586,7 @@
       <description>ラジオ漫画犬咆哮編14「未解決ゾロリの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお […]
 公式記事ページ: https://omocoro.jp/radio/318176/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/182/182.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編13「ぼくらの街の”達し人”の巻」</title>
@@ -539,6 +596,7 @@
       <description>ラジオ漫画犬咆哮編13「僕らの街の”達し人”の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙 […]
 公式記事ページ: https://omocoro.jp/radio/316386/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/181/181.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編12「いいよなおじさんのいいよな語りの巻」</title>
@@ -548,6 +606,7 @@
       <description>ラジオ漫画犬咆哮編12「いいよなおじさんのいいよな語りの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議 […]
 公式記事ページ: https://omocoro.jp/radio/313063/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/180/180.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編11「俺達とお前達は一緒に生活できるのかって話の巻」</title>
@@ -557,6 +616,7 @@
       <description>ラジオ漫画犬咆哮編11「俺達とお前達は一緒に生活できるのかって話の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする […]
 公式記事ページ: https://omocoro.jp/radio/311090/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/179/179.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編10「100年ぶりにナイトスクープの話をしようの巻」</title>
@@ -566,6 +626,7 @@
       <description>ラジオ漫画犬咆哮編10「100年ぶりにナイトスクープの話をしようの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする […]
 公式記事ページ: https://omocoro.jp/radio/309141/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/178/178.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編9「怪談奇談を語りますの巻20」</title>
@@ -575,6 +636,7 @@
       <description>ラジオ漫画犬咆哮編9「怪談奇談を語りますの巻20」 ※ダウンロードはこちらから 本日のお品書き 「首切り浴室」 「間違い電話？」 「関係ないかなあ……」 「電気が消える」 「火事の夢」 「エネゴリ君とキウイ […]
 公式記事ページ: https://omocoro.jp/radio/306545/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/177/177.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/09/16305632718ecqc.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編8「病人にクソリプを送る人間を、許さないの巻」</title>
@@ -584,6 +646,7 @@
       <description>ラジオ漫画犬咆哮編8「病人にクソリプを送る人間を、許さないの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不 […]
 公式記事ページ: https://omocoro.jp/radio/304369/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/176/176.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編7「コロナの窓からの巻」</title>
@@ -593,6 +656,7 @@
       <description>ラジオ漫画犬咆哮編7「コロナの窓からの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお […]
 公式記事ページ: https://omocoro.jp/radio/302762/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/175/175.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編6「後輩にアドバイスされリンピックの巻」</title>
@@ -602,6 +666,7 @@
       <description>ラジオ漫画犬咆哮編6「後輩にアドバイスされリンピックの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な […]
 公式記事ページ: https://omocoro.jp/radio/300485/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/174/174.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編5「ハイパーハードボイルドサイゼリポートの巻」</title>
@@ -611,6 +676,7 @@
       <description>ラジオ漫画犬咆哮編5「ハイパーハードボイルドサイゼリポートの巻」 ※ダウンロードはこちらから   本当に作りやがった     ●現在募集中のコーナー   「怪談・奇談 […]
 公式記事ページ: https://omocoro.jp/radio/296902/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/173/173.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編4「企業努力の塊、ビビリ飯の巻」</title>
@@ -620,6 +686,7 @@
       <description>ラジオ漫画犬咆哮編4「企業努力の塊、ビビリ飯の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不 […]
 公式記事ページ: https://omocoro.jp/radio/294912/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/172/172.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編3「誰の人生にも、アレなんやったんやろうな……な出来事があるの巻」</title>
@@ -629,6 +696,7 @@
       <description>ラジオ漫画犬咆哮編3「誰の人生にも、アレなんやったんやろうな……な出来事があるの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   […]
 公式記事ページ: https://omocoro.jp/radio/292551/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/171/171.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編2「大人未計画の巻」</title>
@@ -638,6 +706,7 @@
       <description>ラジオ漫画犬咆哮編2「大人未計画の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/290309/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/170/170.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編1「私を樹海に連れてっての巻」</title>
@@ -647,6 +716,7 @@
       <description>ラジオ漫画犬咆哮編1「私を樹海に連れてっての巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思 […]
 公式記事ページ: https://omocoro.jp/radio/288035/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/169/169.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬咆哮編0.5「これがテレビのやり方か！！の巻」</title>
@@ -656,6 +726,7 @@
       <description>ラジオ漫画犬咆哮編0.5「これがテレビのやり方か！！の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとす […]
 公式記事ページ: https://omocoro.jp/radio/285997/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/168/168.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編66「あなたの人生の物語の巻」</title>
@@ -665,6 +736,7 @@
       <description>ラジオ漫画犬血道編66「あなたの人生の物語の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思 […]
 公式記事ページ: https://omocoro.jp/radio/282904/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/167/167.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編65「怪談奇談を語りますの巻19」</title>
@@ -674,6 +746,7 @@
       <description>ラジオ漫画犬血道編65「怪談奇談を語りますの巻19」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、 […]
 公式記事ページ: https://omocoro.jp/radio/280619/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/166/166.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編64「記憶の巻」</title>
@@ -683,6 +756,7 @@
       <description>ラジオ漫画犬血道編64「記憶の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な […]
 公式記事ページ: https://omocoro.jp/radio/278337/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/165/165.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編63「一人称の羽化の瞬間の巻」</title>
@@ -692,6 +766,7 @@
       <description>ラジオ漫画犬血道編63「一人称の羽化の瞬間の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思 […]
 公式記事ページ: https://omocoro.jp/radio/275815/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/164/164.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編62「クラブオモチャハウスの巻」</title>
@@ -701,6 +776,7 @@
       <description>ラジオ漫画犬血道編62「クラブオモチャハウスの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不 […]
 公式記事ページ: https://omocoro.jp/radio/272897/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/163/163.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編61「人生が10機あれば次何やる？の巻」</title>
@@ -710,6 +786,7 @@
       <description>ラジオ漫画犬血道編61「人生が10機あれば次何やる？の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとす […]
 公式記事ページ: https://omocoro.jp/radio/271395/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/162/162.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編60「新春小噺祭りの巻」</title>
@@ -719,6 +796,7 @@
       <description>ラジオ漫画犬血道編60「新春小噺祭りの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話 […]
 公式記事ページ: https://omocoro.jp/radio/269589/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/161/161.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編59「2020って何やったんの巻」</title>
@@ -728,6 +806,7 @@
       <description>ラジオ漫画犬血道編59「2020って何やったんの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、 […]
 公式記事ページ: https://omocoro.jp/radio/267362/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/160/160.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編58「師走の『別にええねんけど』祭りの巻」</title>
@@ -737,6 +816,7 @@
       <description>ラジオ漫画犬血道編58「師走の『別にええねんけど』祭りの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッと […]
 公式記事ページ: https://omocoro.jp/radio/264086/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/159/159.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編57「ルドー、それは絶望のゲームの巻」</title>
@@ -746,6 +826,7 @@
       <description>ラジオ漫画犬血道編57「ルドー、それは絶望のゲームの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする […]
 公式記事ページ: https://omocoro.jp/radio/261782/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/158/158.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編56「刑とスタミナとユージュアル・サスペクツの巻」</title>
@@ -755,6 +836,7 @@
       <description>ラジオ漫画犬血道編56「刑とスタミナとユージュアル・サスペクツの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 […]
 公式記事ページ: https://omocoro.jp/radio/259621/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/157/157.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編55「帰ってきた！フーゾクちょっといい話の巻」</title>
@@ -764,6 +846,7 @@
       <description>ラジオ漫画犬血道編55「帰ってきた！フーゾクちょっといい話の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾ […]
 公式記事ページ: https://omocoro.jp/radio/257672/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/156/156.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編54「記憶ターちゃんの巻」</title>
@@ -773,6 +856,7 @@
       <description>ラジオ漫画犬血道編54「記憶ターちゃんの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な […]
 公式記事ページ: https://omocoro.jp/radio/255870/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/155/155.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編53「自由の国の現実の巻」</title>
@@ -782,6 +866,7 @@
       <description>ラジオ漫画犬血道編53「自由の国の現実の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な […]
 公式記事ページ: https://omocoro.jp/radio/254077/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/154/154.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編52「一休さんにハマりたいの巻」</title>
@@ -791,6 +876,7 @@
       <description>ラジオ漫画犬血道編52「一休さんにハマりたいの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不 […]
 公式記事ページ: https://omocoro.jp/radio/252136/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/153/153.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編51「劇場版自分のキャスティングの巻」</title>
@@ -800,6 +886,7 @@
       <description>ラジオ漫画犬血道編51「劇場版自分のキャスティングの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする […]
 公式記事ページ: https://omocoro.jp/radio/250282/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/152/152.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編50「BBQと性欲おばさんの巻」</title>
@@ -809,6 +896,7 @@
       <description>ラジオ漫画犬血道編50「BBQと性欲おばさんの巻」 ※ダウンロードはこちらから     良い言葉だなあ         ●現在募集中のコーナー &amp; […]
 公式記事ページ: https://omocoro.jp/radio/248092/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/151/151.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編49「怪談奇談を語りますの巻18」</title>
@@ -818,6 +906,7 @@
       <description>ラジオ漫画犬血道編49「怪談奇談を語りますの巻18」 ※ダウンロードはこちらから 本日のお品書き 「世界一周クルーズのテレビショッピング」 「怪談奇談回の怪」 「ドアスコープに気を付けろ」 「降り続ける黒い […]
 公式記事ページ: https://omocoro.jp/radio/246139/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/150/150.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編48「剥日（むくじつ）の巻」</title>
@@ -827,6 +916,7 @@
       <description>ラジオ漫画犬血道編48「剥日（むくじつ）の巻」 ※ダウンロードはこちらから     スマホ置きと化したタブレット端末     ●現在募集中のコーナー   「 […]
 公式記事ページ: https://omocoro.jp/radio/240631/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/149/149.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編47「回転寿司、このスタメンしか勝たん！の巻」</title>
@@ -836,6 +926,7 @@
       <description>ラジオ漫画犬血道編47「回転寿司、このスタメンしか勝たん！の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾ […]
 公式記事ページ: https://omocoro.jp/radio/246214/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/148/148.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編46「マンデラ・エフェクトを体験しようの巻」</title>
@@ -845,6 +936,7 @@
       <description>ラジオ漫画犬血道編46「マンデラ・エフェクトを体験しようの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッ […]
 公式記事ページ: https://omocoro.jp/radio/239091/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/147/147.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編45「STOP！オジさんへのセクハラの巻」</title>
@@ -854,6 +946,7 @@
       <description>ラジオ漫画犬血道編45「STOP！オジさんへのセクハラの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッと […]
 公式記事ページ: https://omocoro.jp/radio/237330/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/146/146.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編44「ツッ吉コム平の巻」</title>
@@ -863,6 +956,7 @@
       <description>ラジオ漫画犬血道編44「ツッ吉コム平の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話 […]
 公式記事ページ: https://omocoro.jp/radio/235292/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/145/145.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編43「掌返しのススメ！の巻」</title>
@@ -872,6 +966,7 @@
       <description>ラジオ漫画犬血道編43「掌返しのススメ！の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議 […]
 公式記事ページ: https://omocoro.jp/radio/232726/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/144/144.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編42「セックスさまの巻」</title>
@@ -881,6 +976,7 @@
       <description>ラジオ漫画犬血道編42「セックスさまの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話 […]
 公式記事ページ: https://omocoro.jp/radio/231295/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/143/143.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編41「嫉妬との付き合い方教えますの巻」</title>
@@ -890,6 +986,7 @@
       <description>ラジオ漫画犬血道編41「嫉妬との付き合い方教えますの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする […]
 公式記事ページ: https://omocoro.jp/radio/228923/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/142/142.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編40「エウレカ！！！の巻」</title>
@@ -899,6 +996,7 @@
       <description>ラジオ漫画犬血道編40「エウレカ！！！の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な […]
 公式記事ページ: https://omocoro.jp/radio/226843/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/141/141.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編39「夢も魔法もぶち壊そうの巻」</title>
@@ -908,6 +1006,7 @@
       <description>ラジオ漫画犬血道編39「夢も魔法もぶち壊そうの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不 […]
 公式記事ページ: https://omocoro.jp/radio/225081/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/140/140.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編38「凸ノ高秀の・性癖☆ジャポンの巻」</title>
@@ -917,6 +1016,7 @@
       <description>ラジオ漫画犬血道編38「凸ノ高秀の・性癖☆ジャポンの巻」」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとす […]
 公式記事ページ: https://omocoro.jp/radio/222952/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/139/139.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編37「僕らは勘で生きているの巻」</title>
@@ -926,6 +1026,7 @@
       <description>ラジオ漫画犬血道編37「僕らは勘で生きているの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不 […]
 公式記事ページ: https://omocoro.jp/radio/220859/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/138/138.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編36「怪談奇談を語りますの巻17」</title>
@@ -935,6 +1036,7 @@
       <description>ラジオ漫画犬血道編36「怪談奇談を語りますの巻17」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、 […]
 公式記事ページ: https://omocoro.jp/radio/218738/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/137/137.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編35「無益な争いをしようの巻」</title>
@@ -944,6 +1046,7 @@
       <description>ラジオ漫画犬血道編35「無益な争いをしようの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思 […]
 公式記事ページ: https://omocoro.jp/radio/216597/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/136/136.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編34「明けましてブチギレの巻」</title>
@@ -953,6 +1056,7 @@
       <description>ラジオ漫画犬血道編34「明けましてブチギレの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思 […]
 公式記事ページ: https://omocoro.jp/radio/214576/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/135/135.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編33「射精、ありがとうの巻」</title>
@@ -962,6 +1066,7 @@
       <description>ラジオ漫画犬血道編33「射精、ありがとうの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「僕の私の重大ニュース2019」 自 […]
 公式記事ページ: https://omocoro.jp/radio/213662/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/134/134.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編32「そう言えばあったねニュース大賞2019の巻」</title>
@@ -971,6 +1076,7 @@
       <description>ラジオ漫画犬血道編32「そう言えばあったねニュース大賞2019の巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「僕の私の重大 […]
 公式記事ページ: https://omocoro.jp/radio/211975/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/133/133.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編31「大ドキュメンタリー時代到来！このドキュメンタリーを見よの巻」</title>
@@ -980,6 +1086,7 @@
       <description>ラジオ漫画犬血道編31「大ドキュメンタリー時代到来！このドキュメンタリーを見よの巻」 ※ダウンロードはこちらから     話題に出たやつです。     ●現在募集中の […]
 公式記事ページ: https://omocoro.jp/radio/209670/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/132/132.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編30「今日は夢の話をしても怒られない日！の巻」</title>
@@ -989,6 +1096,7 @@
       <description>ラジオ漫画犬血道編30「今日は夢の話をしても怒られない日！の巻」 ※ダウンロードはこちらから       店で飲むだけのイベント「BAR凸凸」 11月23日（土） 新宿ゴールデ […]
 公式記事ページ: https://omocoro.jp/radio/206850/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/131/131.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編29「怪談奇談を語りますの巻16」</title>
@@ -998,6 +1106,7 @@
       <description>ラジオ漫画犬血道編29「怪談奇談を語りますの巻16」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。怪談奇 […]
 公式記事ページ: https://omocoro.jp/radio/204343/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/130/130.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編28「クソライフハックで素晴らしい人生をの巻」</title>
@@ -1007,6 +1116,7 @@
       <description>ラジオ漫画犬血道編28「クソライフハックで素晴らしい人生をの巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下 […]
 公式記事ページ: https://omocoro.jp/radio/201577/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/129/129.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編27「ぼくのかんがえたさいきょうのふーどこーとの巻」</title>
@@ -1016,6 +1126,7 @@
       <description>ラジオ漫画犬血道編27「ぼくのかんがえたさいきょうのふーどこーとの巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお […]
 公式記事ページ: https://omocoro.jp/radio/198465/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/128/128.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編26「おれ、ばかだから、よくわかんねえけど…でウケたいの巻」</title>
@@ -1025,6 +1136,7 @@
       <description>ラジオ漫画犬血道編26「おれ、ばかだから、よくわかんねえけど…でウケたいの巻」」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/196586/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/127/127.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編25「都市伝説を作ろう！の巻」</title>
@@ -1034,6 +1146,7 @@
       <description>ラジオ漫画犬血道編25「都市伝説を作ろう！の巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。怪談奇談の […]
 公式記事ページ: https://omocoro.jp/radio/194106/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/126/126.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編24「怪談奇談を語ろうとはしましたの巻」</title>
@@ -1043,6 +1156,7 @@
       <description>ラジオ漫画犬血道編24「怪談奇談を語ろうとはしましたの巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。 […]
 公式記事ページ: https://omocoro.jp/radio/192070/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/125/125.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編23「実は分かっておりませんの巻」</title>
@@ -1052,6 +1166,7 @@
       <description>ラジオ漫画犬血道編23「実は分かっておりませんの巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。怪談奇 […]
 公式記事ページ: https://omocoro.jp/radio/188697/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/124/124.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編22「怪談奇談を語りますの巻15」</title>
@@ -1061,6 +1176,7 @@
       <description>ラジオ漫画犬血道編22「怪談奇談を語りますの巻15」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/185715/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/123/123.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編21「もうそれ漫画やんかいなの巻」</title>
@@ -1070,6 +1186,7 @@
       <description>ラジオ漫画犬血道編21「もうそれ漫画やんかいなの巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。怪談奇 […]
 公式記事ページ: https://omocoro.jp/radio/183310/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/122/122.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編20「ダンボールハウスノスタルジーの巻」</title>
@@ -1079,6 +1196,7 @@
       <description>ラジオ漫画犬血道編20「ダンボールハウスノスタルジーの巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。 […]
 公式記事ページ: https://omocoro.jp/radio/180673/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/121/121.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編19「デュオの世界の巻」</title>
@@ -1088,6 +1206,7 @@
       <description>ラジオ漫画犬血道編19「デュオの世界の巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。怪談奇談の類であ […]
 公式記事ページ: https://omocoro.jp/radio/178984/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/120/120.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編18「いや、ええねんで？ほんまに。別にええねん。うん、ほんま。ええねんけど…の巻」</title>
@@ -1097,6 +1216,7 @@
       <description>ラジオ漫画犬血道編18「いや、ええねんで？ほんまに。別にええねん。うん、ほんま。ええねんけど…の巻」 ※ダウンロードはこちらから   ●現在募集中のコーナー   「怪談・奇談」 ゾッとす […]
 公式記事ページ: https://omocoro.jp/radio/177236/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/119/119.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編17「僕の私のテラスハウス入門の巻」</title>
@@ -1106,6 +1226,7 @@
       <description>ラジオ漫画犬血道編17「僕の私のテラスハウス入門の巻」 ※ダウンロードはこちらから     【オマケ】みくのしん奇声mp3 自己責任でお願いします ※ダウンロードはこちら    […]
 公式記事ページ: https://omocoro.jp/radio/175350/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/118/118.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編16「俺達はまだせいぞを知らないの巻」</title>
@@ -1115,6 +1236,7 @@
       <description>ラジオ漫画犬血道編16「俺達はまだせいぞを知らないの巻」 ※ダウンロードはこちらから   画像ギャラリーにて「せいぞの喜怒哀楽」を公開しています どれがどの感情か当ててみて下さい   ● […]
 公式記事ページ: https://omocoro.jp/radio/173636/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/117/117.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編15「おやすみラジオの巻」</title>
@@ -1124,6 +1246,7 @@
       <description>ラジオ漫画犬血道編15「おやすみラジオの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。 […]
 公式記事ページ: https://omocoro.jp/radio/172333/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/116/116.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編14「怪談奇談を語りますの巻14」</title>
@@ -1133,6 +1256,7 @@
       <description>ラジオ漫画犬血道編14「怪談奇談を語りますの巻14」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/170424/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/115/115.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編13「卒業したい二人の巻」</title>
@@ -1142,6 +1266,7 @@
       <description>ラジオ漫画犬血道編13「卒業したい二人の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。 […]
 公式記事ページ: https://omocoro.jp/radio/170111/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/114/114.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編12「君は独りじゃないの巻」</title>
@@ -1151,6 +1276,7 @@
       <description>ラジオ漫画犬血道編12「君は独りじゃないの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい […]
 公式記事ページ: https://omocoro.jp/radio/169138/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/113/113.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編11「HELL-SEEの巻」</title>
@@ -1160,6 +1286,7 @@
       <description>ラジオ漫画犬血道編11「HELL-SEEの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい […]
 公式記事ページ: https://omocoro.jp/radio/167651/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/112/112.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編10「汝、匂わすことなかれ。の巻」</title>
@@ -1169,6 +1296,7 @@
       <description>ラジオ漫画犬血道編10「汝、匂わすことなかれ。の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/166279/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/111/111.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編09「インタ～ネット賞味期限検定の巻」</title>
@@ -1178,6 +1306,7 @@
       <description>ラジオ漫画犬血道編09「インタ～ネット賞味期限検定の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお […]
 公式記事ページ: https://omocoro.jp/radio/165174/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/110/110.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編08「物心のつく頃にの巻」</title>
@@ -1187,6 +1316,7 @@
       <description>ラジオ漫画犬血道編08「物心のつく頃にの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい。 […]
 公式記事ページ: https://omocoro.jp/radio/163660/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/109/109.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編07「怪談奇談を語りますの巻13」</title>
@@ -1196,6 +1326,7 @@
       <description>ラジオ漫画犬血道編07「怪談奇談を語りますの巻13」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/162035/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/108/108.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編06「火のないところに煙が立つ時代ぞの巻」</title>
@@ -1205,6 +1336,7 @@
       <description>ラジオ漫画犬血道編06「火のないところに煙が立つ時代ぞの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話 […]
 公式記事ページ: https://omocoro.jp/radio/161300/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/107/107.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編05「この世は屋根があればこその巻」</title>
@@ -1214,6 +1346,7 @@
       <description>ラジオ漫画犬血道編05「この世は屋根があればこその巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄 […]
 公式記事ページ: https://omocoro.jp/radio/158982/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/106/106.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編04「スケベ孔明からの手紙の巻」</title>
@@ -1223,6 +1356,7 @@
       <description>ラジオ漫画犬血道編04「スケベ孔明からの手紙の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下 […]
 公式記事ページ: https://omocoro.jp/radio/157685/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/105/105.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編03「非実在空間ラジオの巻」</title>
@@ -1232,6 +1366,7 @@
       <description>ラジオ漫画犬血道編03「非実在空間ラジオの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい […]
 公式記事ページ: https://omocoro.jp/radio/151386/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/104/104.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編02「怪談奇談を語りますの巻12」</title>
@@ -1241,6 +1376,7 @@
       <description>ラジオ漫画犬血道編02「怪談奇談を語りますの巻12」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/149569/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/103/103.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬血道編01「そして時は動き出すの巻」</title>
@@ -1250,6 +1386,7 @@
       <description>ラジオ漫画犬血道編01「そして時は動き出すの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さ […]
 公式記事ページ: https://omocoro.jp/radio/145002/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/102/102.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1530691479ea6u7.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編70「天の光はすべて星の巻」</title>
@@ -1259,6 +1396,7 @@
       <description>ラジオ漫画犬漂流編70「天の光はすべて星の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さい […]
 公式記事ページ: https://omocoro.jp/radio/141646/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/101/101.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編69「東京の巻」</title>
@@ -1268,6 +1406,7 @@
       <description>ラジオ漫画犬漂流編69「東京の巻」 ※ダウンロードはこちらから   ファンア～トのコーナー                                         （しょうさん）      […]
 公式記事ページ: https://omocoro.jp/radio/141086/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/100/100.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編68「それから…の巻」</title>
@@ -1277,6 +1416,7 @@
       <description>ラジオ漫画犬漂流編68「それから…の巻」 ※ダウンロードはこちらから   ファンア～トのコーナー （しょうさん）       孔雀王にも酒を与えんかぇ！ 港を失った船みたいになっとるがな！     […]
 公式記事ページ: https://omocoro.jp/radio/140342/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/099/099.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編67「怪談奇談を語りますの巻11」</title>
@@ -1286,6 +1426,7 @@
       <description>ラジオ漫画犬漂流編67「怪談奇談を語りますの巻11」 ※ダウンロードはこちらから   ファンア～トのコーナー （七鉢久さん）       すごいなー       興めよ（興味を持てよ） ２回目にし […]
 公式記事ページ: https://omocoro.jp/radio/139362/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/098/098.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編66「高齢化社会のビジネスチャンスの巻」</title>
@@ -1295,6 +1436,7 @@
       <description>ラジオ漫画犬漂流編66「高齢化社会のビジネスチャンスの巻」 ※ダウンロードはこちらから   ファンアートのコーナー （小魚さん）         ねこを吸いたいアサシン、というキャラ設定は個人的に […]
 公式記事ページ: https://omocoro.jp/radio/138647/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/097/097.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編65「カメラ係とファンアートの巻」</title>
@@ -1304,6 +1446,7 @@
       <description>ラジオ漫画犬漂流編65「カメラ係とファンアートの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/138033/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/096/096.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編64「ドラゴンボール・無の巻」</title>
@@ -1313,6 +1456,7 @@
       <description>ラジオ漫画犬漂流編64「ドラゴンボール・無の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な […]
 公式記事ページ: https://omocoro.jp/radio/137289/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/095/095.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編63「蝸牛の巻」</title>
@@ -1322,6 +1466,7 @@
       <description>ラジオ漫画犬漂流編63「蝸牛の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下さ […]
 公式記事ページ: https://omocoro.jp/radio/136350/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/094/094.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編62「誰の心にもギャルはおるの巻」</title>
@@ -1331,6 +1476,7 @@
       <description>ラジオ漫画犬漂流編62「誰の心にもギャルはおるの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/135676/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/093/093.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編61「この海外ドラマを見ておけばお前は大丈夫の巻」</title>
@@ -1340,6 +1486,7 @@
       <description>ラジオ漫画犬漂流編61「この海外ドラマを見ておけばお前は大丈夫の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話 […]
 公式記事ページ: https://omocoro.jp/radio/135214/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/092/092.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編60「淫夢四方山話の巻」</title>
@@ -1349,6 +1496,7 @@
       <description>ラジオ漫画犬漂流編60「淫夢四方山話の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお […]
 公式記事ページ: https://omocoro.jp/radio/134555/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/091/091.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編59「男子高校生を愛でし者再びの巻」</title>
@@ -1358,6 +1506,7 @@
       <description>ラジオ漫画犬漂流編59「男子高校生を愛でし者再びの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、 […]
 公式記事ページ: https://omocoro.jp/radio/134146/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/090/090.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編58「オモコロの入り方教えますの巻」</title>
@@ -1367,6 +1516,7 @@
       <description>ラジオ漫画犬漂流編58「オモコロの入り方教えますの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、 […]
 公式記事ページ: https://omocoro.jp/radio/133513/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/089/089.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編57「実在したのかあのお仕事の巻」</title>
@@ -1376,6 +1526,7 @@
       <description>ラジオ漫画犬漂流編57「実在したのかあのお仕事の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/132988/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/088/088.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編56「2018年最新ダイエットをご紹介しますの巻」</title>
@@ -1385,6 +1536,7 @@
       <description>ラジオ漫画犬漂流編56「2018年最新ダイエットをご紹介しますの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話 […]
 公式記事ページ: https://omocoro.jp/radio/132638/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/087/087.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編55「凸ノ高秀のベタ褒め映画評・韓国映画編の巻」</title>
@@ -1394,6 +1546,7 @@
       <description>ラジオ漫画犬漂流編55「凸ノ高秀のベタ褒め映画評・韓国映画編の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、 […]
 公式記事ページ: https://omocoro.jp/radio/131701/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/086/086.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編54「傾奇者がやって来たの巻」</title>
@@ -1403,6 +1556,7 @@
       <description>ラジオ漫画犬漂流編54「傾奇者がやって来たの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な […]
 公式記事ページ: https://omocoro.jp/radio/130601/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/085/085.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編53「怪談奇談を語りますの巻10」</title>
@@ -1412,6 +1566,7 @@
       <description>ラジオ漫画犬漂流編53「怪談奇談を語りますの巻10」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/130599/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/084/084.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編52「汝、人の性癖を憐れむなかれの巻」</title>
@@ -1421,6 +1576,7 @@
       <description>ラジオ漫画犬漂流編52「汝、人の性癖を憐れむなかれの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話 […]
 公式記事ページ: https://omocoro.jp/radio/129988/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/083/083.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編51「明けまして（ばかなのに風邪まで引いたらマル損じゃねえか）おめでとうございますの巻」</title>
@@ -1430,6 +1586,7 @@
       <description>ラジオ漫画犬漂流編51「明けまして（ばかなのに風邪まで引いたらマル損じゃねえか）おめでとうございますの巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー &amp;n […]
 公式記事ページ: https://omocoro.jp/radio/129596/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/082/082.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編50「恋のお悩み相談ダイヤル37564の巻」</title>
@@ -1439,6 +1596,7 @@
       <description>ラジオ漫画犬漂流編50「恋のお悩み相談ダイヤル37564の巻」 ※ダウンロードはこちらから       ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思 […]
 公式記事ページ: https://omocoro.jp/radio/128324/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/081/081.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編49「凸ノマンスーンのストロング・ゼロラジオの巻」</title>
@@ -1448,6 +1606,7 @@
       <description>ラジオ漫画犬漂流編49「凸ノマンスーンのストロング・ゼロラジオの巻」 ※ダウンロードはこちらから   戦が始まる       ●現在募集中のコーナー   「 […]
 公式記事ページ: https://omocoro.jp/radio/127828/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/080/080.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編48「それはもはや無個性なのではの巻」</title>
@@ -1457,6 +1616,7 @@
       <description>ラジオ漫画犬漂流編48「それはもはや無個性なのではの巻」 ※ダウンロードはこちらから         ●現在募集中のコーナー   「怪談・奇談」 ゾッとする […]
 公式記事ページ: https://omocoro.jp/radio/127240/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/079/079.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編47「もう一度ラブライブ！の巻」</title>
@@ -1466,6 +1626,7 @@
       <description>ラジオ漫画犬漂流編47「もう一度ラブライブ！の巻」 ※ダウンロードはこちらから   ラブライブ！の登場人物たち（著作権の関係上、鮫亀先生のイラストでご紹介しています）   μ&amp;#8217 […]
 公式記事ページ: https://omocoro.jp/radio/125784/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/078/078.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編46「おたより祭り～おしり納豆の章～の巻」</title>
@@ -1475,6 +1636,7 @@
       <description>ラジオ漫画犬漂流編46「おたより祭り～おしり納豆の章～の巻」 ※ダウンロードはこちらから   注：収録では前編ラブライブ！回で後編おたより回だったのですが、編集上の理由から前後編が逆になっており、 […]
 公式記事ページ: https://omocoro.jp/radio/125779/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/077/077.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編45「シュレディンガーの金玉の巻」</title>
@@ -1484,6 +1646,7 @@
       <description>ラジオ漫画犬漂流編45「シュレディンガーの金玉の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ […]
 公式記事ページ: https://omocoro.jp/radio/125363/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/076/076.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編44「俺なりのファントムペインの巻」</title>
@@ -1493,6 +1656,7 @@
       <description>ラジオ漫画犬漂流編44「俺なりのファントムペインの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を開催します みん […]
 公式記事ページ: https://omocoro.jp/radio/124865/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/075/075.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編43「かけたくて秋の巻」</title>
@@ -1502,6 +1666,7 @@
       <description>ラジオ漫画犬漂流編43「かけたくて秋の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を開催します みんなはどこでピ […]
 公式記事ページ: https://omocoro.jp/radio/124086/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/074/074.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編42「怪談奇談を語りますの巻9」</title>
@@ -1511,6 +1676,7 @@
       <description>ラジオ漫画犬漂流編42「怪談奇談を語りますの巻9」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を開催します みんなは […]
 公式記事ページ: https://omocoro.jp/radio/123539/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/073/073.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編41「みんなあつまれ！俺たち花の就活してない組の巻」</title>
@@ -1520,6 +1686,7 @@
       <description>ラジオ漫画犬漂流編41「みんなあつまれ！俺たち花の就活してない組の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を […]
 公式記事ページ: https://omocoro.jp/radio/123341/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/072/072.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編40「そうさ100％ふりんの巻」</title>
@@ -1529,6 +1696,7 @@
       <description>ラジオ漫画犬漂流編40「そうさ100％ふりんの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を開催します みんなは […]
 公式記事ページ: https://omocoro.jp/radio/122823/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/071/071.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編39「男一匹ラブライバーの巻」</title>
@@ -1538,6 +1706,7 @@
       <description>ラジオ漫画犬漂流編39「男一匹ラブライバーの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を開催します みんなはど […]
 公式記事ページ: https://omocoro.jp/radio/121869/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/070/070.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編38「謎の男・孔雀王登場の巻」</title>
@@ -1547,6 +1716,7 @@
       <description>ラジオ漫画犬漂流編38「謎の男・孔雀王登場の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を開催します みんなはど […]
 公式記事ページ: https://omocoro.jp/radio/120670/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/069/069.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編37「フジロックに行かない方の人生の巻」</title>
@@ -1556,6 +1726,7 @@
       <description>ラジオ漫画犬漂流編37「フジロックに行かない方の人生の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を開催します  […]
 公式記事ページ: https://omocoro.jp/radio/120015/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/068/068.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編36「俺はかわいそうじゃねえ！！！の巻」</title>
@@ -1565,6 +1736,7 @@
       <description>ラジオ漫画犬漂流編36「俺はかわいそうじゃねえ！！！の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を開催します  […]
 公式記事ページ: https://omocoro.jp/radio/119784/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/067/067.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編35「24時間やる方のテレビではやらない方の話の巻」</title>
@@ -1574,6 +1746,7 @@
       <description>ラジオ漫画犬漂流編35「24時間やる方のテレビではやらない方の話の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるんだ総選挙」を […]
 公式記事ページ: https://omocoro.jp/radio/118895/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/066/066.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編34「歌い手さんに話を聞こう！（モテるの？儲かるの？聞かさんかい）の巻」</title>
@@ -1583,6 +1756,7 @@
       <description>ラジオ漫画犬漂流編34「歌い手さんに話を聞こう！（モテるの？儲かるの？聞かさんかい）の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌ […]
 公式記事ページ: https://omocoro.jp/radio/118338/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/065/065.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編33「お前らAVどこでヌいてるんだ総選挙を開催しますの巻・前編」</title>
@@ -1592,6 +1766,7 @@
       <description>ラジオ漫画犬漂流編33「お前らAVどこでヌいてるんだ総選挙を開催しますの巻・前編」 ※ダウンロードはこちらから     ●現在募集中のコーナー   「お前らAVどこでヌいてるん […]
 公式記事ページ: https://omocoro.jp/radio/117209/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/064/064.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編32「猿を相手に紳士のゲームはしないの巻」</title>
@@ -1601,6 +1776,7 @@
       <description>ラジオ漫画犬漂流編32「猿を相手に紳士のゲームはしないの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議 […]
 公式記事ページ: https://omocoro.jp/radio/117067/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/063/063.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編31「漢の修行場グランドキャバレーの巻」</title>
@@ -1610,6 +1786,7 @@
       <description>ラジオ漫画犬漂流編31「漢の修行場グランドキャバレーの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な […]
 公式記事ページ: https://omocoro.jp/radio/116492/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/062/062.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編30「怪談奇談を語りますの巻8」</title>
@@ -1619,6 +1796,7 @@
       <description>ラジオ漫画犬漂流編30「怪談奇談を語りますの巻8」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇妙 […]
 公式記事ページ: https://omocoro.jp/radio/115577/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/061/061.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編29「うっかりすると腐っちゃう！夏だ！このゾンビ映画を見ようの巻」</title>
@@ -1628,6 +1806,7 @@
       <description>ラジオ漫画犬漂流編27「うっかりすると腐っちゃう！夏だ！このゾンビ映画を見ようの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談 […]
 公式記事ページ: https://omocoro.jp/radio/115450/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/060/060.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編28「凸ノ高秀の喉カスカスラジオの巻」</title>
@@ -1637,6 +1816,7 @@
       <description>ラジオ漫画犬漂流編27「凸ノ高秀の喉カスカスラジオの巻」」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な […]
 公式記事ページ: https://omocoro.jp/radio/114984/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/059/059.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編27「怪談奇談を語りますの巻7」</title>
@@ -1646,6 +1826,7 @@
       <description>ラジオ漫画犬漂流編27「怪談奇談を語りますの巻7」」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/114526/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/058/058.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編26「暗黒大陸インスタグラムの巻」</title>
@@ -1655,6 +1836,7 @@
       <description>ラジオ漫画犬漂流編26「暗黒大陸インスタグラムの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/113862/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/057/057.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編25「青春の輝きに焼かれし者の巻」</title>
@@ -1664,6 +1846,7 @@
       <description>ラジオ漫画犬漂流編25「青春の輝きに焼かれし者の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/113291/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/056/056.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編24「梅雨だ！重いお便り祭りの巻」</title>
@@ -1673,6 +1856,7 @@
       <description>ラジオ漫画犬漂流編24「梅雨だ！重いお便り祭りの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇 […]
 公式記事ページ: https://omocoro.jp/radio/112949/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/055/055.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編23「おしっこ煙にご用心の巻」</title>
@@ -1682,6 +1866,7 @@
       <description>ラジオ漫画犬漂流編23「おしっこ煙にご用心の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇妙な [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/112299/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/054/054.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編22「興めよの巻」</title>
@@ -1691,6 +1876,7 @@
       <description>ラジオ漫画犬漂流編22「興めよの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ下 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/111703/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/053/053.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編21「漢ドアホウぱんちら語りの巻」</title>
@@ -1700,6 +1886,7 @@
       <description>ラジオ漫画犬漂流編21「漢ドアホウぱんちら語りの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/111074/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/052/052.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編20「20回記念大長編・現代童貞の基礎知識お教えしますの巻」</title>
@@ -1709,6 +1896,7 @@
       <description>ラジオ漫画犬漂流編20「20回記念大長編・現代童貞の基礎知識お教えしますの巻」 ※ダウンロードはこちらから   死ぬほど長いので、ざっくりと内容をお伝えします。 1：20～　りょーすけくんの活動内 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/110587/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/051/051.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編19「怪談奇談を語りますの巻6」</title>
@@ -1718,6 +1906,7 @@
       <description>ラジオ漫画犬漂流編19「怪談奇談を語りますの巻6」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇妙 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/109980/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/050/050.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編18「傲慢は罪の巻」</title>
@@ -1727,6 +1916,7 @@
       <description>ラジオ漫画犬漂流編18「傲慢は罪の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお寄せ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/109318/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/049/049.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編17「俺達は真面目にスケベな話をしているんだの巻・後編」</title>
@@ -1736,6 +1926,7 @@
       <description>ラジオ漫画犬漂流編17「俺達は真面目にスケベな話をしているんだの巻・後編」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッと [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/108858/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/048/048.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編16「俺達は真面目にスケベな話をしているんだの巻・前編」</title>
@@ -1745,6 +1936,7 @@
       <description>ラジオ漫画犬漂流編16「俺達は真面目にスケベな話をしているんだの巻・前編」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッと [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/108460/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/047/047.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編15「結婚式ってやつにひとこと言いたいの巻」</title>
@@ -1754,6 +1946,7 @@
       <description>ラジオ漫画犬漂流編15「結婚式ってやつにひとこと言いたいの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/107798/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/046/046.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編14「前の車を追ってくれる街OSAKAの巻」</title>
@@ -1763,6 +1956,7 @@
       <description>ラジオ漫画犬漂流編14「前の車を追ってくれる街OSAKAの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/107299/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/045/045.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編13「ラジオで学ぼうシリーズ～りこん～の巻」</title>
@@ -1772,6 +1966,7 @@
       <description>ラジオ漫画犬漂流編13「ラジオで学ぼうシリーズ～りこん～の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/106336/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/044/044.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編12「アマゾンレビュー逆算クイズ王決定戦の巻」</title>
@@ -1781,6 +1976,7 @@
       <description>ラジオ漫画犬漂流編12「アマゾンレビュー逆算クイズ王決定戦の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/106227/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/043/043.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編11「僕の宗教にようこその巻」</title>
@@ -1790,6 +1986,7 @@
       <description>ラジオ漫画犬漂流編11「僕の宗教にようこその巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇妙な [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/105214/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/042/042.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編10「そのタイミングでええカップ麺食う人の巻」</title>
@@ -1799,6 +1996,7 @@
       <description>ラジオ漫画犬漂流編10「そのタイミングでええカップ麺食う人の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/104488/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/041/041.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編09「優しくなりたい～2017・春～の巻」</title>
@@ -1808,6 +2006,7 @@
       <description>ラジオ漫画犬漂流編09「優しくなりたい～2017・春～の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/104486/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/040/040.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編08「深夜ファミレス百鬼夜行の巻」</title>
@@ -1817,6 +2016,7 @@
       <description>ラジオ漫画犬漂流編08「深夜ファミレス百鬼夜行の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/103396/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/039/039.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編07「暮らしのお役立ち情報を発信するラジオを目指すラジオの巻」</title>
@@ -1826,6 +2026,7 @@
       <description>ラジオ漫画犬漂流編07「暮らしのお役立ち情報を発信するラジオを目指すラジオの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」  [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/103394/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/038/038.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編06「怪談奇談を語りますの巻5」</title>
@@ -1835,6 +2036,7 @@
       <description>ラジオ漫画犬漂流編06「怪談奇談を語りますの巻5」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇妙 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/101971/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/037/037.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編05「試される大地からの刺客の巻」</title>
@@ -1844,6 +2046,7 @@
       <description>ラジオ漫画犬漂流編05「試される大地からの刺客の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/101968/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/036/036.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編04「緊急報道！あの世界一モテる仕事に今起こっていることの巻」</title>
@@ -1853,6 +2056,7 @@
       <description>ラジオ漫画犬漂流編04「緊急報道！あの世界一モテる仕事に今起こっていることの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」  [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/101084/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/035/035.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編03「気を付けろ！奴が男子高校生を狙っている！の巻（後編）」</title>
@@ -1862,6 +2066,7 @@
       <description>ラジオ漫画犬漂流編03「気を付けろ！奴が男子高校生を狙っている！の巻（後編）」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/100527/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/034/034.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編02「気を付けろ！奴が男子高校生を狙っている！の巻（前編）」</title>
@@ -1871,6 +2076,7 @@
       <description>ラジオ漫画犬漂流編02「気を付けろ！奴が男子高校生を狙っている！の巻（前編）」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/100525/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/033/033.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>ラジオ漫画犬漂流編01「帰って来た男の巻」</title>
@@ -1880,6 +2086,7 @@
       <description>ラジオ漫画犬漂流編01「帰って来た男の巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「怪談・奇談」 ゾッとする話、不思議な話、奇妙な話をお [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/99971/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/032/032.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬031「エンディングまで泣くんじゃないの巻」</title>
@@ -1889,6 +2096,7 @@
       <description>凸ノ・カメントツのラジオ漫画犬031「エンディングまで泣くんじゃないの巻」 ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読ん [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/99145/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/031/031.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬030「三十路と女子高生の恋愛はアリなのかどうなのかって話・完結編の巻」</title>
@@ -1898,6 +2106,7 @@
       <description>第30回「三十路と女子高生の恋愛はアリなのかどうなのかって話・完結編の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/98396/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/030/030.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬029「散歩犬の巻」</title>
@@ -1907,6 +2116,7 @@
       <description>第29回「散歩犬の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイトルが思い出せな [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/97613/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/029/029.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬028「どうするどうなる漫画犬の巻」</title>
@@ -1916,6 +2126,7 @@
       <description>第28回「どうするどうなる漫画犬の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/96691/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/028/028.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬027「インターネットで有名ということの巻」</title>
@@ -1925,6 +2136,7 @@
       <description>第27回「インターネットで有名ということの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうし [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/96636/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/027/027.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬026「みんなの前で話しますの巻」</title>
@@ -1934,6 +2146,7 @@
       <description>第26回「みんなの前で話しますの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイト [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/95877/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/026/026.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬025「怪談奇談を語りますの巻4」</title>
@@ -1943,6 +2156,7 @@
       <description>第25回「怪談奇談を語りますの巻4」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイト [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/95071/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/025/025.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬024「お前は作品をラブレター代わりに使ったことがあるかの巻」</title>
@@ -1952,6 +2166,7 @@
       <description>第24回「お前は作品をラブレター代わりに使ったことがあるかの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだこと [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/95069/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/024/024.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬023「悩める女子高生のお便りに悩める二人の巻」</title>
@@ -1961,6 +2176,7 @@
       <description>第23回「悩める女子高生のお便りに悩める二人の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、ど [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/94633/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/023/023.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬022「日本で最もアツいフェスの巻」</title>
@@ -1970,6 +2186,7 @@
       <description>第22回「日本で最もアツいフェスの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/94132/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/022/022.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬021「カメントツが金髪になったけど仮面かぶってるからほとんど見えねえの巻」</title>
@@ -1979,6 +2196,7 @@
       <description>第21回「カメントツが金髪になったけど仮面かぶってるからほとんど見えねえの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」  [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/93516/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/021/021.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬020「性の秋『なんかある』祭の巻」</title>
@@ -1988,6 +2206,7 @@
       <description>第20回「性の秋『なんかある』祭の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/91967/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/020/020.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬019「彼氏にオススメしたい漫画を選ぶ2人の巻」</title>
@@ -1997,6 +2216,7 @@
       <description>第19回「彼氏にオススメしたい漫画を選ぶ2人の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、ど [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/91964/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/019/019.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬018「怪談奇談を語りますの巻3」</title>
@@ -2006,6 +2226,7 @@
       <description>第18回「怪談奇談を語りますの巻3」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイト [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/90884/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/018/018.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬017「どいつもこいつも色恋沙汰が好きだなの巻」</title>
@@ -2015,6 +2236,7 @@
       <description>第17回「どいつもこいつも色恋沙汰が好きだなの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、ど [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/90847/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/017/017.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬016「友達の作り方を考える2人の巻」</title>
@@ -2024,6 +2246,7 @@
       <description>第16回「友達の作り方を考える2人の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/90425/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/016/016.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬015「シン・ゴジラと女子高生の巻」</title>
@@ -2033,6 +2256,7 @@
       <description>第15回「「シン・ゴジラと女子高生の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/88953/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/015/015.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬014「良い子の疑問・イベントって儲かるの？の巻」</title>
@@ -2042,6 +2266,7 @@
       <description>第14回「「良い子の疑問・イベントって儲かるの？の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/88943/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/014/014.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬013「三十路と女子高生の恋愛はアリなのかどうなのかって話の巻」</title>
@@ -2051,6 +2276,7 @@
       <description>第13回「「三十路と女子高生の恋愛はアリなのかどうなのかって話の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/87126/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/013/013.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬012「怪談奇談を語りますの巻2」</title>
@@ -2060,6 +2286,7 @@
       <description>第12回「「怪談奇談を語りますの巻2」   ※ダウンロードはこちらから   上記怪談回に出てた画像を公開します。（クリックで開きます） 1　　2 くれぐれも聴いた後にご覧下さい。   ● [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/85861/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/012/012.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬011「女装の話をし過ぎてしまった二人の巻」</title>
@@ -2069,6 +2296,7 @@
       <description>第11回「「女装の話をし過ぎてしまった二人の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どう [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/87122/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/011/011.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬010「性癖の扉をドンドン開けていきたいの巻」</title>
@@ -2078,6 +2306,7 @@
       <description>第10回「「性癖の扉をドンドン開けていきたいの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、ど [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/85854/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/010/010.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬009「OLみたいなことを言い出したカメントツの巻」</title>
@@ -2087,6 +2316,7 @@
       <description>第9回「OLみたいなことを言い出したカメントツの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/85848/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/009/009.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬008「カメントツのナンパと凸ノのヒッチハイクの巻」</title>
@@ -2096,6 +2326,7 @@
       <description>第8回「カメントツのナンパと凸ノのヒッチハイクの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/85331/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/008/008.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬007「どんな10代だったのか喋ろうの巻」</title>
@@ -2105,6 +2336,7 @@
       <description>第7回「どんな10代だったのか喋ろうの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしても [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/85054/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/007/007.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬006「怪談奇談を語りますの巻」</title>
@@ -2114,6 +2346,7 @@
       <description>第6回「怪談奇談を語りますの巻   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイトルが思 [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/84419/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/006/006.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬005「モテるための小細工の巻」</title>
@@ -2123,6 +2356,7 @@
       <description>第5回「モテるための小細工の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうしてもタイトルが [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/83827/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/005/005.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬004「シモダさんと初体験の話をしようの巻」</title>
@@ -2132,6 +2366,7 @@
       <description>第4回「シモダさんと初体験の話をしようの巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけど、どうして [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/82992/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/004/004.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬003「嬉しくてついすぐにお便り紹介してしまう二人の巻」</title>
@@ -2141,6 +2376,7 @@
       <description>第3回「嬉しくてついすぐにお便り紹介してしまう二人の巻」   ※ダウンロードはこちらから     ●現在募集中のコーナー     「漫画探偵」 「昔読んだことがあるけ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/82728/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/003/003.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬002「下手くそな大阪弁に怒る大阪人に怒り、発音が変な英語に怒る日本人に怒るの巻」</title>
@@ -2150,6 +2386,7 @@
       <description>第2回「下手くそな大阪弁に怒る大阪人に怒り、発音が変な英語に怒る日本人に怒るの巻」   ※ダウンロードはこちらから     ◆電子おはがき◆ ご意見ご感想お待ちしてます！    [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/81914/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/002/002.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
     <item>
       <title>凸ノ・カメントツのラジオ漫画犬001「漫画家らしき二人が漫画の話をするとも限らないやつ始まりますの巻」</title>
@@ -2159,6 +2396,7 @@
       <description>第1回「漫画家らしき二人が漫画の話をするとも限らないやつ始まります」   ※ダウンロードはこちらから     ◆電子おはがき◆ ご意見ご感想お待ちしてます！      [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/80607/</description>
       <enclosure url="https://omocoro.heteml.net/radio/maninu/001/001.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/mangaken-cover.png"/>
     </item>
   </channel>
 </rss>

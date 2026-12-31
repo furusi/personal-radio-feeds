@@ -8,7 +8,7 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/soldier-radio.xml" rel="self" type="application/rss+xml"/>
     <description>ソルジャーラジオ（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
     <itunes:author>オモコロ</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
@@ -35,6 +35,7 @@
       <description>【13】「エレベーターの落書き / 友達のライブ」   ※音源ダウンロードはこちら     OP『小林私 / 生活』 Twitter　フルで聴く ED『フクタロー / カウンター』 Twit […]
 公式記事ページ: https://omocoro.jp/radio/321849/</description>
       <enclosure url="https://omocoro.heteml.net/radio/yoropen/soldier/014/soldier13.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/12/1638620995ahtgk.jpg"/>
     </item>
     <item>
       <title>【12】ソルジャーラジオ「かつて存在した『黒目線村』の話」</title>
@@ -71,6 +72,7 @@
       <description>【09】「鬼滅の刃」 (動画版では話題ごとに参考画像が表示される事があります)   ※音源ダウンロードはこちら     OP『小林私 / 生活』 Twitter　フルで聴く ED『フクタロー […]
 公式記事ページ: https://omocoro.jp/radio/312110/</description>
       <enclosure url="https://omocoro.heteml.net/radio/yoropen/soldier/010/soldier09.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/08/16287759863dfcp-1120x630.png"/>
     </item>
     <item>
       <title>【08】ソルジャーラジオ「アイドルマスターシャイニーカラーズ」</title>
@@ -80,6 +82,7 @@
       <description>【08】「アイドルマスターシャイニーカラーズ」 (動画版では話題ごとに参考画像が表示される事があります)   ※音源ダウンロードはこちら     OP『小林私 / 生活』 Twitter　フ […]
 公式記事ページ: https://omocoro.jp/radio/309710/</description>
       <enclosure url="https://omocoro.heteml.net/radio/yoropen/soldier/009/soldier08.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/09/1632558117cihaz.jpg"/>
     </item>
     <item>
       <title>【07】ソルジャーラジオ「うっかり裏垢の名前言っちゃった」</title>
@@ -89,6 +92,7 @@
       <description>【07】「うっかり裏垢の名前言っちゃった」 (動画版では話題ごとに参考画像が表示される事があります)   ※音源ダウンロードはこちら     OP『小林私 / 生活』 Twitter　フルで […]
 公式記事ページ: https://omocoro.jp/radio/307561/</description>
       <enclosure url="https://omocoro.heteml.net/radio/yoropen/soldier/008/soldier07.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/09/1631357757dxcsn.jpg"/>
     </item>
     <item>
       <title>【06】ソルジャーラジオ「Fate/帰省バイト」</title>
@@ -107,6 +111,7 @@
       <description>【05】「でかくなったな小僧……（物理）」 (動画版では話題ごとに参考画像が表示される事があります)   ※ダウンロードはこちらから     OP『小林私 / 生活』 […]
 公式記事ページ: https://omocoro.jp/radio/303490/</description>
       <enclosure url="https://omocoro.heteml.net/radio/yoropen/soldier/006/soldier05.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/08/1628952001e4in8.jpg"/>
     </item>
     <item>
       <title>【04】ソルジャーラジオ「能力者になれるレストランに行きました」</title>
@@ -116,6 +121,7 @@
       <description>【04】「能力者になれるレストランに行きました」 (動画版では話題ごとに参考画像が表示される事があります)   ※ダウンロードはこちらから     OP『小林私 / 生活』 Twitter　 […]
 公式記事ページ: https://omocoro.jp/radio/301522/</description>
       <enclosure url="https://omocoro.heteml.net/radio/yoropen/soldier/005/soldier04.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/15439981306vhil.jpg"/>
     </item>
     <item>
       <title>【03】ソルジャーラジオ「ソルジャーロンパ　絶望のバイト先とポヨポヨの大学生」</title>

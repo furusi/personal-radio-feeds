@@ -8,13 +8,13 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/iuteruma.xml" rel="self" type="application/rss+xml"/>
     <description>長島と加藤のイうてるマにイっちゃってる（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
     <itunes:author>長島 / 加藤</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://furusi.github.io/personal-radio-feeds/feeds/iuteruma.png"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     <image>
-      <url>https://furusi.github.io/personal-radio-feeds/feeds/iuteruma.png</url>
+      <url>https://omocoro.jp/assets/uploads/1528192690dvnss.jpg</url>
       <title>長島・加藤のイうてるマにイっちゃってる</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
@@ -521,6 +521,7 @@
       <description>第131回「名探偵シちゃってる」 ※ダウンロードはこちらから  音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコーナー ▼越えメシ あなたのとっ […]
 公式記事ページ: https://omocoro.jp/radio/263171/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/131/itm_131.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2020/12/16074060329h4o9-800x439.jpg"/>
     </item>
     <item>
       <title>【130】長島・加藤のイうてるマにイっちゃってる「何も言えなくナっちゃってる」</title>
@@ -809,6 +810,7 @@
       <description>第99回「世界に多様なリスナーいちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募 […]
 公式記事ページ: https://omocoro.jp/radio/230481/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/099/itm_99.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2020/04/15880665483z6hh-800x450.jpg"/>
     </item>
     <item>
       <title>【098】長島・加藤のイうてるマにイっちゃってる「世界に多様なリスナーいちゃってる」</title>
@@ -827,6 +829,7 @@
       <description>﻿   第97回「あつ森プレゼン見失っちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り […]
 公式記事ページ: https://omocoro.jp/radio/227110/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/097/itm_97.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2020/04/15868540114e8ih.jpg"/>
     </item>
     <item>
       <title>【096】長島・加藤のイうてるマにイっちゃってる「リモートしちゃってる」</title>
@@ -962,6 +965,7 @@
       <description>第80回「ハゲのいいこと知っちゃってる」※ゲスト：戸部マミヤ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naoth […]
 公式記事ページ: https://omocoro.jp/radio/212205/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/080/itm_80.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【079】長島・加藤のイうてるマにイっちゃってる「脇役になりたくナっちゃってる」</title>
@@ -971,6 +975,7 @@
       <description>第79回「脇役になりたくナっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現 […]
 公式記事ページ: https://omocoro.jp/radio/211544/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/079/itm_79.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【078】長島・加藤のイうてるマにイっちゃってる「妹の方に意識がイっちゃってる」※ゲスト：オケモト</title>
@@ -980,6 +985,7 @@
       <description>第78回「妹の方に意識がイっちゃってる」※ゲスト：オケモト ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothe […]
 公式記事ページ: https://omocoro.jp/radio/210099/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/078/itm_78.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【077】長島・加藤のイうてるマにイっちゃってる「カニ鮭ハラスちらし丼食べすぎちゃってる」</title>
@@ -989,6 +995,7 @@
       <description>第77回「カニ鮭ハラスちらし丼食べすぎちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiz […]
 公式記事ページ: https://omocoro.jp/radio/209191/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/077/itm_77.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【076】長島・加藤のイうてるマにイっちゃってる「太樹苑本店にイっちゃってる」※ゲスト：らむ屋敷</title>
@@ -998,6 +1005,7 @@
       <description>第76回「太樹苑本店にイっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在 […]
 公式記事ページ: https://omocoro.jp/radio/207452/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/076/itm_76.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【075】長島・加藤のイうてるマにイっちゃってる「キムタクになるまで2ヵ月キっちゃってる」</title>
@@ -1007,6 +1015,7 @@
       <description>第75回「キムタクになるまで2ヵ月キっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiz […]
 公式記事ページ: https://omocoro.jp/radio/206303/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/075/itm_75.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【074】長島・加藤のイうてるマにイっちゃってる「真面目に勝負に向き合っちゃってる」※ゲスト：かまど</title>
@@ -1016,6 +1025,7 @@
       <description>第74回「真面目に勝負に向き合っちゃってる」※ゲスト：かまど ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naoth […]
 公式記事ページ: https://omocoro.jp/radio/204928/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/074/itm_74.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【073】長島・加藤のイうてるマにイっちゃってる「ギャグに前向きにナっちゃってる」</title>
@@ -1025,6 +1035,7 @@
       <description>第73回「ギャグに前向きにナっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ）  […]
 公式記事ページ: https://omocoro.jp/radio/203558/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/073/itm_73.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【072】長島・加藤のイうてるマにイっちゃってる「情報源にナっちゃってる」※ゲスト：電気バチ</title>
@@ -1034,6 +1045,7 @@
       <description>第72回「情報源にナっちゃってる」※ゲスト：電気バチ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelai […]
 公式記事ページ: https://omocoro.jp/radio/202120/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/072/itm_72.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【071】長島・加藤のイうてるマにイっちゃってる「高学歴でギンギンにナっちゃってる」</title>
@@ -1043,6 +1055,7 @@
       <description>第71回「高学歴でギンギンにナっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） […]
 公式記事ページ: https://omocoro.jp/radio/200725/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/071/itm_71.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【070】長島・加藤のイうてるマにイっちゃってる「改めて凄さ感じさせられちゃってる」※ゲスト：山下ラジ男</title>
@@ -1052,6 +1065,7 @@
       <description>第70回「改めて凄さ感じさせられちゃってる」※ゲスト：山下ラジ男 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/nao […]
 公式記事ページ: https://omocoro.jp/radio/199237/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/070/itm_70.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【069】長島・加藤のイうてるマにイっちゃってる「暴力されちゃってる」</title>
@@ -1061,6 +1075,7 @@
       <description>第69回「暴力されちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募 […]
 公式記事ページ: https://omocoro.jp/radio/198216/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/069/itm_69.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【068】長島・加藤のイうてるマにイっちゃってる「天気の子感想会しちゃってる」※ゲスト：マンスーン</title>
@@ -1070,6 +1085,7 @@
       <description>﻿     第68回「天気の子感想会しちゃってる」※ゲスト：マンスーン ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naot […]
 公式記事ページ: https://omocoro.jp/radio/197178/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/068/itm_68.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【067】長島・加藤のイうてるマにイっちゃってる「心中穏やかじゃなくナっちゃってる」</title>
@@ -1079,6 +1095,7 @@
       <description>第67回「心中穏やかじゃなくナっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） […]
 公式記事ページ: https://omocoro.jp/radio/196116/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/067/itm_67.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【066】長島・加藤のイうてるマにイっちゃってる「しげ谷がらむ屋敷ってる」ゲスト：らむ屋敷</title>
@@ -1088,6 +1105,7 @@
       <description>第66回「しげ谷がらむ屋敷ってる」ゲスト：らむ屋敷 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiz […]
 公式記事ページ: https://omocoro.jp/radio/194545/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/066/itm_66.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【065】長島・加藤のイうてるマにイっちゃってる「イうてるマにアゲちゃってる」</title>
@@ -1097,6 +1115,7 @@
       <description>第65回「イうてるマにアゲちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在 […]
 公式記事ページ: https://omocoro.jp/radio/193529/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/065/itm_65.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【064】長島・加藤のイうてるマにイっちゃってる「優雅が重ねちゃってる」※ゲスト：凸ノ</title>
@@ -1106,6 +1125,7 @@
       <description>第64回「優雅が重ねちゃってる」※ゲスト：凸ノ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza  […]
 公式記事ページ: https://omocoro.jp/radio/192412/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/064/itm_64.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【063】長島・加藤のイうてるマにイっちゃってる「イうてるマに老イちゃってる」</title>
@@ -1115,6 +1135,7 @@
       <description>第63回「イうてるマに老イちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在 […]
 公式記事ページ: https://omocoro.jp/radio/191292/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/063/itm_63.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【062】長島・加藤のイうてるマにイっちゃってる「オトメの姿勢に一本イっちゃってる」※ゲスト：はじめ</title>
@@ -1124,6 +1145,7 @@
       <description>第62回「オトメの姿勢に一本イっちゃってる」※ゲスト：はじめ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naoth […]
 公式記事ページ: https://omocoro.jp/radio/189823/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/062/itm_62.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【061】長島・加藤のイうてるマにイっちゃってる「どっちから聴いてもイっちゃってる」</title>
@@ -1133,6 +1155,7 @@
       <description>第61回「どっちから聴いてもイっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） […]
 公式記事ページ: https://omocoro.jp/radio/187658/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/061/itm_61.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【060】長島・加藤のイうてるマにイっちゃってる「カルチャーの好み困惑しすギちゃってる」※ゲスト：ヤスミノ</title>
@@ -1142,6 +1165,7 @@
       <description>﻿     第60回「カルチャーの好み困惑しすギちゃってる」※ゲスト：ヤスミノ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/ […]
 公式記事ページ: https://omocoro.jp/radio/186451/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/060/itm_60.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【059】長島・加藤のイうてるマにイっちゃってる「仰り認めちゃってる」</title>
@@ -1151,6 +1175,7 @@
       <description>第59回「仰り認めちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募 […]
 公式記事ページ: https://omocoro.jp/radio/184738/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/059/itm_59.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【058】長島・加藤のイうてるマにイっちゃってる「仰る通り出なくナっちゃってる」※ゲスト：野田せいぞ</title>
@@ -1160,6 +1185,7 @@
       <description>第58回「仰る通り出なくナっちゃってる」※ゲスト：野田せいぞ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza  […]
 公式記事ページ: https://omocoro.jp/radio/183838/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/058/itm_58.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【057】長島・加藤のイうてるマにイっちゃってる「粋見つけちゃってる」</title>
@@ -1169,6 +1195,7 @@
       <description>第57回「粋見つけちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコーナー […]
 公式記事ページ: https://omocoro.jp/radio/182692/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/057/itm_57.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【056】長島・加藤のイうてるマにイっちゃってる「ノーリミットしすぎちゃってる」※ゲスト：瀧ケ崎</title>
@@ -1178,6 +1205,7 @@
       <description>第56回「ノーリミットしすぎちゃってる」※ゲスト：瀧ヶ崎 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ）  […]
 公式記事ページ: https://omocoro.jp/radio/181857/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/056/itm_56.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【055】長島・加藤のイうてるマにイっちゃってる「イうたかないけどイっちゃってる」</title>
@@ -1187,6 +1215,7 @@
       <description>第55回「イうたかないけどイっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集 […]
 公式記事ページ: https://omocoro.jp/radio/180512/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/055/itm_55.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【054】長島・加藤のイうてるマにイっちゃってる「脳事故るより虫歯イヤがっちゃってる」※ゲスト：地球のお魚ぽんちゃん</title>
@@ -1196,6 +1225,7 @@
       <description>第54回「脳事故るより虫歯イヤがっちゃってる」※ゲスト：地球のお魚ぽんちゃん ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naot […]
 公式記事ページ: https://omocoro.jp/radio/179342/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/054/itm_54.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【053】長島・加藤のイうてるマにイっちゃってる「丸っと1年経っちゃってる」</title>
@@ -1205,6 +1235,7 @@
       <description>第53回「丸っと1年経っちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコ […]
 公式記事ページ: https://omocoro.jp/radio/178679/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/053/itm_53.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【052】長島・加藤のイうてるマにイっちゃってる「知性と可能性溢れちゃってる」※ゲスト：リックェ</title>
@@ -1214,6 +1245,7 @@
       <description>第52回「知性と可能性溢れちゃってる」※ゲスト：リックェ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ）  […]
 公式記事ページ: https://omocoro.jp/radio/177682/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/052/itm_52.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【051】長島・加藤のイうてるマにイっちゃってる「社長に向いてるのか試されちゃってる」</title>
@@ -1223,6 +1255,7 @@
       <description>第51回「社長に向いてるのか試されちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り […]
 公式記事ページ: https://omocoro.jp/radio/175996/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/051/itm_51.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【050】長島・加藤のイうてるマにイっちゃってる「うどん見えなくナっちゃってる」※ゲスト：PARASTICAまめださん</title>
@@ -1232,6 +1265,7 @@
       <description>﻿   第50回「うどん見えなくナっちゃってる」※ゲスト：PARASTICAまめださん ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/n […]
 公式記事ページ: https://omocoro.jp/radio/174548/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/050/itm_50.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【049】長島・加藤のイうてるマにイっちゃってる「自爆で評価シちゃってる」</title>
@@ -1241,6 +1275,7 @@
       <description>第49回「自爆で評価シちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコー […]
 公式記事ページ: https://omocoro.jp/radio/173399/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/049/itm_49.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【048】長島・加藤のイうてるマにイっちゃってる「まとめて認定シちゃってる」※ゲスト：てらだこうじ</title>
@@ -1250,6 +1285,7 @@
       <description>第48回「まとめて認定シちゃってる」※ゲスト：てらだこうじ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） […]
 公式記事ページ: https://omocoro.jp/radio/173398/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/048/itm_48.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【047】長島・加藤のイうてるマにイっちゃってる「ココイチにご立腹シちゃってる」</title>
@@ -1259,6 +1295,7 @@
       <description>第47回「ココイチにご立腹シちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中 […]
 公式記事ページ: https://omocoro.jp/radio/172632/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/047/itm_47.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【046】長島・加藤のイうてるマにイっちゃってる「神マっちゃってる」※ゲスト：神田匠</title>
@@ -1268,6 +1305,7 @@
       <description>第46回「神マっちゃってる」※ゲスト：神田匠 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募 […]
 公式記事ページ: https://omocoro.jp/radio/172016/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/046/itm_46.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【045】長島・加藤のイうてるマにイっちゃってる「焼肉の秘密バレちゃってる」</title>
@@ -1277,6 +1315,7 @@
       <description>第45回「焼肉の秘密バレちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコ […]
 公式記事ページ: https://omocoro.jp/radio/171077/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/045/itm_45.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【044】長島・加藤のイうてるマにイっちゃってる「地味メガネでシちゃってる」※ゲスト：マッハ・キショ松</title>
@@ -1286,6 +1325,7 @@
       <description>第44回「地味メガネでシちゃってる」※ゲスト：マッハ・キショ松 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便 […]
 公式記事ページ: https://omocoro.jp/radio/170270/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/044/itm_44.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【043】長島・加藤のイうてるマにイっちゃってる「星、観まくる準備シちゃってる」</title>
@@ -1295,6 +1335,7 @@
       <description>第43回「星、観まくる準備シちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコーナー ▼ […]
 公式記事ページ: https://omocoro.jp/radio/169874/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/043/itm_43.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【042】長島・加藤のイうてるマにイっちゃってる「太樹苑、伝授シちゃってる」※ゲスト：ダ・ヴィンチ・恐山、モンゴルナイフ</title>
@@ -1304,6 +1345,7 @@
       <description>第42回「太樹苑、伝授シちゃってる」※ゲスト：ダ・ヴィンチ・恐山、モンゴルナイフ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/na […]
 公式記事ページ: https://omocoro.jp/radio/169599/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/042/itm_42.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【041】長島・加藤のイうてるマにイっちゃってる「クルーの越えメシイっちゃってる」</title>
@@ -1313,6 +1355,7 @@
       <description>第41回「クルーの越えメシイっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集 […]
 公式記事ページ: https://omocoro.jp/radio/169048/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/041/itm_41.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【040】長島・加藤のイうてるマにイっちゃってる「共感するのかしないのかわかんなくナっちゃってる」※ゲスト：ギャラクシー</title>
@@ -1322,6 +1365,7 @@
       <description>﻿   第40回「共感するのかしないのかわかんなくナっちゃってる」※ゲスト：ギャラクシー」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com […]
 公式記事ページ: https://omocoro.jp/radio/167946/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/040/itm_40.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【039】長島・加藤のイうてるマにイっちゃってる「パスタ、マいちゃってる」</title>
@@ -1331,6 +1375,7 @@
       <description>第39回「パスタ、マいちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコー […]
 公式記事ページ: https://omocoro.jp/radio/167310/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/039/itm_39.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【038】長島・加藤のイうてるマにイっちゃってる「ビジネスの話、シちゃってる」※ゲスト：永田智副社長</title>
@@ -1340,6 +1385,7 @@
       <description>第38回「ビジネスの話、シちゃってる」※ゲスト：永田智副社長 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza  […]
 公式記事ページ: https://omocoro.jp/radio/166618/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/038/itm_38.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【037】長島・加藤のイうてるマにイっちゃってる「メシ、コえちゃってる」</title>
@@ -1349,6 +1395,7 @@
       <description>﻿   第37回「メシ、コえちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコ […]
 公式記事ページ: https://omocoro.jp/radio/166066/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/037/itm_37.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【036】長島・加藤のイうてるマにイっちゃってる「品の上下がめちゃめちゃにナっちゃってる」※ゲスト：逆襲</title>
@@ -1358,6 +1405,7 @@
       <description>第36回「品の上下がめちゃめちゃにナっちゃってる」※ゲスト：逆襲 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiz […]
 公式記事ページ: https://omocoro.jp/radio/165387/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/036/itm_36.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【035】長島・加藤のイうてるマにイっちゃってる「ドラクエ意外とヤっちゃってる」</title>
@@ -1367,6 +1415,7 @@
       <description>第35回「ドラクエ意外とヤっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中 […]
 公式記事ページ: https://omocoro.jp/radio/165135/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/035/itm_35.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【034】長島・加藤のイうてるマにイっちゃってる「ジャスティス強すぎちゃってる」※ゲスト：かんち</title>
@@ -1376,6 +1425,7 @@
       <description>第34回「ジャスティス強すぎちゃってる」※ゲスト：かんち ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ）  […]
 公式記事ページ: https://omocoro.jp/radio/163662/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/034/itm_34.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【033】長島・加藤のイうてるマにイっちゃってる「イうてるマに代表シちゃってる」</title>
@@ -1385,6 +1435,7 @@
       <description>第33回「イうてるマに代表シちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中 […]
 公式記事ページ: https://omocoro.jp/radio/163384/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/033/itm_33.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【032】長島・加藤のイうてるマにイっちゃってる「爪痕残しちゃってる」※ゲスト：おおきち</title>
@@ -1394,6 +1445,7 @@
       <description>第32回「爪痕残しちゃってる」※ゲスト：おおきち ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便 […]
 公式記事ページ: https://omocoro.jp/radio/162378/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/032/itm_32.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【031】長島・加藤のイうてるマにイっちゃってる「年明けからそこそこ真面目にシちゃってる」</title>
@@ -1403,6 +1455,7 @@
       <description>第31回「年明けからそこそこ真面目にシちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お […]
 公式記事ページ: https://omocoro.jp/radio/162376/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/031/itm_31.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【030】長島・加藤のイうてるマにイっちゃってる「誰も来なくなっちゃってる」※ゲスト：ヨッピー</title>
@@ -1412,6 +1465,7 @@
       <description>第30回「誰も来なくなっちゃってる」※ゲスト：ヨッピー ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現 […]
 公式記事ページ: https://omocoro.jp/radio/161719/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/030/itm_30.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【029】長島・加藤のイうてるマにイっちゃってる「やくみつるになっちゃってる」</title>
@@ -1421,6 +1475,7 @@
       <description>第29回「やくみつるになっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中の […]
 公式記事ページ: https://omocoro.jp/radio/161505/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/029/itm_29.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【028】長島・加藤のイうてるマにイっちゃってる「神輿かついじゃってる」※ゲスト：たかや</title>
@@ -1430,6 +1485,7 @@
       <description>第28回「神輿かついじゃってる」※ゲスト:たかや ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便 […]
 公式記事ページ: https://omocoro.jp/radio/161079/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/028/itm_28.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【027】長島・加藤のイうてるマにイっちゃってる「第六感で気づいちゃってる」</title>
@@ -1439,6 +1495,7 @@
       <description>第27回「第六感で気づいちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコ […]
 公式記事ページ: https://omocoro.jp/radio/159300/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/027/itm_27.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【026】長島・加藤のイうてるマにイっちゃってる「可愛げとガッツ溢れちゃってる」※ゲスト：ヤスミノ</title>
@@ -1448,6 +1505,7 @@
       <description>第26回「可愛げとガッツ溢れちゃってる」※ゲスト:ヤスミノ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） […]
 公式記事ページ: https://omocoro.jp/radio/158672/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/026/itm_26.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【025】長島・加藤のイうてるマにイっちゃってる「映画無知すぎちゃってる」</title>
@@ -1457,6 +1515,7 @@
       <description>第25回「映画無知すぎちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコー […]
 公式記事ページ: https://omocoro.jp/radio/157259/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/025/itm_25.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【024】長島・加藤のイうてるマにイっちゃってる「もろともホメちゃってる」※ゲスト：まきのゆうき</title>
@@ -1466,6 +1525,7 @@
       <description>第24回「もろともホメちゃってる」※ゲスト：まきのゆうき ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ）  […]
 公式記事ページ: https://omocoro.jp/radio/157176/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/024/itm_24.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【023】長島・加藤のイうてるマにイっちゃってる「VR買っちゃってる」</title>
@@ -1475,6 +1535,7 @@
       <description>第23回「VR買っちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコーナー […]
 公式記事ページ: https://omocoro.jp/radio/156949/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/023/itm_23.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【022】長島・加藤のイうてるマにイっちゃってる「公開で録っちゃってる」※ゲスト:原宿</title>
@@ -1484,6 +1545,7 @@
       <description>第22回「公開で録っちゃってる」※ゲスト : 原宿 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お […]
 公式記事ページ: https://omocoro.jp/radio/156228/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/022/itm_22.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【021】長島・加藤のイうてるマにイっちゃってる「イベントKANSYAでキマっちゃってる」</title>
@@ -1493,6 +1555,7 @@
       <description>第21回「イベントKANSYAでキマっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お […]
 公式記事ページ: https://omocoro.jp/radio/155681/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/021/itm_21.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【020】長島・加藤のイうてるマにイっちゃってる「寝首かかれちゃってる」※ゲスト：かまど</title>
@@ -1502,6 +1565,7 @@
       <description>第20回「寝首かかれちゃってる」※ゲスト：かまど ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便 […]
 公式記事ページ: https://omocoro.jp/radio/155079/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/020/itm_20.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【019】長島・加藤のイうてるマにイっちゃってる「上へ吊り上げちゃってる」</title>
@@ -1511,6 +1575,7 @@
       <description>第19回「上へ吊り上げちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコー […]
 公式記事ページ: https://omocoro.jp/radio/154702/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/019/itm_19.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【018】長島・加藤のイうてるマにイっちゃってる「お兄ちゃんへの興味無さ過ぎちゃってる」※ゲスト：モンゴルナイフ</title>
@@ -1520,6 +1585,7 @@
       <description>第18回「お兄ちゃんへの興味無さ過ぎちゃってる」※ゲスト：モンゴルナイフ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com […]
 公式記事ページ: https://omocoro.jp/radio/154394/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/018/itm_18.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【017】長島・加藤のイうてるマにイっちゃってる「手洗い肯定されちゃってる」</title>
@@ -1529,6 +1595,7 @@
       <description>第17回「手洗い肯定されちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコ […]
 公式記事ページ: https://omocoro.jp/radio/153515/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/017/itm_17.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【016】長島・加藤のイうてるマにイっちゃってる「手、洗っちゃってる」※ゲスト : 永田</title>
@@ -1538,6 +1605,7 @@
       <description>第16回「手、洗っちゃってる」※ゲスト : 永田 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便 […]
 公式記事ページ: https://omocoro.jp/radio/152523/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/016/itm_16.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【015】長島・加藤のイうてるマにイっちゃってる「さらに個性イれようとシちゃってる」</title>
@@ -1547,6 +1615,7 @@
       <description>第15回「さらに個性イれようとシちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募 […]
 公式記事ページ: https://omocoro.jp/radio/151778/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/015/itm_15.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【014】長島・加藤のイうてるマにイっちゃってる「恐山にTWICE勧めちゃってる」※ゲスト：ダ・ヴィンチ・恐山</title>
@@ -1556,6 +1625,7 @@
       <description>第14回「恐山にTWICE勧めちゃってる」※ゲスト：ダ・ヴィンチ・恐山 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothel […]
 公式記事ページ: https://omocoro.jp/radio/151089/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/014/itm_14.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【013】長島・加藤のイうてるマにイっちゃってる「盛大なお祝いマっちゃってる」</title>
@@ -1565,6 +1635,7 @@
       <description>第13回「盛大なお祝いマっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中の […]
 公式記事ページ: https://omocoro.jp/radio/149926/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/013/itm_13.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【012】長島・加藤のイうてるマにイっちゃってる「リスペクトされスギちゃってる」※ゲスト:マンスーン</title>
@@ -1574,6 +1645,7 @@
       <description>第12回「リスペクトされスギちゃってる」※ゲスト:マンスーン ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza  […]
 公式記事ページ: https://omocoro.jp/radio/149322/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/012/itm_12.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【011】長島・加藤のイうてるマにイっちゃってる「ファンレターでウカれちゃってる」</title>
@@ -1583,6 +1655,7 @@
       <description>第11回「ファンレターでウカれちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集 […]
 公式記事ページ: https://omocoro.jp/radio/149070/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/011/itm_11.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【010】長島・加藤のイうてるマにイっちゃってる「収録2回しちゃってる」ゲスト：みくのしん</title>
@@ -1592,6 +1665,7 @@
       <description>第10回「収録2回しちゃってる」※ゲスト:みくのしん ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在 […]
 公式記事ページ: https://omocoro.jp/radio/148624/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/010/itm_10.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【009】長島・加藤のイうてるマにイっちゃってる「合宿でのイイこと忘れちゃってる」</title>
@@ -1601,6 +1675,7 @@
       <description>第9回「合宿でのイイこと忘れちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中 […]
 公式記事ページ: https://omocoro.jp/radio/148029/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/009/itm_09.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【008】長島・加藤のイうてるマにイっちゃってる「新しいタイプの男気魅せられちゃってる」ゲスト：長イキアキヒコ</title>
@@ -1610,6 +1685,7 @@
       <description>第8回「新しいタイプの男気魅せられちゃってる」※ゲスト：長イキアキヒコ ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothel […]
 公式記事ページ: https://omocoro.jp/radio/147135/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/008/itm_08.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【007】長島・加藤のイうてるマにイっちゃってる「仰りの父が生まれちゃってる」</title>
@@ -1619,6 +1695,7 @@
       <description>第7回「仰りの父が生まれちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募集中のコーナー ▼今週 […]
 公式記事ページ: https://omocoro.jp/radio/145739/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/007/itm_07.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【006】長島・加藤のイうてるマにイっちゃってる「サマンサタバサあげたくなっちゃってる」</title>
@@ -1628,6 +1705,7 @@
       <description>第6回「サマンサタバサあげたくなっちゃってる」※ゲスト：山口むつお ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelai […]
 公式記事ページ: https://omocoro.jp/radio/145744/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/006/itm_06.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【005】長島・加藤のイうてるマにイっちゃってる「みんなからの呼び方キマっちゃってる」</title>
@@ -1637,6 +1715,7 @@
       <description>第5回「みんなからの呼び方キマっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募 […]
 公式記事ページ: https://omocoro.jp/radio/144554/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/005/itm_05.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【004】長島・加藤のイうてるマにイっちゃってる「セブちゃんにワシ掴みされちゃってる」</title>
@@ -1646,6 +1725,7 @@
       <description>第4回「セブちゃんにワシ掴みされちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便り募 […]
 公式記事ページ: https://omocoro.jp/radio/144291/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/004/itm_04.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【003】長島・加藤のイうてるマにイっちゃってる「快眠サプリをイれさせてもらっちゃってる」</title>
@@ -1655,6 +1735,7 @@
       <description>第3回「快眠サプリをイれさせてもらっちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ） 現在お便 […]
 公式記事ページ: https://omocoro.jp/radio/143231/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/003/itm_03.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【002】長島・加藤のイうてるマにイっちゃってる「ARuFaことアーちゃんがキちゃってる」</title>
@@ -1664,6 +1745,7 @@
       <description>第2回「ARuFaことアーちゃんがキちゃってる」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiza ）   キャ […]
 公式記事ページ: https://omocoro.jp/radio/142966/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/002/itm_02.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
     <item>
       <title>【001】長島・加藤のイうてるマにイっちゃってる「よかったお姉ちゃんを紹介するラジオ、始動」</title>
@@ -1673,6 +1755,7 @@
       <description>第1回「よかったお姉ちゃんを紹介するラジオ、始動」 ※ダウンロードはこちらから    音楽協力：NAOtheLAIZA（ https://twitter.com/naothelaiz […]
 公式記事ページ: https://omocoro.jp/radio/142034/</description>
       <enclosure url="https://omocoro.heteml.net/radio/itm/001/itm_01.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1528192690dvnss.jpg"/>
     </item>
   </channel>
 </rss>

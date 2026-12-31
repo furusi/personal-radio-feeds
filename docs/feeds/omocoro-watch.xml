@@ -8,13 +8,13 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/omocoro-watch.xml" rel="self" type="application/rss+xml"/>
     <description>ニュース！オモコロウォッチ！。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
     <itunes:author>永田 / 原宿 / ダ・ヴィンチ・恐山</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://furusi.github.io/personal-radio-feeds/feeds/omocoro-watch.png"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/171655045398ql5.jpg"/>
     <image>
-      <url>https://furusi.github.io/personal-radio-feeds/feeds/omocoro-watch.png</url>
+      <url>https://omocoro.jp/assets/uploads/2024/05/171655045398ql5.jpg</url>
       <title>ニュース！オモコロウォッチ！</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
@@ -25,7 +25,8 @@
       <pubDate>Sat, 26 Dec 2026 15:00:38 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース うどん県民　「かけ1杯」に払う「許容値」は363円　前年より20円上昇　百十四経済研究所 https://news.yahoo.co.jp/art […]
 公式記事ページ: https://omocoro.jp/radio/604083/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch201.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch201.mp3" length="40413893" type="audio/mpeg"/>
+      <itunes:duration>0:35:53</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！200「お前のサムネなあ、青くなってきている」</title>
@@ -34,7 +35,8 @@
       <pubDate>Sat, 19 Dec 2026 15:00:25 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 萩本欽一　「パワハラ」「セクハラ」回避法伝授　「ウチの会社には全然ない」「最初に教える言葉」 https://www.sponichi.co.jp […]
 公式記事ページ: https://omocoro.jp/radio/602498/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch200.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch200.mp3" length="31341719" type="audio/mpeg"/>
+      <itunes:duration>0:27:48</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！199「異国でバフをかけまくっていたら追放されてしまったのだが」</title>
@@ -43,7 +45,8 @@
       <pubDate>Sat, 12 Dec 2026 15:00:38 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース セネガル1部で2選手が出場停止に…ピッチ上で計4度にわたって禁止呪術「xons」を試みた疑い https://web.gekisaka.jp/ne […]
 公式記事ページ: https://omocoro.jp/radio/601213/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch199.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch199.mp3" length="30731209" type="audio/mpeg"/>
+      <itunes:duration>0:28:02</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！198「ギュらってギュらってお盆玉」</title>
@@ -52,7 +55,8 @@
       <pubDate>Sat, 05 Dec 2026 15:00:05 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 三省堂の「今年の新語2026」大賞は「ギュられる」に決定　一般投票最多の「ドパガキ」は不採用「国語辞典に積極的に載せる条件が整っているかどうか」  […]
 公式記事ページ: https://omocoro.jp/radio/600591/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch198.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch198.mp3" length="28222450" type="audio/mpeg"/>
+      <itunes:duration>0:25:00</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！197「Be cool！ Everybody, be cool！」</title>
@@ -61,7 +65,8 @@
       <pubDate>Sat, 28 Nov 2026 15:00:17 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 2週間号泣したという孫正義氏「残りの人生はAIに捧げる」 https://news.yahoo.co.jp/articles/d6d5a9af37 […]
 公式記事ページ: https://omocoro.jp/radio/599537/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch197.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch197.mp3" length="25586869" type="audio/mpeg"/>
+      <itunes:duration>0:22:24</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！196「モグラは囮」</title>
@@ -70,7 +75,8 @@
       <pubDate>Sat, 21 Nov 2026 15:00:07 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース Suicaの新イメージキャラクターが「うさぎ」に決定！“Suicaのペンギン”から2027年4月1日にバトンタッチへ https://news.d […]
 公式記事ページ: https://omocoro.jp/radio/598925/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch196.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch196.mp3" length="31093232" type="audio/mpeg"/>
+      <itunes:duration>0:27:38</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！195「ピザにパイナップルをブチまけるがごとき思想!!!」</title>
@@ -79,7 +85,8 @@
       <pubDate>Sat, 14 Nov 2026 15:00:43 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 例のコンクール https://x.com/Yokote_city/status/2118614374470361496?a=1yl8EDqzom […]
 公式記事ページ: https://omocoro.jp/radio/597744/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch195.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch195.mp3" length="28082605" type="audio/mpeg"/>
+      <itunes:duration>0:24:38</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！194「遊ちゃんの『遊』ってそういう意味だったのねん」</title>
@@ -88,7 +95,8 @@
       <pubDate>Sat, 07 Nov 2026 15:00:33 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 『妖怪ウォッチ』のジバニャンがなぜパチンコの遊び方を教える？ ポケモンとの違いに見る世代交代の難しさ https://news.yahoo.co. […]
 公式記事ページ: https://omocoro.jp/radio/596600/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch194.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch194.mp3" length="26112110" type="audio/mpeg"/>
+      <itunes:duration>0:23:08</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！193「Minor scale」</title>
@@ -97,7 +105,8 @@
       <pubDate>Sat, 31 Oct 2026 15:00:25 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 【日記】イベント『オモコロチャンネル 爆走ワンダフルパレード！』にチラっと出演したので振り返らせて欲しい https://note.com/two […]
 公式記事ページ: https://omocoro.jp/radio/595712/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch193.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch193.mp3" length="32074168" type="audio/mpeg"/>
+      <itunes:duration>0:28:55</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！192「捨てる神あれば拾う神あり（どちらも犯罪です）」</title>
@@ -106,7 +115,8 @@
       <pubDate>Sat, 24 Oct 2026 15:00:04 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 余命宣告の帰り道に2200万円「神様からの贈り物だと思った」 https://news.yahoo.co.jp/articles/2d2e68ca […]
 公式記事ページ: https://omocoro.jp/radio/595010/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch192.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch192.mp3" length="29359864" type="audio/mpeg"/>
+      <itunes:duration>0:26:22</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！191「80億分の1のしっこ達」</title>
@@ -115,7 +125,8 @@
       <pubDate>Sat, 17 Oct 2026 15:00:41 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 伸びてる紹介ポスト https://x.com/zmukkuri/status/2109810173481271615?s=20   プ […]
 公式記事ページ: https://omocoro.jp/radio/594065/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch191.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch191.mp3" length="30064262" type="audio/mpeg"/>
+      <itunes:duration>0:27:39</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！190「チエクラベ」</title>
@@ -124,7 +135,8 @@
       <pubDate>Sat, 10 Oct 2026 15:00:28 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース やばいっすね、最近。     お便り募集中！ ご意見ご感想や取り上げて欲しいニュースなどありましたら下記メールフォームよりお送 […]
 公式記事ページ: https://omocoro.jp/radio/593301/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch190.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch190.mp3" length="25753297" type="audio/mpeg"/>
+      <itunes:duration>0:23:42</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！189「セメシコは抜けません!!」</title>
@@ -133,7 +145,8 @@
       <pubDate>Sat, 03 Oct 2026 15:00:33 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 猫 https://x.com/Nmonsieur/status/2104920578700574959   キツネが「モグラ」をくわえ […]
 公式記事ページ: https://omocoro.jp/radio/592373/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch189.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch189.mp3" length="33192848" type="audio/mpeg"/>
+      <itunes:duration>0:29:13</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！188「耳毛…生えそめし頃に…」</title>
@@ -142,7 +155,8 @@
       <pubDate>Sat, 26 Sep 2026 15:00:45 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 中高年男性特有…「耳毛」なぜ生える?　鼻・耳・眉…濃く太く伸び続ける「シニア毛」とは? https://news.yahoo.co.jp/pick […]
 公式記事ページ: https://omocoro.jp/radio/591816/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch188.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch188.mp3" length="27536893" type="audio/mpeg"/>
+      <itunes:duration>0:24:31</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！187「”盗賊の極意” ～コーン茶ありませんか？～」</title>
@@ -151,7 +165,8 @@
       <pubDate>Sat, 19 Sep 2026 15:00:39 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 「島の子が次々捕まって東京に送られた」教え子に“空き巣指導”か　逮捕の高校教師（26）「授業はすごく面白かった」　伊豆大島 https://new […]
 公式記事ページ: https://omocoro.jp/radio/591331/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch187.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch187.mp3" length="26202989" type="audio/mpeg"/>
+      <itunes:duration>0:22:59</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！186「遊ちゃん先生のキャナダ ペラってペラってSP!!!」</title>
@@ -160,7 +175,8 @@
       <pubDate>Sat, 12 Sep 2026 15:00:06 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 六本木に「大人が赤子に還る」個室サウナが誕生。母に抱かれ、揺られ、見守られる「マザーソファ」を開発 https://prtimes.jp/main […]
 公式記事ページ: https://omocoro.jp/radio/590202/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch186.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch186.mp3" length="29941155" type="audio/mpeg"/>
+      <itunes:duration>0:26:40</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！185「編集は一度覚えるとクセになりそうで」</title>
@@ -169,7 +185,8 @@
       <pubDate>Sat, 05 Sep 2026 15:00:25 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 廃ペットボトルがクッキーに、食糧危機の解決を目指す新技術 https://japan.cnet.com/article/35251926/ &amp;nb […]
 公式記事ページ: https://omocoro.jp/radio/589230/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch185.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch185.mp3" length="32531393" type="audio/mpeg"/>
+      <itunes:duration>0:29:02</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！184「ええぃ！セブンのコショウソバは化け物か！」</title>
@@ -178,7 +195,8 @@
       <pubDate>Sat, 29 Aug 2026 15:00:39 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 「なんだこれ、味が濃過ぎて食べれんよ！」新発売の“コンビニ麺”にYouTuberビックリ「これでいいんすか？」 https://news.yaho […]
 公式記事ページ: https://omocoro.jp/radio/588621/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch184.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch184.mp3" length="28633770" type="audio/mpeg"/>
+      <itunes:duration>0:26:01</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！183「レッツゴー回帰組」</title>
@@ -187,7 +205,8 @@
       <pubDate>Sat, 22 Aug 2026 15:00:54 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 海外で大型プールに入っている尿の割合を計算した論文が出現、25mプールだと30リットルくらいのオシッコが混ざっている模様 https://toge […]
 公式記事ページ: https://omocoro.jp/radio/587535/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch183.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch183.mp3" length="35519842" type="audio/mpeg"/>
+      <itunes:duration>0:24:39</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！182「自腹は文化」</title>
@@ -196,7 +215,8 @@
       <pubDate>Sat, 15 Aug 2026 15:00:30 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 「人間をまるごと冷やす」新発想に驚愕、海外からも反響　開発に使命感「現場で働く方々を熱中症から守りたい」 https://news.yahoo.c […]
 公式記事ページ: https://omocoro.jp/radio/586664/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch182.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch182.mp3" length="38327901" type="audio/mpeg"/>
+      <itunes:duration>0:26:36</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！181「ただの死神代行だ」</title>
@@ -205,7 +225,8 @@
       <pubDate>Sat, 08 Aug 2026 15:00:30 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 病院の屋上で「死神」の衣装を着て患者をじっと見つめていた男が逮捕された。 https://www.mirror.co.uk/news/uk-new […]
 公式記事ページ: https://omocoro.jp/radio/585495/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch181.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch181.mp3" length="38296554" type="audio/mpeg"/>
+      <itunes:duration>0:26:35</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！180「紫蘇に包まれたポテチの美味しさを愛でて、折々に製氷しております」</title>
@@ -214,7 +235,8 @@
       <pubDate>Sat, 01 Aug 2026 15:00:19 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 駅トイレで自分に麻酔打ち絶叫か　注射針不法投棄疑いで医師逮捕 https://mainichi.jp/articles/20260724/k00/ […]
 公式記事ページ: https://omocoro.jp/radio/584751/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch180.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch180.mp3" length="39389935" type="audio/mpeg"/>
+      <itunes:duration>0:27:21</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！179「ゆっくり見つめ合ったらええやん」</title>
@@ -223,7 +245,8 @@
       <pubDate>Sat, 25 Jul 2026 15:00:56 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 新幹線「座席を倒したら後ろの人の飲み物がこぼれた」　声かけは“JR公式ルール”ではないが…「損害賠償責任」生じるケースも【弁護士解説】 https […]
 公式記事ページ: https://omocoro.jp/radio/583614/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch179.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch179.mp3" length="34189478" type="audio/mpeg"/>
+      <itunes:duration>0:23:44</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！178「バカ盛りはバカしか食べちゃいけないんだよ？」</title>
@@ -232,7 +255,8 @@
       <pubDate>Sat, 18 Jul 2026 15:00:38 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース エヌビディアCEO､｢ジャパンAI｣の幕開けを予告－神田の居酒屋も訪問 https://news.yahoo.co.jp/articles/6f0 […]
 公式記事ページ: https://omocoro.jp/radio/582574/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch178.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch178.mp3" length="38445138" type="audio/mpeg"/>
+      <itunes:duration>0:26:41</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！177「AIだってスベるのは怖いんだ」</title>
@@ -241,7 +265,8 @@
       <pubDate>Sat, 11 Jul 2026 15:00:38 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 「富山きときと空港」から「富山高山すし空港」へ新愛称を発表　変更に賛否　意外と近くない「富山と高山」 https://news.yahoo.co. […]
 公式記事ページ: https://omocoro.jp/radio/581575/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch177.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch177.mp3" length="40808697" type="audio/mpeg"/>
+      <itunes:duration>0:28:20</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！176「ｽﾏｾﾝのﾊﾞｸﾁｸ」</title>
@@ -250,7 +275,8 @@
       <pubDate>Sat, 04 Jul 2026 15:00:33 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース ｽﾏ　　　ｾﾝ https://x.com/matsuokujyaku     お便り募集中！ ご意見ご感想や取り上げて欲しい […]
 公式記事ページ: https://omocoro.jp/radio/580544/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch176.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch176.mp3" length="31115597" type="audio/mpeg"/>
+      <itunes:duration>0:21:36</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！175「そうじゃない！こいつ1人の身体に3匹だ！」</title>
@@ -259,7 +285,8 @@
       <pubDate>Sat, 27 Jun 2026 15:00:10 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース “タイミー”に店長が自分の名前で応募 自身の給料とは別にバイト代約30万円を騙し取った疑いで書類送検「グレーだと思った」 https://news […]
 公式記事ページ: https://omocoro.jp/radio/579199/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch175.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch175.mp3" length="29698715" type="audio/mpeg"/>
+      <itunes:duration>0:20:37</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！174「『この店を食い殺せ』だ」</title>
@@ -268,7 +295,8 @@
       <pubDate>Sat, 20 Jun 2026 15:00:03 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 「辛いのがダメ」「ほとんど残していた」それでも15年以上“毎日”激辛ラーメン「蒙古タンメン中本」を食べ続ける56歳男性が明かす“やめられない理由” […]
 公式記事ページ: https://omocoro.jp/radio/578267/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch174.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch174.mp3" length="23042782" type="audio/mpeg"/>
+      <itunes:duration>0:21:24</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！173「笑っちゃうほど鮭ハラス」</title>
@@ -277,7 +305,8 @@
       <pubDate>Sat, 13 Jun 2026 15:00:36 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース コインランドリーで「男女が口論している」と第三者の男が110番→事情を聞く警察官に対し第三者の男が脅迫、公務執行妨害の容疑で第三者の男を現行犯逮捕 […]
 公式記事ページ: https://omocoro.jp/radio/576825/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch173.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch173.mp3" length="27392208" type="audio/mpeg"/>
+      <itunes:duration>0:19:01</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！172「あけみ」</title>
@@ -286,7 +315,8 @@
       <pubDate>Sat, 06 Jun 2026 15:00:10 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース ビオレママ→「あけみ」へ、“個人”も大切に キャラ再定義&amp;「ビオレu」ブランドあり方再考 https://www.oricon.co.j […]
 公式記事ページ: https://omocoro.jp/radio/575902/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch172.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch172.mp3" length="33780087" type="audio/mpeg"/>
+      <itunes:duration>0:23:27</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！171「デスーザ有言実行」</title>
@@ -295,7 +325,8 @@
       <pubDate>Sat, 30 May 2026 15:00:39 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 薬物容認の「エンハンスト・ゲームズ」開催、競泳で世界記録「更新」 https://news.yahoo.co.jp/articles/197187 […]
 公式記事ページ: https://omocoro.jp/radio/575225/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch171.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch171.mp3" length="31896531" type="audio/mpeg"/>
+      <itunes:duration>0:28:34</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！170「お会計済んでませんよね？」</title>
@@ -304,7 +335,8 @@
       <pubDate>Sat, 23 May 2026 15:00:21 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 「精魂を研鑽して行こうぞ」「前途祝してくれ太陽」林檎ワールド全開の校歌…「三顧の礼」で椎名林檎さんが作詞・作曲 https://news.yaho […]
 公式記事ページ: https://omocoro.jp/radio/574928/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch170.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch170.mp3" length="33244054" type="audio/mpeg"/>
+      <itunes:duration>0:23:05</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！169「【全てをお話します】大人気YouTuber 公式Xアカウント凍結の真相」</title>
@@ -313,7 +345,8 @@
       <pubDate>Sat, 16 May 2026 15:00:36 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 社名を「いよぎん株主阿鼻叫喚ホールディングス」に…株主提案へ　取締役会は「反対」決定 https://www.sankei.com/article […]
 公式記事ページ: https://omocoro.jp/radio/574014/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch169.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch169.mp3" length="33597648" type="audio/mpeg"/>
+      <itunes:duration>0:23:19</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！168「俺は けっぺい」</title>
@@ -322,7 +355,8 @@
       <pubDate>Sat, 09 May 2026 15:00:41 +0000</pubDate>
       <description>※ダウンロードはこちらから   ▼出典元ニュース 「入場制限かけた方が良い」ゴールデンウィークで地獄絵図になってる江ノ島を体験しにきたら想像してた10,000万倍くらいやばくて草 https:// […]
 公式記事ページ: https://omocoro.jp/radio/572659/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/watch/watch168.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/watch/watch168.mp3" length="42348459" type="audio/mpeg"/>
+      <itunes:duration>0:29:24</itunes:duration>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！167「インディーズで『県』をやらせてもらってます」</title>
@@ -404,6 +438,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 宅配ピザであ然…思わず「作った人今日で辞めんのかな」　SNSで4.7万バズ「俺これ食べたい」 https://news.yahoo.co.jp/a […]
 公式記事ページ: https://omocoro.jp/radio/564700/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch159.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/03/1772790051aivog.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！158「オモ確オモ確♪」</title>
@@ -422,6 +457,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 『オモコロ』編集長交代 原宿→みくのしんへ「もっと楽しく元気にしていきたいです!」 https://www.oricon.co.jp/news/2 […]
 公式記事ページ: https://omocoro.jp/radio/562070/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch157.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/02/1771496438blg3w.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！156「サラダバーには並ばない」</title>
@@ -926,6 +962,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 中国の男性、クレヨンしんちゃん野原家を1分の1スケールで再現へ、6000万円相当借金 https://www.recordchina.co.jp/ […]
 公式記事ページ: https://omocoro.jp/radio/495382/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch100.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/17333074713zal2-scaled.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！099「ヘタクソでつまらないラジオ youtubeを汚し回る」</title>
@@ -935,6 +972,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 「名前を売って有名に」スプレーなど使いヘタクソな意味不明の文字で商店街の街路灯や壁などを汚し回る https://news.yahoo.co.jp […]
 公式記事ページ: https://omocoro.jp/radio/494482/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch099.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/17333074713zal2-scaled.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！098「1万500のファミチキ　2万1000の瞳」</title>
@@ -944,6 +982,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 『ファミチキ』が学校給食に？ ファミマが初の試み、クリスマス前の小中学校に約10,500個を無償提供 https://news.yahoo.co. […]
 公式記事ページ: https://omocoro.jp/radio/493231/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch098.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/17333074713zal2-scaled.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！097「ふてほどで ｽﾏ　　　　　　ｾﾝ」</title>
@@ -953,6 +992,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 流行語年間大賞は「ふてほど」！ ドラマ関連ワードは「倍返し」以来11年ぶり TBS快挙 https://news.yahoo.co.jp/arti […]
 公式記事ページ: https://omocoro.jp/radio/491290/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch097.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/17333074713zal2-scaled.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！096「達してぇBOYS」</title>
@@ -1151,6 +1191,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース “大葉”と“しそ”何が違う？同じと思ってる人多いみたいですが…実は「明確な違い」 https://news.yahoo.co.jp/article […]
 公式記事ページ: https://omocoro.jp/radio/462701/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch075.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/06/17189566563ee9c.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！074「お～～い！ みんなはどんな寝具で寝てるぅぅぅ？？！」</title>
@@ -1160,6 +1201,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 【夏の寝間着】3人に1人以上が「10年以上着古したTシャツ」で寝ていることが判明 https://news.livedoor.com/articl […]
 公式記事ページ: https://omocoro.jp/radio/461567/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch074.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/06/17189566563ee9c.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！073「いいね！」</title>
@@ -1169,6 +1211,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース Xが発表「いいね」機能が非公開に　全ユーザー対象　ネット賛否「貴重な情報源が」「今までが寛容すぎた」 https://news.livedoor. […]
 公式記事ページ: https://omocoro.jp/radio/460714/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch073.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/171655045398ql5.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！072「その時、長老はどうする？」</title>
@@ -1178,6 +1221,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース Starlinkでアマゾン奥地の部族がついにインターネットに接続するも「SNSとポルノ中毒になった」と長老が嘆く https://news.liv […]
 公式記事ページ: https://omocoro.jp/radio/459288/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch072.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/171655045398ql5.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！071「京急蒲鯛めし駅」</title>
@@ -1187,6 +1231,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 『京急蒲タコハイ駅』にNPO法人が「公共性を完全に無視」と抗議　サントリーは「真摯に受け止め対応」と装飾撤去を認めて駅広告を縮小 https:// […]
 公式記事ページ: https://omocoro.jp/radio/457686/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch071.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/171655045398ql5.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！070「ヤバ居酒屋あるある 早く言いたい」</title>
@@ -1196,6 +1241,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース 居酒屋を探す時のハズレ基準となるキーワードが多数挙げられ『解像度が高い』と話題に「本当にそうだから食べログから削除してほしい」 https://t […]
 公式記事ページ: https://omocoro.jp/radio/456801/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch070.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/171655045398ql5.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！069「paypayサッカー危険です！！」</title>
@@ -1205,6 +1251,7 @@
       <description>※ダウンロードはこちらから   ▼出典元ニュース PayPayで払ってもらったはずが、女性客の｢ある一言｣で勘違い　被害に後悔…フリマ混雑時ならではの巧妙な手口とは？ https://news.l […]
 公式記事ページ: https://omocoro.jp/radio/455539/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch069.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/17159473106z5tf.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！068「休人伝」</title>
@@ -1826,6 +1873,7 @@
       <description>※ダウンロードはこちらから   過去放送回はこちらから！
 公式記事ページ: https://omocoro.jp/radio/361391/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch000.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/09/16626050959ds8s.jpg"/>
     </item>
   </channel>
 </rss>

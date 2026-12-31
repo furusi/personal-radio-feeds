@@ -8,7 +8,7 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/sonota.xml" rel="self" type="application/rss+xml"/>
     <description>シャッフルコンビや感想ラジオなど、単発・特別回のまとめ。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
     <itunes:author>オモコロ</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
@@ -26,6 +26,7 @@
       <description>※ラジオ音声版ダウンロードはこちらから
 公式記事ページ: https://omocoro.jp/radio/478570/</description>
       <enclosure url="https://omocoro.heteml.net/radio/dohatu/doha02.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/09/172767708535m3f-800x400.jpg"/>
     </item>
     <item>
       <title>逆襲とアマゾネスの「ゆめいっぱいラジオ」最終回記念公開！【噓いっぱいラジオ】</title>
@@ -35,6 +36,7 @@
       <description>音声ファイルはこちら             お便りはこちらから お名前(必須) メールアドレス 本文(必須) 送信
 公式記事ページ: https://omocoro.jp/radio/379146/</description>
       <enclosure url="https://omocoro.heteml.net/radio/hoc/yume028.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/01/16424516455nejg-1000x525.jpeg"/>
     </item>
     <item>
       <title>「オモコロチャンネル ～最高のオンラインイベント～」振り返りラジオ</title>
@@ -44,6 +46,7 @@
       <description>※ダウンロードはこちらから   「オモコロチャンネル ～最高のオンラインイベント～」振り返りラジオ イベントアーカイブはこちらから！！！！   2022年5月22日（日）に行われたイベン […]
 公式記事ページ: https://omocoro.jp/radio/346264/</description>
       <enclosure url="https://omocoro.heteml.net/radio/omochan_radio01.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/05/1653636730e2lxt.jpg"/>
     </item>
     <item>
       <title>シャッフルコンビ選考ラジオ</title>
@@ -53,6 +56,7 @@
       <description>2020年7月7日（火）にオモコロストアにて「オモコロ スーパーラジオCD Vol.01」が発売いたします！（詳しくはこちらよりご確認ください）   ラジオの特別編に加え、コンビをバラバラにしたシャッフル企画も収録！ […]
 公式記事ページ: https://omocoro.jp/radio/239851/</description>
       <enclosure url="https://omocoro.heteml.net/radio/shuffle/shuffle.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2020/06/1593156440brt59.jpg"/>
     </item>
     <item>
       <title>【アハ！】「連ちゃんパパ」感想ラジオ</title>
@@ -62,6 +66,7 @@
       <description>※「連ちゃんパパ」の完全なるネタバレを含みます。   『連ちゃんパパ』はこちらで読めます（外部サイト）↓ [blogcard url=”https://www.mangaz.com/book/det […]
 公式記事ページ: https://omocoro.jp/radio/232695/</description>
       <enclosure url="https://omocoro.heteml.net/radio/renpapa.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2020/05/1589542729902tb.jpg"/>
     </item>
     <item>
       <title>「天気の子」完全ネタバレ感想ラジオ</title>
@@ -71,6 +76,7 @@
       <description>※「天気の子」の完全なるネタバレを含みます。 ※「天気の子」未鑑賞では楽しめない内容となっております。ぜひ劇場でご覧になってからお聞きください！！       出演：原宿・永田・恐山・かまど […]
 公式記事ページ: https://omocoro.jp/radio/192440/</description>
       <enclosure url="https://omocoro.heteml.net/radio/tenki.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/08/1566899921a5n4d.jpg"/>
     </item>
     <item>
       <title>ご報告</title>
@@ -79,6 +85,7 @@
       <pubDate>Thu, 18 Apr 2019 15:00:18 +0000</pubDate>
       <description>公式記事ページ: https://omocoro.jp/radio/171401/</description>
       <enclosure url="https://omocoro.heteml.net/radio/gohoukoku.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.heteml.net/radio/gohoukoku.mp3?_=69"/>
     </item>
     <item>
       <title>【祝】モンゴルナイフの結婚報告ラジオ</title>
@@ -88,6 +95,7 @@
       <description>昨年末に入籍したモンゴルナイフの結婚を記念したラジオです。 事前に送っていただいた質問に答えさせていただいております。 モンゴルナイフ結婚前夜 続きを読む     ※ダウンロードはこちら […]
 公式記事ページ: https://omocoro.jp/radio/167956/</description>
       <enclosure url="https://omocoro.heteml.net/radio/mongol/001/001.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/03/15516916107zu45.png"/>
     </item>
     <item>
       <title>【スペシャルウィーク】 スーちゃんミーちゃんシーちゃん？ラジオ！</title>
@@ -97,6 +105,7 @@
       <description>スーちゃんミーちゃんシーちゃん？ラジオ！ ※ダウンロードはこちらから       ※今週はラジオスペシャルウィークにつき、『ありっちゃありアワー』『シモダテツヤと私（ヨッピー […]
 公式記事ページ: https://omocoro.jp/radio/121591/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp2/su-chan_mi-chan_shi-chan.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1507224210d3t4w.jpg"/>
     </item>
     <item>
       <title>【スペシャルウィーク】地獄のミサワ・永田のシャッフルコンビラジオ</title>
@@ -106,6 +115,7 @@
       <description>地獄のミサワ・永田のシャッフルコンビラジオ「マジの話」 ※ダウンロードはこちらから       15分くらいから話している地獄のミサワのアイマス漫画→■   &amp;nbs […]
 公式記事ページ: https://omocoro.jp/radio/121528/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp2/jigonaga.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1507167930akv8w.jpg"/>
     </item>
     <item>
       <title>【スペシャルウィーク】凸ノ・セブ山のシャッフルコンビラジオ</title>
@@ -115,6 +125,7 @@
       <description>凸ノ・セブ山のラジオマン毛犬「ふたりの共通点を探ろう」 ※ダウンロードはこちらから     ※今週はラジオスペシャルウィークにつき、『ラジオ漫画犬漂流編』『最高ラジオ』の通常更新はお休み […]
 公式記事ページ: https://omocoro.jp/radio/121457/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp2/sebutotsu.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1507109189144f6.jpg"/>
     </item>
     <item>
       <title>ARuFa・加藤のペポペポラジオ「徹底討論！『カービィ』ってエッチ？ エッチじゃない？」</title>
@@ -124,6 +135,7 @@
       <description>オモコロラジオイベントの「パーソナリティシャッフル企画」にて、 『匿名ラジオ』のARuFaと、『KGB』の加藤がコンビを組んで、一夜限りのラジオを収録することになりました。   テーマは、「徹底討論！『星のカー […]
 公式記事ページ: https://omocoro.jp/radio/121090/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp2/pepopepo_radio.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/15069340159foei.jpg"/>
     </item>
     <item>
       <title>【スペシャルウィーク】恐山・かまどのシャッフルコンビラジオ</title>
@@ -133,6 +145,7 @@
       <description>(BGM Prod. by Mr.Kimy)   ※ダウンロードはこちらから   ※声に若干の違和感がありますが、これは恐山が「自分の声を聞きたくないから」という理由でピッチを高くして編集し、あとから [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/120885/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp2/kamado_osorezan.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/1506684054e65d9.jpg"/>
     </item>
     <item>
       <title>【スペシャルウィーク】凸ノ・カメントツのシャッフルコンビラジオ</title>
@@ -142,6 +155,7 @@
       <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、水曜「ラジオ漫画犬」の凸ノとカメントツがそのままパートナーとなり、そのまま収録することになりました。 なんじゃそりゃ。 そこ [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/90153/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp/mangainu.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_shuffle_fri.png"/>
     </item>
     <item>
       <title>【スペシャルウィーク】セブ山・おおきちのシャッフルコンビラジオ</title>
@@ -151,6 +165,7 @@
       <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、金曜「最高ラジオ」のセブ山と、火曜「大仲良しラジオ」のおおきちがパートナーとなり、収録することになりました。 性格の悪いふた [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/90085/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp/DB.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_shuffle_thu.png"/>
     </item>
     <item>
       <title>【スペシャルウィーク】みくのしん・原宿のシャッフルコンビラジオ</title>
@@ -160,6 +175,7 @@
       <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、火曜「大仲良しラジオ」のみくのしんと、月曜「ありっちゃありアワー」の原宿がパートナーとなり、収録することになりました。 &amp;n [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/90010/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp/haramiku.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_shuffle_web-800x360.png"/>
     </item>
     <item>
       <title>【スペシャルウィーク】室木おすし・恐山のシャッフルコンビラジオ</title>
@@ -169,6 +185,7 @@
       <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、月曜「ありっちゃありアワー」の室木おすしと、木曜「匿名ラジオ」の恐山がパートナーとなり、収録することになりました。 ふたりと [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/89981/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp/osusirezan.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_shuffle_tue.png"/>
     </item>
     <item>
       <title>【スペシャルウィーク】ARuFa・永田のシャッフルコンビラジオ</title>
@@ -178,6 +195,7 @@
       <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、木曜「匿名ラジオ」のARuFaと、金曜「最高ラジオ」の永田がパートナーとなり、収録することになりました。   …し [&amp;hellip;]
 公式記事ページ: https://omocoro.jp/rensai/89893/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp/arunaga01.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/cov_shuffle_mon.jpg"/>
     </item>
   </channel>
 </rss>

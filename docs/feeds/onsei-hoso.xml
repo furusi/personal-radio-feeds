@@ -8,13 +8,13 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/onsei-hoso.xml" rel="self" type="application/rss+xml"/>
     <description>マンスーンとヤスミノの音声放送。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
     <itunes:author>マンスーン / ヤスミノ</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://furusi.github.io/personal-radio-feeds/feeds/onsei-hoso.png"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     <image>
-      <url>https://furusi.github.io/personal-radio-feeds/feeds/onsei-hoso.png</url>
+      <url>https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg</url>
       <title>マンスーン・ヤスミノの音声放送</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
@@ -25,7 +25,9 @@
       <pubDate>Mon, 21 Dec 2026 15:00:59 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【358】マンスーン・ヤスミノの音声放送「嫌われがちな『ジャンプスケア』を擁護したい男の主張（ゲスト：城戸）」 ※ダウンロードはこちらから   音声:  ヤスミノ(現 […]
 公式記事ページ: https://omocoro.jp/radio/603309/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/358/358jumpscare.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/358/358jumpscare.mp3" length="117103803" type="audio/mpeg"/>
+      <itunes:duration>0:48:47</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【357】マンスーン・ヤスミノの音声放送「このマンガの『この部分』がすごい！を話す（ゲスト：かまど）」</title>
@@ -34,7 +36,9 @@
       <pubDate>Mon, 14 Dec 2026 15:00:42 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【357】マンスーン・ヤスミノの音声放送「このマンガの『この部分』がすごい！を話す（ゲスト：かまど）」 　※ダウンロードはこちらから   音声:  ヤスミノ(現在の室： […]
 公式記事ページ: https://omocoro.jp/radio/601447/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/357/357airmaster.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/357/357airmaster.mp3" length="128290480" type="audio/mpeg"/>
+      <itunes:duration>0:53:27</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【356】マンスーン・ヤスミノの音声放送「【追求】なぜそんなに家が欲しいのか？（ゲスト：けん）」</title>
@@ -43,7 +47,9 @@
       <pubDate>Mon, 07 Dec 2026 15:00:54 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【356】マンスーン・ヤスミノの音声放送「【追求】なぜそんなに家が欲しいのか？（ゲスト：けん）」 　※ダウンロードはこちらから   音声:  ヤスミノ(現在の棒：つっぱり […]
 公式記事ページ: https://omocoro.jp/radio/600751/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/356/356estate.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/356/356estate.mp3" length="69136717" type="audio/mpeg"/>
+      <itunes:duration>0:28:48</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【355】マンスーン・ヤスミノの音声放送「ギャラクシー、定年退職後のプラン（みくのしん＆ギャラクシー）」</title>
@@ -52,7 +58,9 @@
       <pubDate>Mon, 30 Nov 2026 15:00:36 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【355】マンスーン・ヤスミノの音声放送「ギャラクシー、定年退職後のプラン（みくのしん＆ギャラクシー）」 ※ダウンロードはこちらから   音声:  ヤスミノ(現在時刻 […]
 公式記事ページ: https://omocoro.jp/radio/600114/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/355/355cafegala.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/355/355cafegala.mp3" length="91733680" type="audio/mpeg"/>
+      <itunes:duration>0:38:13</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【354】マンスーン・ヤスミノの音声放送「心霊ビデオ愛好家にオススメを教えてもらう（ゲスト：城戸）」</title>
@@ -61,7 +69,9 @@
       <pubDate>Mon, 23 Nov 2026 15:00:46 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【354】マンスーン・ヤスミノの音声放送「心霊ビデオ愛好家にオススメを教えてもらう（ゲスト：城戸）」 ※ダウンロードはこちらから   音声:  ヤスミノ(現在のクリップ […]
 公式記事ページ: https://omocoro.jp/radio/598965/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/354/354domecity.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/354/354domecity.mp3" length="105493942" type="audio/mpeg"/>
+      <itunes:duration>0:43:57</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【353】マンスーン・ヤスミノの音声放送「『変なギミックがある小説』について喋りたい（ゲスト：かまど）」</title>
@@ -70,7 +80,9 @@
       <pubDate>Mon, 16 Nov 2026 15:00:01 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【353】マンスーン・ヤスミノの音声放送「『変なギミックがある小説』について喋りたい（ゲスト：かまど）」 　※ダウンロードはこちらから   音声:  ヤスミノ(現在のカー […]
 公式記事ページ: https://omocoro.jp/radio/597926/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/353/353Keyes.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/353/353Keyes.mp3" length="68541125" type="audio/mpeg"/>
+      <itunes:duration>0:28:33</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【352】マンスーン・ヤスミノの音声放送「叔父さんの総フォロワー数、47万人だよ（ゲスト：けん）」</title>
@@ -79,7 +91,9 @@
       <pubDate>Mon, 09 Nov 2026 15:00:37 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【352】マンスーン・ヤスミノの音声放送「叔父さんの総フォロワー数、47万人だよ（ゲスト：けん）」 　※ダウンロードはこちらから   音声:  ヤスミノ(現在のSDカード： […]
 公式記事ページ: https://omocoro.jp/radio/596991/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/352/352shisousi.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/352/352shisousi.mp3" length="68729207" type="audio/mpeg"/>
+      <itunes:duration>0:28:38</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【351】マンスーン・ヤスミノの音声放送「みくのしんの『独自ネーミング』を紹介します（ゲスト：みくのしん＆ギャラクシー）」</title>
@@ -88,7 +102,9 @@
       <pubDate>Mon, 02 Nov 2026 15:00:44 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【351】マンスーン・ヤスミノの音声放送「みくのしんの『独自ネーミング』を紹介します（ゲスト：みくのしん＆ギャラクシー）」 ※ダウンロードはこちらから   音声:  ヤ […]
 公式記事ページ: https://omocoro.jp/radio/595601/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/351/351chaaaaa.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/351/351chaaaaa.mp3" length="84012929" type="audio/mpeg"/>
+      <itunes:duration>0:35:00</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【350】マンスーン・ヤスミノの音声放送「住所とスマホを持っていなかった作家（ゲスト：城戸）」</title>
@@ -97,7 +113,9 @@
       <pubDate>Mon, 26 Oct 2026 15:00:49 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【350】マンスーン・ヤスミノの音声放送「住所とスマホを持っていなかった作家（ゲスト：城戸）」 ※ダウンロードはこちらから   音声:  ヤスミノ(現在の文学賞：ドゥマゴ […]
 公式記事ページ: https://omocoro.jp/radio/595218/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/350/350kido.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/350/350kido.mp3" length="110232554" type="audio/mpeg"/>
+      <itunes:duration>0:45:55</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【349】マンスーン・ヤスミノの音声放送「『醤油＝しょっぱい』が分からない男（ゲスト：かまど）」</title>
@@ -106,7 +124,9 @@
       <pubDate>Mon, 19 Oct 2026 15:00:19 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【349】マンスーン・ヤスミノの音声放送「『醤油＝しょっぱい』が分からない男（ゲスト：かまど）」 　※ダウンロードはこちらから   音声:  ヤスミノ(現在のセンター：イン […]
 公式記事ページ: https://omocoro.jp/radio/593986/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/349/349chankama.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/349/349chankama.mp3" length="109934758" type="audio/mpeg"/>
+      <itunes:duration>0:45:48</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【348】マンスーン・ヤスミノの音声放送「インターネットの火種を見にいかない人（ゲスト：けん）」</title>
@@ -115,7 +135,9 @@
       <pubDate>Mon, 12 Oct 2026 15:00:24 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【348】マンスーン・ヤスミノの音声放送「インターネットの火種を見にいかない人（ゲスト：けん）」 　※ダウンロードはこちらから   音声:  ヤスミノ(現在の敬三：蟹江)　け […]
 公式記事ページ: https://omocoro.jp/radio/593524/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/348/348.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/348/348.mp3" length="48766431" type="audio/mpeg"/>
+      <itunes:duration>0:20:19</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【347】マンスーン・ヤスミノの音声放送「『明るくて暗いやつ』と『暗くて明るいやつ』（ゲスト：みくのしん＆ギャラクシー）」</title>
@@ -124,7 +146,9 @@
       <pubDate>Mon, 05 Oct 2026 15:00:53 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【347】マンスーン・ヤスミノの音声放送「『明るくて暗いやつ』と『暗くて明るいやつ（ゲスト：みくのしん＆ギャラクシー）」 　※ダウンロードはこちらから   音声:  ヤスミノ(現 […]
 公式記事ページ: https://omocoro.jp/radio/592599/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/347/347beebaaboo.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/347/347beebaaboo.mp3" length="76889860" type="audio/mpeg"/>
+      <itunes:duration>0:32:02</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【346】マンスーン・ヤスミノの音声放送「マンスーンがいない隙に『もごもごした話』をしよう」</title>
@@ -133,7 +157,9 @@
       <pubDate>Mon, 28 Sep 2026 15:00:35 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【346】マンスーン・ヤスミノの音声放送「マンスーンがいない隙に『もごもごした話』をしよう」 　※ダウンロードはこちらから   音声:  ヤスミノ(現在の起毛：裏) OP「牧場へゴ […]
 公式記事ページ: https://omocoro.jp/radio/592037/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/346/346pisuke.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/346/346pisuke.mp3" length="50541713" type="audio/mpeg"/>
+      <itunes:duration>0:21:03</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【345】マンスーン・ヤスミノの音声放送「マンスーンに子供が生まれました」</title>
@@ -142,7 +168,9 @@
       <pubDate>Mon, 21 Sep 2026 15:00:41 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【345】マンスーン・ヤスミノの音声放送「マンスーンに子供が生まれました」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：64.5kg)  /  ヤスミノ(現在のア […]
 公式記事ページ: https://omocoro.jp/radio/591296/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/345/345baby.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/345/345baby.mp3" length="82540668" type="audio/mpeg"/>
+      <itunes:duration>0:34:23</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【344】マンスーン・ヤスミノの音声放送「ヘルシオと電化製品への文句」</title>
@@ -151,7 +179,9 @@
       <pubDate>Mon, 14 Sep 2026 15:00:26 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【344】マンスーン・ヤスミノの音声放送「ヘルシオと電化製品への文句」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：64.5kg)  /  ヤスミノ(現在の決まり手 […]
 公式記事ページ: https://omocoro.jp/radio/590726/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/344/344mosara.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/344/344mosara.mp3" length="66684342" type="audio/mpeg"/>
+      <itunes:duration>0:27:47</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【343】マンスーン・ヤスミノの音声放送「マンスーンが美味いものを食べたときに言うセリフ」</title>
@@ -160,7 +190,9 @@
       <pubDate>Mon, 07 Sep 2026 15:00:22 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【343】マンスーン・ヤスミノの音声放送「マンスーンが美味いものを食べたときに言うセリフ」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：64.5kg)  /  ヤスミ […]
 公式記事ページ: https://omocoro.jp/radio/589396/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/343/343re.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/343/343re.mp3" length="75128162" type="audio/mpeg"/>
+      <itunes:duration>0:31:18</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【342】マンスーン・ヤスミノの音声放送「【緊急】密告者からの情報求む」</title>
@@ -169,7 +201,9 @@
       <pubDate>Mon, 31 Aug 2026 15:00:56 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【342】マンスーン・ヤスミノの音声放送「【緊急】密告者からの情報求む」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：64.3kg)  /  ヤスミノ(現在の連判状： […]
 公式記事ページ: https://omocoro.jp/radio/588743/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/342/342_P.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/342/342_P.mp3" length="56075493" type="audio/mpeg"/>
+      <itunes:duration>0:23:21</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【341】マンスーン・ヤスミノの音声放送「慢心しちゃってました」</title>
@@ -178,7 +212,9 @@
       <pubDate>Mon, 24 Aug 2026 15:00:25 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【341】マンスーン・ヤスミノの音声放送「慢心しちゃってました」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：64.5kg)  /  ヤスミノ(現在のブルー：限りなく透 […]
 公式記事ページ: https://omocoro.jp/radio/587719/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/341/341.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/341/341.mp3" length="84778840" type="audio/mpeg"/>
+      <itunes:duration>0:35:19</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【340】マンスーン・ヤスミノの音声放送「わたしの知らないアルファベット」</title>
@@ -187,7 +223,9 @@
       <pubDate>Mon, 17 Aug 2026 15:00:50 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿﻿ 【340】マンスーン・ヤスミノの音声放送「わたしの知らないアルファベット」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.9kg)  /  ヤスミノ(現在の姫：ケリ姫 […]
 公式記事ページ: https://omocoro.jp/radio/587087/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/340/340.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/340/340.mp3" length="58002284" type="audio/mpeg"/>
+      <itunes:duration>0:24:10</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【339】マンスーン・ヤスミノの音声放送「ふたりで『どうかしてる奇跡の喫茶店』に行ってきました」</title>
@@ -196,7 +234,9 @@
       <pubDate>Mon, 10 Aug 2026 15:00:59 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿﻿ 【339】マンスーン・ヤスミノの音声放送「ふたりで『どうかしてる奇跡の喫茶店』に行ってきました」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.6kg)  /  ヤスミ […]
 公式記事ページ: https://omocoro.jp/radio/586224/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/339/339.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/339/339.mp3" length="53993011" type="audio/mpeg"/>
+      <itunes:duration>0:22:29</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【338】マンスーン・ヤスミノの音声放送「どうかしてる奇跡の喫茶店を見つけました」</title>
@@ -205,7 +245,9 @@
       <pubDate>Mon, 03 Aug 2026 15:00:40 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿ 【338】マンスーン・ヤスミノの音声放送「どうかしてる奇跡の喫茶店を見つけました」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.8kg)  /  ヤスミノ(現在の単位： […]
 公式記事ページ: https://omocoro.jp/radio/584938/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/338/338.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/338/338.mp3" length="65561076" type="audio/mpeg"/>
+      <itunes:duration>0:27:19</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【337】マンスーン・ヤスミノの音声放送「コストコに行き、何も買わない男」</title>
@@ -214,7 +256,9 @@
       <pubDate>Mon, 27 Jul 2026 15:00:20 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿﻿ 【337】マンスーン・ヤスミノの音声放送「コストコに行き、何も買わない男」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：62.3kg)  /  ヤスミノ(現在の流星群：黄昏) […]
 公式記事ページ: https://omocoro.jp/radio/583481/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/337/337.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/337/337.mp3" length="50254366" type="audio/mpeg"/>
+      <itunes:duration>0:20:56</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/07/17851361219dmip.jpg"/>
     </item>
     <item>
       <title>【336】マンスーン・ヤスミノの音声放送「セロおじ、BOOKOFFの平和を守る」</title>
@@ -223,7 +267,9 @@
       <pubDate>Mon, 20 Jul 2026 15:00:48 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿ 【336】マンスーン・ヤスミノの音声放送「セロおじ、BOOKOFFの平和を守る」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.5kg)  /  ヤスミノ(現在のシスター： […]
 公式記事ページ: https://omocoro.jp/radio/582498/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/336/336.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/336/336.mp3" length="75358040" type="audio/mpeg"/>
+      <itunes:duration>0:31:23</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【335】マンスーン・ヤスミノの音声放送「尿を区別するための意外なキャラクター」</title>
@@ -232,7 +278,9 @@
       <pubDate>Mon, 13 Jul 2026 15:00:37 +0000</pubDate>
       <description>﻿﻿﻿﻿ 【335】マンスーン・ヤスミノの音声放送「尿を区別するための意外なキャラクター」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.1kg)  /  ヤスミノ(現在の野球娘：大正 […]
 公式記事ページ: https://omocoro.jp/radio/581856/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/335/335.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/335/335.mp3" length="72351868" type="audio/mpeg"/>
+      <itunes:duration>0:30:08</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【334】マンスーン・ヤスミノの音声放送「神話の再発明、暮らしの中のパリィ」</title>
@@ -241,7 +289,9 @@
       <pubDate>Mon, 06 Jul 2026 15:00:21 +0000</pubDate>
       <description>﻿﻿﻿﻿ 【334】マンスーン・ヤスミノの音声放送「神話の再発明、暮らしの中のパリィ」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.7kg)  /  ヤスミノ(現在の電球：豆) OP「牧場へコ […]
 公式記事ページ: https://omocoro.jp/radio/580799/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/334/334.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/334/334.mp3" length="43812570" type="audio/mpeg"/>
+      <itunes:duration>0:18:15</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【332】マンスーン・ヤスミノの音声放送「ボディソープを泡立てる場所についての議論」</title>
@@ -250,7 +300,9 @@
       <pubDate>Mon, 22 Jun 2026 15:00:07 +0000</pubDate>
       <description>﻿﻿﻿ 【332】マンスーン・ヤスミノの音声放送「ボディソープを泡立てる場所についての議論」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.3kg)  /  ヤスミノ(現在のロックハート：ティフ […]
 公式記事ページ: https://omocoro.jp/radio/578433/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/332/332.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/332/332.mp3" length="53249044" type="audio/mpeg"/>
+      <itunes:duration>0:22:11</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【331】マンスーン・ヤスミノの音声放送「マンスーン、家を買う」</title>
@@ -259,7 +311,9 @@
       <pubDate>Mon, 15 Jun 2026 15:00:32 +0000</pubDate>
       <description>﻿﻿﻿﻿﻿ 【331】マンスーン・ヤスミノの音声放送「マンスーン、家を買う」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.9kg)  /  ヤスミノ(現在の手術：トミージョン) OP「牧場へコ […]
 公式記事ページ: https://omocoro.jp/radio/577182/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/331/331.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/331/331.mp3" length="82687999" type="audio/mpeg"/>
+      <itunes:duration>0:34:27</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【330】マンスーン・ヤスミノの音声放送「タイ旅行の話」</title>
@@ -268,7 +322,9 @@
       <pubDate>Mon, 08 Jun 2026 15:00:33 +0000</pubDate>
       <description>﻿﻿﻿﻿ 【330】マンスーン・ヤスミノの音声放送「タイ旅行の話」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.7kg)  /  ヤスミノ(現在のサッシ：アルミ) OP「牧場へゴー！」 &amp;# […]
 公式記事ページ: https://omocoro.jp/radio/576134/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/330/330.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/330/330.mp3" length="90720129" type="audio/mpeg"/>
+      <itunes:duration>0:37:47</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【329】マンスーン・ヤスミノの音声放送「ウォッチリストから『飛行機の中で観る映画』を考える」</title>
@@ -277,7 +333,9 @@
       <pubDate>Mon, 01 Jun 2026 15:00:36 +0000</pubDate>
       <description>﻿﻿﻿ 【329】マンスーン・ヤスミノの音声放送「ウォッチリストから『飛行機の中で観る映画』を考える」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.4kg)  /  ヤスミノ(現在の肩：なで) […]
 公式記事ページ: https://omocoro.jp/radio/575598/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/329/329.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/329/329.mp3" length="58189321" type="audio/mpeg"/>
+      <itunes:duration>0:24:14</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【328】マンスーン・ヤスミノの音声放送「最後のひとくちの喉ゴク＆よどみポケット」</title>
@@ -286,7 +344,9 @@
       <pubDate>Mon, 25 May 2026 15:00:13 +0000</pubDate>
       <description>﻿﻿ 【328】マンスーン・ヤスミノの音声放送「最後のひとくちの喉ゴク＆よどみポケット」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：62.8kg)  /  ヤスミノ(現在の腺：甲状) OP「牧場へ […]
 公式記事ページ: https://omocoro.jp/radio/575175/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/328/328.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/328/328.mp3" length="78963982" type="audio/mpeg"/>
+      <itunes:duration>0:32:54</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【327】マンスーン・ヤスミノの音声放送「マンスーン家、天井低くない？」</title>
@@ -295,7 +355,9 @@
       <pubDate>Mon, 18 May 2026 15:00:06 +0000</pubDate>
       <description>﻿﻿﻿﻿ 【327】マンスーン・ヤスミノの音声放送「マンスーン家、天井低くない？」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.4kg)  /  ヤスミノ(現在のブイヨン：チキン) OP「牧場 […]
 公式記事ページ: https://omocoro.jp/radio/574175/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/327/327.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/327/327.mp3" length="57176815" type="audio/mpeg"/>
+      <itunes:duration>0:23:49</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【326】マンスーン・ヤスミノの音声放送「ポコ◯ン・グリッチ・ミュージック」</title>
@@ -304,7 +366,9 @@
       <pubDate>Mon, 11 May 2026 15:00:43 +0000</pubDate>
       <description>﻿﻿﻿ 【326】マンスーン・ヤスミノの音声放送「ポコ◯ン・グリッチ・ミュージック」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.1kg)  /  ヤスミノ(現在のポケット：歯周) &amp;nbsp […]
 公式記事ページ: https://omocoro.jp/radio/573313/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/326/326.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/kayouradio/326/326.mp3" length="54521729" type="audio/mpeg"/>
+      <itunes:duration>0:22:43</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【325】マンスーン・ヤスミノの音声放送「好きな豆知識の話をします」</title>
@@ -314,6 +378,7 @@
       <description>﻿﻿﻿﻿﻿﻿ 【325】マンスーン・ヤスミノの音声放送「好きな豆知識の話をします」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：62.7kg)  /  ヤスミノ(現在の小僧：ひざ)   O […]
 公式記事ページ: https://omocoro.jp/radio/572222/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/325/325.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【324】マンスーン・ヤスミノの音声放送「球技大会ってなんだったの？【ヤスミノの考えていることのすべて】」</title>
@@ -323,6 +388,7 @@
       <description>﻿﻿﻿﻿﻿ 【324】マンスーン・ヤスミノの音声放送「球技大会ってなんだったの？【ヤスミノの考えていることのすべて】」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：62.9kg)  /  ヤスミノ( […]
 公式記事ページ: https://omocoro.jp/radio/571117/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/324/324.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【323】マンスーン・ヤスミノの音声放送「二次会でバンジージャンプしたい」</title>
@@ -332,6 +398,7 @@
       <description>﻿﻿﻿﻿ 【323】マンスーン・ヤスミノの音声放送「二次会でバンジージャンプしたい」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.2kg)  /  ヤスミノ(現在のユンファ：チョウ) &amp;nbs […]
 公式記事ページ: https://omocoro.jp/radio/570119/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/323/323.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【322】マンスーン・ヤスミノの音声放送「マンスーンがヤングになるための目標」</title>
@@ -341,6 +408,7 @@
       <description>﻿﻿﻿﻿﻿&gt; 【322】マンスーン・ヤスミノの音声放送「マンスーンがヤングになるための目標」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.6kg)  /  ヤスミノ(現在のオイル：ベビー […]
 公式記事ページ: https://omocoro.jp/radio/569024/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/322/322.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【321】マンスーン・ヤスミノの音声放送「ドラッグストアでジャケ買いしたい」</title>
@@ -350,6 +418,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿&gt; 【321】マンスーン・ヤスミノの音声放送「ドラッグストアでジャケ買いしたい」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：63.4kg)  /  ヤスミノ(現在のクジラ：シロ […]
 公式記事ページ: https://omocoro.jp/radio/568290/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/321/321.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【319】マンスーン・ヤスミノの音声放送「【ミステリー】みくのしんの『謎のバッグ』を追え！」</title>
@@ -359,6 +428,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【319】マンスーン・ヤスミノの音声放送「【ミステリー】みくのしんの『謎のバッグ』を追え！」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：64.6kg)  /  ヤスミノ( […]
 公式記事ページ: https://omocoro.jp/radio/566867/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/319/319.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【318】マンスーン・ヤスミノの音声放送「『reCAPTCHA』の読み上げ機能がすごいので聴いてもらう」</title>
@@ -368,6 +438,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿&gt; 【318】マンスーン・ヤスミノの音声放送「『reCAPTCHA』の読み上げ機能がすごいので聴いてもらう」 　※ダウンロードはこちらから   音声: マンスーン (現在体重：64.4kg) (# ﾟ […]
 公式記事ページ: https://omocoro.jp/radio/566346/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/318/318.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【317】マンスーン・ヤスミノの音声放送「ご近所の漫画家と人生について話す(ゲスト：けん)」</title>
@@ -377,6 +448,7 @@
       <description>﻿﻿﻿﻿&gt; 【317】マンスーン・ヤスミノの音声放送「ご近所の漫画家と人生について話す(ゲスト：けん)」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.7kg) (ﾟдﾟ)ﾊｧ?→ /  ヤ […]
 公式記事ページ: https://omocoro.jp/radio/565035/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/317/317.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【316】マンスーン・ヤスミノの音声放送「『オモコロ編集長 交代』の影で見過ごされている事実」</title>
@@ -386,6 +458,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿&gt; 【316】マンスーン・ヤスミノの音声放送「『オモコロ編集長交代』の影で見過ごされている事実」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.9kg) (ﾟдﾟ)ﾊｧ?→ / […]
 公式記事ページ: https://omocoro.jp/radio/563045/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/316/316.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【315】マンスーン・ヤスミノの音声放送「サーキュレーターのボタン意味不明問題【文句のコーナー】」</title>
@@ -395,6 +468,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿&gt; 【315】マンスーン・ヤスミノの音声放送「サーキュレーターのボタン意味不明問題【文句のコーナー】」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.8kg) /  ヤスミノ( […]
 公式記事ページ: https://omocoro.jp/radio/562060/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/315/315.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【314】マンスーン・ヤスミノの音声放送「あと14回しか乗れないジェットコースター」</title>
@@ -404,6 +478,7 @@
       <description>﻿﻿﻿﻿﻿﻿&gt; 【314】マンスーン・ヤスミノの音声放送「あと14回しか乗れないジェットコースター」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.9kg) /  ヤスミノ(現在体重：なぜ体 […]
 公式記事ページ: https://omocoro.jp/radio/560932/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/314/314.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【313】マンスーン・ヤスミノの音声放送「店員さんから『会話はマキマに聞かれている』方式で伝えられたこと」</title>
@@ -413,6 +488,7 @@
       <description>﻿﻿﻿﻿﻿&gt; 【313】マンスーン・ヤスミノの音声放送「店員さんから『会話はマキマに聞かれている』方式で伝えられたこと」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.9kg) /  ヤスミ […]
 公式記事ページ: https://omocoro.jp/radio/559894/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/313/313.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【312】マンスーン・ヤスミノの音声放送「匿名性を維持する『謎の人』たちの紹介をさせてください」</title>
@@ -422,6 +498,7 @@
       <description>﻿﻿﻿﻿&gt; 【312】マンスーン・ヤスミノの音声放送「匿名性を維持する『謎の人』たちの紹介をさせてください」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.5kg) /  ヤスミノ(現在体重 […]
 公式記事ページ: https://omocoro.jp/radio/558852/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/312/312.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【311】マンスーン・ヤスミノの音声放送「マツモトキヨシ、ルーレットの罠」</title>
@@ -431,6 +508,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【311】マンスーン・ヤスミノの音声放送「マツモトキヨシ、ルーレットの罠」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.9kg) /  ヤスミノ(現在体重：最近ダ […]
 公式記事ページ: https://omocoro.jp/radio/558177/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/311/311.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/01/176942246139n44-710x534.jpg"/>
     </item>
     <item>
       <title>【310】マンスーン・ヤスミノの音声放送「『ミャクミャクのアニメ』の意外な内容」</title>
@@ -440,6 +518,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【310】「『ミャクミャクのアニメ』の意外な内容」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.4kg) /  ヤスミノ(現在体重：最近ダイエットサボってます) ミ […]
 公式記事ページ: https://omocoro.jp/radio/556864/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/310/310.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/01/17688096281n1o4-400x534.jpeg"/>
     </item>
     <item>
       <title>【309】マンスーン・ヤスミノの音声放送「2026年はメダルゲーム」</title>
@@ -449,6 +528,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【309】「2026年はメダルゲーム」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：62.8kg) /  ヤスミノ(現在体重：最近ダイエットサボってます)   O […]
 公式記事ページ: https://omocoro.jp/radio/556395/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/309/309.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【308】マンスーン・ヤスミノの音声放送「君はタバスコの瓶を洗ったことがあるか？【ヤスミノの考えていることのすべて】」</title>
@@ -458,6 +538,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【308】「君はタバスコの瓶を洗ったことがあるか？【ヤスミノの考えていることのすべて】」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：62.9kg) /  ヤスミノ(現在体重 […]
 公式記事ページ: https://omocoro.jp/radio/555391/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/308/308.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【307】マンスーン・ヤスミノの音声放送「2025年ベストバイ発表（Amazonで買ったやつ）」</title>
@@ -467,6 +548,7 @@
       <description>※すいません！！今回なんか音質悪いです！ ﻿﻿﻿﻿﻿﻿﻿&gt; 【307】「2025年ベストバイ発表（Amazonで買ったやつ）」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：62.5kg) /   […]
 公式記事ページ: https://omocoro.jp/radio/553827/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/307/307.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【306】マンスーン・ヤスミノの音声放送「『感じるままに楽しむ』という嘘をつかないでください」</title>
@@ -476,6 +558,7 @@
       <description>﻿﻿﻿﻿﻿﻿&gt; 【306】マンスーン・ヤスミノの音声放送「『感じるままに楽しむ』という嘘をつかないでください」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：62.8kg) /  ヤスミノ(現在体 […]
 公式記事ページ: https://omocoro.jp/radio/552017/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/306/306.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【305】マンスーン・ヤスミノの音声放送「台湾、ダブルベッドの夜、チキンバーガーの昼」</title>
@@ -485,6 +568,7 @@
       <description>﻿﻿﻿﻿﻿&gt; 【305】マンスーン・ヤスミノの音声放送「台湾、ダブルベッドの夜、チキンバーガーの昼」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：61.9kg) /  ヤスミノ(現在体重：最近ダ […]
 公式記事ページ: https://omocoro.jp/radio/550342/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/305/305.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【304】マンスーン・ヤスミノの音声放送「ギャルの流行語を学ぼう2025」</title>
@@ -494,6 +578,7 @@
       <description>﻿﻿﻿﻿&gt; 【304】マンスーン・ヤスミノの音声放送「ギャルの流行語を学ぼう2025」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.2kg) /  ヤスミノ(現在体重：最近ダイエットサボっ […]
 公式記事ページ: https://omocoro.jp/radio/548310/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/304/304.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【303】マンスーン・ヤスミノの音声放送「コンビニってもう弁当売ってなくないですか？」</title>
@@ -503,6 +588,7 @@
       <description>﻿﻿﻿&gt; 【303】マンスーン・ヤスミノの音声放送「コンビニってもう弁当売ってなくないですか？」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.0kg) /  ヤスミノ(現在体重：最近ダイエ […]
 公式記事ページ: https://omocoro.jp/radio/547035/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/303/303.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【302】マンスーン・ヤスミノの音声放送「厚切りジェイソンが言ってたやつ」</title>
@@ -512,6 +598,7 @@
       <description>﻿﻿&gt; 【302】マンスーン・ヤスミノの音声放送「厚切りジェイソンが言ってたやつ」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：62.6kg) /  ヤスミノ(現在体重：最近ダイエットサボってま […]
 公式記事ページ: https://omocoro.jp/radio/546061/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/302/302.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【301】マンスーン・ヤスミノの音声放送「鳥取で行きたかった場所、恋山形」</title>
@@ -521,6 +608,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【301】マンスーン・ヤスミノの音声放送「鳥取で行きたかった場所、恋山形」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：61.5kg) /  ヤスミノ(現在体重：最近ダイ […]
 公式記事ページ: https://omocoro.jp/radio/545358/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/301/301.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【299】マンスーン・ヤスミノの音声放送「iD」</title>
@@ -530,6 +618,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【299】マンスーン・ヤスミノの音声放送「iD」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：61.7kg) /  ヤスミノ(現在体重：最近ダイエットサボってます) &amp;n […]
 公式記事ページ: https://omocoro.jp/radio/543703/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/299/299.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【298】マンスーン・ヤスミノの音声放送「自分の顔がプリントされたTシャツを着てる人」</title>
@@ -539,6 +628,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【298】マンスーン・ヤスミノの音声放送「自分の顔がプリントされたTシャツを着てる人」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：61.5kg) /  ヤスミノ(現在体重 […]
 公式記事ページ: https://omocoro.jp/radio/542873/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/298/298.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【297】マンスーン・ヤスミノの音声放送「PayPayのリズムで言う人」</title>
@@ -548,6 +638,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿&gt; 【297】マンスーン・ヤスミノの音声放送「PayPayのリズムで言う人」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：61.4kg) /  ヤスミノ(現在体重：最近ダイエット […]
 公式記事ページ: https://omocoro.jp/radio/541615/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/297/297.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【296】マンスーン・ヤスミノの音声放送「知らないはずのドラマーを知っていた理由」</title>
@@ -557,6 +648,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿&gt; 【296】マンスーン・ヤスミノの音声放送「知らないはずのドラマーを知っていた理由」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：61.1kg) /  ヤスミノ(現在体重：94. […]
 公式記事ページ: https://omocoro.jp/radio/540134/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/296/296.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【295】マンスーン・ヤスミノの音声放送「ヤスミノ川柳の選ばれなかった作品を見る」</title>
@@ -566,6 +658,7 @@
       <description>﻿﻿﻿﻿﻿﻿&gt; 【295】マンスーン・ヤスミノの音声放送「ヤスミノ川柳の選ばれなかった作品を見る」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：61.4kg) /  ヤスミノ(現在体重：94.6 […]
 公式記事ページ: https://omocoro.jp/radio/538456/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/295/295.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/10/1758525095eokxr.jpg"/>
     </item>
     <item>
       <title>【294】マンスーン・ヤスミノの音声放送「新幹線の『シート倒してもいいですか？』問題とそのソリューション」</title>
@@ -575,6 +668,7 @@
       <description>﻿﻿﻿﻿&gt; 【294】マンスーン・ヤスミノの音声放送「新幹線の『シート倒してもいいですか？』問題とそのソリューション」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：60.7kg) /  ヤスミノ […]
 公式記事ページ: https://omocoro.jp/radio/537010/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/294/294.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【293】マンスーン・ヤスミノの音声放送「道の駅で売ってたロボットの同人誌」</title>
@@ -584,6 +678,7 @@
       <description>﻿﻿﻿&gt; 【293】マンスーン・ヤスミノの音声放送「道の駅で売ってたロボットの同人誌」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：60.7kg) /  ヤスミノ(現在体重：94.6kg) &amp;n […]
 公式記事ページ: https://omocoro.jp/radio/535361/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/293/293.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【292】マンスーン・ヤスミノの音声放送「『文句』のコーナー」</title>
@@ -593,6 +688,7 @@
       <description>﻿﻿&gt; 【292】マンスーン・ヤスミノの音声放送「『文句』のコーナー」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：61.5kg) /  ヤスミノ(現在体重：94.0kg)   OP「 […]
 公式記事ページ: https://omocoro.jp/radio/534615/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/292/292.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【291】マンスーン・ヤスミノの音声放送「ヤスミノが一切関与してない『ヤスミノ川柳』について」</title>
@@ -602,6 +698,7 @@
       <description>﻿﻿﻿ 【291】マンスーン・ヤスミノの音声放送「ヤスミノが一切関与してない『ヤスミノ川柳』について」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：62.1kg) /  ヤスミノ(現在体重：93.5k […]
 公式記事ページ: https://omocoro.jp/radio/533509/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/291/291.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【290】マンスーン・ヤスミノの音声放送「不動産からのそっけない封筒 開封チャレンジ」</title>
@@ -611,6 +708,7 @@
       <description>﻿﻿ 【290】マンスーン・ヤスミノの音声放送「不動産からのそっけない封筒 開封チャレンジ」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：62.8kg) /  ヤスミノ(現在体重：93.7kg) &amp;n […]
 公式記事ページ: https://omocoro.jp/radio/532103/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/290/290.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【289】マンスーン・ヤスミノの音声放送「同人音声の弱点を乗り越える『報告』と『代弁』」</title>
@@ -620,6 +718,7 @@
       <description>﻿&lt;span data-mce-type=”bookmark” style=”display: inline-block; width: 0px; overflow: hidde […]
 公式記事ページ: https://omocoro.jp/radio/531523/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/289/289.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【288】マンスーン・ヤスミノの音声放送「えぐしゅぎグループYouTuber」</title>
@@ -629,6 +728,7 @@
       <description>&lt;span data-mce-type=”bookmark” style=”display: inline-block; width: 0px; overflow: hidden […]
 公式記事ページ: https://omocoro.jp/radio/530704/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/288/288.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【287】マンスーン・ヤスミノの音声放送「とっさの嘘をつけるように質問に全部嘘で答えてみる」</title>
@@ -638,6 +738,7 @@
       <description>﻿﻿&lt;﻿ 【287】マンスーン・ヤスミノの音声放送「とっさの嘘をつけるように質問に全部嘘で答えてみる」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：63.9kg) /  ヤスミノ(現在体重：94 […]
 公式記事ページ: https://omocoro.jp/radio/529858/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/287/287.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【286】マンスーン・ヤスミノの音声放送「タイ旅行の思い出・ハチクロを勘違いする社長」</title>
@@ -647,6 +748,7 @@
       <description>﻿&lt;﻿ 【286】マンスーン・ヤスミノの音声放送「タイ旅行の思い出・ハチクロを勘違いする社長」 ※ダウンロードはこちらから   音声: マンスーン (現在体重：64.9kg) /  ヤスミノ(現在体重：94.4kg […]
 公式記事ページ: https://omocoro.jp/radio/528512/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/286/286.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【285】マンスーン・ヤスミノの音声放送「誕生日でもはしゃがない子供」</title>
@@ -656,6 +758,7 @@
       <description>﻿﻿ 【285】マンスーン・ヤスミノの音声放送「誕生日でもはしゃがない子供」   ※ダウンロードはこちらから   音声: マンスーン (現在体重：64.8kg) /  ヤスミノ(現在体重：95.0kg) &amp;nb […]
 公式記事ページ: https://omocoro.jp/radio/528111/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/285/285.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【284】マンスーン・ヤスミノの音声放送「『プロジェクト・ヘイル・メアリー』おもしれー!!!!!」</title>
@@ -665,6 +768,7 @@
       <description>﻿﻿ 【284】マンスーン・ヤスミノの音声放送「『プロジェクト・ヘイル・メアリー』おもしれー!!!!! 」 ※ネタバレはしてません   ※ダウンロードはこちらから   音声: マンスーン (現在体重：64.8k […]
 公式記事ページ: https://omocoro.jp/radio/526510/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/284/284.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【283】マンスーン・ヤスミノの音声放送「関東と関西ってそんなに東でも西でもないから変じゃないですか？」</title>
@@ -674,6 +778,7 @@
       <description>﻿ 【283】マンスーン・ヤスミノの音声放送「関東と関西ってそんなに東でも西でもないから変じゃないですか？」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！」 &amp;#821 […]
 公式記事ページ: https://omocoro.jp/radio/525520/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/283/283.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【282】マンスーン・ヤスミノの音声放送「ヤスミノの考えていることのすべて（聞き手：ヤスミノ）」</title>
@@ -683,6 +788,7 @@
       <description>﻿ 【282】マンスーン・ヤスミノの音声放送「ヤスミノの考えていることのすべて（聞き手：ヤスミノ）」 ※ダウンロードはこちらから   音声: ヤスミノ/ヤスミノ   OP「牧場へゴー！」 – Ka […]
 公式記事ページ: https://omocoro.jp/radio/524237/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/282/282.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【281】マンスーン・ヤスミノの音声放送「小型犬と会話した男」</title>
@@ -692,6 +798,7 @@
       <description>﻿ 【281】マンスーン・ヤスミノの音声放送「小型犬と会話した男」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！」 – Kabanagu &amp; 柴田( […]
 公式記事ページ: https://omocoro.jp/radio/523216/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/281/281.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【280】マンスーン・ヤスミノの音声放送「さらさらロン毛のヒゲ、3桁に突入」</title>
@@ -701,6 +808,7 @@
       <description>﻿﻿﻿ 【280】マンスーン・ヤスミノの音声放送「さらさらロン毛のヒゲ、3桁に突入」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！」 – Kabanagu  […]
 公式記事ページ: https://omocoro.jp/radio/522734/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/280/280.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/06/1750106527ul8xj-594x534.jpeg"/>
     </item>
     <item>
       <title>【279】マンスーン・ヤスミノの音声放送「君は『ありがとうございました』と言われて退店せずにいられるか？」</title>
@@ -710,6 +818,7 @@
       <description>﻿﻿ 【279】マンスーン・ヤスミノの音声放送「君は『ありがとうございました』と言われて退店せずにいられるか？」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！」 &amp;#8 […]
 公式記事ページ: https://omocoro.jp/radio/519690/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/279/279.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【278】マンスーン・ヤスミノの音声放送「サイコロを投げ入れる器へのこだわり」</title>
@@ -719,6 +828,7 @@
       <description>﻿ 【278】マンスーン・ヤスミノの音声放送「サイコロを投げ入れる器へのこだわり」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！」 – Kabanagu &amp; […]
 公式記事ページ: https://omocoro.jp/radio/519432/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/278/278.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【277】マンスーン・ヤスミノの音声放送「巨頭オに対する違和感の正体」</title>
@@ -728,6 +838,7 @@
       <description>﻿ 【277】マンスーン・ヤスミノの音声放送「巨頭オに対する違和感の正体」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！」 – Kabanagu &amp; […]
 公式記事ページ: https://omocoro.jp/radio/518476/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/277/277.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1748245699anfzx-800x450.jpg"/>
     </item>
     <item>
       <title>【276】マンスーン・ヤスミノの音声放送「AIに『✅ これで決着をつけてくれ！！』と言われた話」</title>
@@ -737,6 +848,7 @@
       <description>﻿ 【276】マンスーン・ヤスミノの音声放送「AIに『✅ これで決着をつけてくれ！！』と言われた話」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！」 – K […]
 公式記事ページ: https://omocoro.jp/radio/517711/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/276/276.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1746189075ac6z8.jpg"/>
     </item>
     <item>
       <title>【275】マンスーン・ヤスミノの音声放送「チケット代 2万円のライブに当選＆参加拒否」</title>
@@ -746,6 +858,7 @@
       <description>﻿﻿ 【275】マンスーン・ヤスミノの音声放送「チケット代 2万円のライブに当選＆参加拒否」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ゲスト：かまど   OP「牧場へゴー！」 &amp;#821 […]
 公式記事ページ: https://omocoro.jp/radio/516895/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/275/275.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1746189075ac6z8.jpg"/>
     </item>
     <item>
       <title>【274】マンスーン・ヤスミノの音声放送「『ちいかわぽけっと』の果てに」</title>
@@ -755,6 +868,7 @@
       <description>﻿﻿ 【274】マンスーン・ヤスミノの音声放送「『ちいかわぽけっと』の果てに」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ OP「牧場へゴー！」 – Kabanagu &amp; 柴田(パ […]
 公式記事ページ: https://omocoro.jp/radio/515234/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/274/274.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/1746189075ac6z8.jpg"/>
     </item>
     <item>
       <title>【273】マンスーン・ヤスミノの音声放送「習慣を守りすぎる人、未来を固定できない人」</title>
@@ -764,6 +878,7 @@
       <description>※今回、録音機材の設定をミスってしまい、音質に若干の難があります！ 少々お聞き苦しいですがご容赦ください！ ﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ […]
 公式記事ページ: https://omocoro.jp/radio/514508/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/273/273.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【272】マンスーン・ヤスミノの音声放送「無洗米キッズ」</title>
@@ -773,6 +888,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【272】マンスーン・ヤスミノの音声放送「無洗米キッズ」 ※ダウンロードはこちらから […]
 公式記事ページ: https://omocoro.jp/radio/513094/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/272/272.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【271】マンスーン・ヤスミノの音声放送「タイトルを言い間違えてるけどオススメのドラマ『セヴェランス』」</title>
@@ -782,6 +898,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【271】マンスーン・ヤスミノの音声放送「タイトルを言い間違えてるけどオススメのドラマ『 […]
 公式記事ページ: https://omocoro.jp/radio/511945/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/271/271.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【270】マンスーン・ヤスミノの音声放送「ポップコーン10円のお祭りに行く」</title>
@@ -791,6 +908,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【270】マンスーン・ヤスミノの音声放送「ポップコーン10円のお祭りに行く」 ※ダウンロードは […]
 公式記事ページ: https://omocoro.jp/radio/510728/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/270/270.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【269】マンスーン・ヤスミノの音声放送「野球と新潟で入社してますからね」</title>
@@ -800,6 +918,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【269】マンスーン・ヤスミノの音声放送「野球と新潟で入社してますからね」 ※ダウンロードはこち […]
 公式記事ページ: https://omocoro.jp/radio/510165/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/269/269.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【268】マンスーン・ヤスミノの音声放送「フリー音源ディグ リターンズ」</title>
@@ -809,6 +928,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【268】マンスーン・ヤスミノの音声放送「フリー音源ディグ　リターンズ」 ※ダウンロードはこち […]
 公式記事ページ: https://omocoro.jp/radio/509334/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/268/268.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【267】マンスーン・ヤスミノの音声放送「株主になりました」</title>
@@ -818,6 +938,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【267】マンスーン・ヤスミノの音声放送「株主になりました」 ※ダウンロードはこちらから   音声 […]
 公式記事ページ: https://omocoro.jp/radio/508140/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/267/267.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【266】マンスーン・ヤスミノの音声放送「昔やってたテレビゲームの話」</title>
@@ -827,6 +948,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【266】マンスーン・ヤスミノの音声放送「昔やってたテレビゲームの話」 ※ダウンロードはこちらから  […]
 公式記事ページ: https://omocoro.jp/radio/506965/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/266/266.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【265】マンスーン・ヤスミノの音声放送「カツカレーの名店ってなさそう【ヤスミノの考えてることのすべて】」</title>
@@ -836,6 +958,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【265】マンスーン・ヤスミノの音声放送「カツカレーの名店ってなさそう【ヤスミノの考えてることのすべて […]
 公式記事ページ: https://omocoro.jp/radio/505122/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/265/265.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【264】マンスーン・ヤスミノの音声放送「となりの上司の爆音タイピング」</title>
@@ -845,6 +968,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【264】マンスーン・ヤスミノの音声放送「となりの上司の爆音タイピング」 ※ダウンロードはこちらから   […]
 公式記事ページ: https://omocoro.jp/radio/504044/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/264/264.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【263】マンスーン・ヤスミノの音声放送「コミティア亡者への勧告」</title>
@@ -854,6 +978,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【263】マンスーン・ヤスミノの音声放送「コミティア亡者への勧告」 ※ダウンロードはこちらから   音声: […]
 公式記事ページ: https://omocoro.jp/radio/502339/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/263/263.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【262】マンスーン・ヤスミノの音声放送「いちかばちかすぎる美容師さんの質問」</title>
@@ -863,6 +988,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【262】マンスーン・ヤスミノの音声放送「いちかばちかすぎる美容師さんの質問」 ※ダウンロードはこちらから  […]
 公式記事ページ: https://omocoro.jp/radio/501148/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/262/262.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【261】マンスーン・ヤスミノの音声放送「ディスクユニオンにまつわる話」</title>
@@ -872,6 +998,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【261】マンスーン・ヤスミノの音声放送「ディスクユニオンにまつわる話」 ※ダウンロードはこちらから   音声 […]
 公式記事ページ: https://omocoro.jp/radio/499931/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/261/261.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【260】マンスーン・ヤスミノの音声放送「絶対謝らないでくださいね」</title>
@@ -881,6 +1008,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【260】マンスーン・ヤスミノの音声放送「絶対謝らないでくださいね」 ※ダウンロードはこちらから   音声: マ […]
 公式記事ページ: https://omocoro.jp/radio/498946/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/260/260.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【259】マンスーン・ヤスミノの音声放送「オリジナル同人音声プレゼン対決（ゲスト：山田じぇみ子）」</title>
@@ -890,6 +1018,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【259】「オリジナル同人音声プレゼン対決（ゲスト：山田じぇみ子）」 ※ダウンロードはこちらから   音声: マ […]
 公式記事ページ: https://omocoro.jp/radio/498293/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/259/259jemi.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【258】マンスーン・ヤスミノの音声放送「箱根駅伝、病人をはばむ」</title>
@@ -899,6 +1028,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【258】マンスーン・ヤスミノの音声放送「箱根駅伝、病人をはばむ」 ※ダウンロードはこちらから   音声: マンス […]
 公式記事ページ: https://omocoro.jp/radio/496915/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/258/258.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【257】マンスーン・ヤスミノの音声放送「あらためて『マンスーンの学生時代』について聞く」</title>
@@ -908,6 +1038,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【257】マンスーン・ヤスミノの音声放送「あらためて『マンスーンの学生時代』について聞く」 ※ダウンロードはこちらか […]
 公式記事ページ: https://omocoro.jp/radio/494824/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/257/257.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【256】マンスーン・ヤスミノの音声放送「【事件】ドデカマグカップの変【将来の負債】」</title>
@@ -917,6 +1048,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【256】マンスーン・ヤスミノの音声放送「【事件】ドデカマグカップの変【将来の負債】」 ※ダウンロードはこちらから   […]
 公式記事ページ: https://omocoro.jp/radio/493562/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/256/256.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/17343286728y53p.jpg"/>
     </item>
     <item>
       <title>【255】マンスーン・ヤスミノの音声放送「ギャルの流行語を学ぼう2024」</title>
@@ -926,6 +1058,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【255】マンスーン・ヤスミノの音声放送「ギャルの流行語を学ぼう2024」 ※ダウンロードはこちらから   音声: マン […]
 公式記事ページ: https://omocoro.jp/radio/492162/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/255/255.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【254】マンスーン・ヤスミノの音声放送「ギャルの姉が泣いた理由」</title>
@@ -935,6 +1068,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【254】マンスーン・ヤスミノの音声放送「ギャルの姉が泣いた理由」 ※ダウンロードはこちらから   音声: マンスーン/ヤ […]
 公式記事ページ: https://omocoro.jp/radio/490975/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/254/254.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【253】マンスーン・ヤスミノの音声放送「キムタクがすること・しないこと」</title>
@@ -944,6 +1078,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【253】マンスーン・ヤスミノの音声放送「キムタクがすること・しないこと」 ※ダウンロードはこちらから   音声: マンスー […]
 公式記事ページ: https://omocoro.jp/radio/490241/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/253/253.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【252】マンスーン・ヤスミノの音声放送「漫画『シティボーイ！ヤスミノくん』はドッキリとかじゃない」</title>
@@ -953,6 +1088,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【252】マンスーン・ヤスミノの音声放送「漫画『シティボーイ！ヤスミノくん』はドッキリとかじゃない」 ※ダウンロードはこちらか […]
 公式記事ページ: https://omocoro.jp/radio/488959/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/252/252.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【251】マンスーン・ヤスミノの音声放送「揚げかんぴょう一本巻・かに鍋スープ雑炊」</title>
@@ -962,6 +1098,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【251】マンスーン・ヤスミノの音声放送「揚げかんぴょう一本巻・かに鍋スープ雑炊」 ※ダウンロードはこちらから   音声: マン […]
 公式記事ページ: https://omocoro.jp/radio/487450/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/251/251.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【250】マンスーン・ヤスミノの音声放送「めちゃくちゃ寝言を言うことに気づいた【寝言音声あり】」</title>
@@ -971,6 +1108,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【250】マンスーン・ヤスミノの音声放送「めちゃくちゃ寝言を言うことに気づいた【寝言音声あり】」 ※ダウンロードはこちらから   音 […]
 公式記事ページ: https://omocoro.jp/radio/485435/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/250/250.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【249】マンスーン・ヤスミノの音声放送「熱海旅行に行ってきました」</title>
@@ -980,6 +1118,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【249】マンスーン・ヤスミノの音声放送「熱海旅行に行ってきました」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ O […]
 公式記事ページ: https://omocoro.jp/radio/483144/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/249/249.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【248】マンスーン・ヤスミノの音声放送「デリケートゾーンについての語らい」</title>
@@ -989,6 +1128,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【248】マンスーン・ヤスミノの音声放送「デリケートゾーンについての語らい」 ※ダウンロードはこちらから 途中ププププというノイズっぽい […]
 公式記事ページ: https://omocoro.jp/radio/481415/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/248/248.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【247】マンスーン・ヤスミノの音声放送「10年後のイメージ、黒い煙が空に浮かんでる」</title>
@@ -998,6 +1138,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【247】マンスーン・ヤスミノの音声放送「10年後のイメージ、黒い煙が空に浮かんでる」 ※ダウンロードはこちらから 音声: マンスーン/ヤ […]
 公式記事ページ: https://omocoro.jp/radio/480446/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/247/247.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【246】マンスーン・ヤスミノの音声放送「アイドルライブの神輿」</title>
@@ -1007,6 +1148,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【246】マンスーン・ヤスミノの音声放送「アイドルライブの神輿」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へゴー […]
 公式記事ページ: https://omocoro.jp/radio/479434/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/246/246.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【245】マンスーン・ヤスミノの音声放送「Supreme店員モノマネのその先」</title>
@@ -1016,6 +1158,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【245】マンスーン・ヤスミノの音声放送「Supreme店員モノマネのその先」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「 […]
 公式記事ページ: https://omocoro.jp/radio/478580/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/245/245.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【244】マンスーン・ヤスミノの音声放送「顔タオルと大人の恋愛について」</title>
@@ -1025,6 +1168,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【244】マンスーン・ヤスミノの音声放送「顔タオルと大人の恋愛について」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へコ […]
 公式記事ページ: https://omocoro.jp/radio/477756/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/244/244.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【243】マンスーン・ヤスミノの音声放送「奪われたBluetoothと同人音声」</title>
@@ -1034,6 +1178,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【243】マンスーン・ヤスミノの音声放送「奪われたBluetoothと同人音声」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧 […]
 公式記事ページ: https://omocoro.jp/radio/476941/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/243/243.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【242】マンスーン・ヤスミノの音声放送「Amazonレビューの因果」</title>
@@ -1043,6 +1188,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【242】マンスーン・ヤスミノの音声放送「Amazonレビューの因果」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へゴー！ […]
 公式記事ページ: https://omocoro.jp/radio/476219/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/242/242.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【241】マンスーン・ヤスミノの音声放送「有名な作品を知らないって罪ですか？」</title>
@@ -1052,6 +1198,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【241】マンスーン・ヤスミノの音声放送「有名な作品を知らないって罪ですか？」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へコ […]
 公式記事ページ: https://omocoro.jp/radio/475481/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/241/241.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【240】マンスーン・ヤスミノの音声放送「ウーバーイーツ・ボーイ」</title>
@@ -1061,6 +1208,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【240】マンスーン・ヤスミノの音声放送「ウーバーイーツ・ボーイ」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へゴー！」 &amp;# […]
 公式記事ページ: https://omocoro.jp/radio/474400/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/240/240.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【239】マンスーン・ヤスミノの音声放送「拒絶の枝豆」</title>
@@ -1070,6 +1218,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【239】マンスーン・ヤスミノの音声放送「拒絶の枝豆」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へゴー！」 – K […]
 公式記事ページ: https://omocoro.jp/radio/473417/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/239/239.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【238】マンスーン・ヤスミノの音声放送「さみしい世界に生きている」</title>
@@ -1079,6 +1228,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【238】マンスーン・ヤスミノの音声放送「さみしい世界に生きている」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へゴー！」 &amp;#8 […]
 公式記事ページ: https://omocoro.jp/radio/471733/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/238/238.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【237】マンスーン・ヤスミノの音声放送「【ミステリー】最高のシャンプー」</title>
@@ -1088,6 +1238,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【237】マンスーン・ヤスミノの音声放送「【ミステリー】最高のシャンプー」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へゴー！」 &amp; […]
 公式記事ページ: https://omocoro.jp/radio/471088/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/237/237.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【236】マンスーン・ヤスミノの音声放送「Audacity®のTシャツ、その後」</title>
@@ -1097,6 +1248,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【236】マンスーン・ヤスミノの音声放送「Audacity®のTシャツ、その後」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ OP「牧場へゴー！」 […]
 公式記事ページ: https://omocoro.jp/radio/469621/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/236/236.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【235】マンスーン・ヤスミノの音声放送「おばあちゃんがウケてない状況は怖い」</title>
@@ -1106,6 +1258,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【235】マンスーン・ヤスミノの音声放送「おばあちゃんがウケてない状況は怖い」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ▼ラジオ内で […]
 公式記事ページ: https://omocoro.jp/radio/467266/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/235/235.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【234】マンスーン・ヤスミノの音声放送「歩くのが速すぎて困っています」</title>
@@ -1115,6 +1268,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【234】マンスーン・ヤスミノの音声放送「歩くのが速すぎて困っています」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTub […]
 公式記事ページ: https://omocoro.jp/radio/465758/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/234/234.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【233】マンスーン・ヤスミノの音声放送「みんくるにハマってしまった」</title>
@@ -1124,6 +1278,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【233】マンスーン・ヤスミノの音声放送「みんくるにハマってしまった」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeに […]
 公式記事ページ: https://omocoro.jp/radio/464243/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/233/233.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【232】マンスーン・ヤスミノの音声放送「『マイナーコード＝暗い響き』って誰が決めたの？」</title>
@@ -1133,6 +1288,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【232】マンスーン・ヤスミノの音声放送「『マイナーコード＝暗い響き』って誰が決めたの？」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後 […]
 公式記事ページ: https://omocoro.jp/radio/463135/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/232/232.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【231】マンスーン・ヤスミノの音声放送「地球が滅亡する2日前に何食べる？【よくある質問remix】」</title>
@@ -1142,6 +1298,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【231】マンスーン・ヤスミノの音声放送「地球が滅亡する2日前に何食べる？【よくある質問remix】」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ ゲスト：A […]
 公式記事ページ: https://omocoro.jp/radio/461998/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/231/231.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【230】マンスーン・ヤスミノの音声放送「はじめて買ったロッキング・オン・ジャパンを読む」</title>
@@ -1151,6 +1308,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【230】マンスーン・ヤスミノの音声放送「はじめて買ったロッキング・オン・ジャパンを読む」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はY […]
 公式記事ページ: https://omocoro.jp/radio/460943/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/230/230.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【229】マンスーン・ヤスミノの音声放送「メガネの調整はむしろ有料にしてくれ」</title>
@@ -1160,6 +1318,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【229】マンスーン・ヤスミノの音声放送「メガネの調整はむしろ有料にしてくれ」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeに […]
 公式記事ページ: https://omocoro.jp/radio/459757/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/229/229.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【228】マンスーン・ヤスミノの音声放送「ノーベル賞ダイエットのススメ」</title>
@@ -1169,6 +1328,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【228】マンスーン・ヤスミノの音声放送「ノーベル賞ダイエットのススメ」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新を […]
 公式記事ページ: https://omocoro.jp/radio/457319/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/228/228.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【227】マンスーン・ヤスミノの音声放送「‎Apple Musicの最近追加した項目について喋る」</title>
@@ -1178,6 +1338,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【227】マンスーン・ヤスミノの音声放送「‎Apple Musicの最近追加した項目について喋る」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   今回は […]
 公式記事ページ: https://omocoro.jp/radio/457029/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/227/227.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【226】マンスーン・ヤスミノの音声放送「イタリアンバルの小規模な炊飯」</title>
@@ -1187,6 +1348,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【226】マンスーン・ヤスミノの音声放送「イタリアンバルの小規模な炊飯」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をし […]
 公式記事ページ: https://omocoro.jp/radio/455920/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/226/226.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【225】マンスーン・ヤスミノの音声放送「分解するのは理系のオタクくん」</title>
@@ -1196,6 +1358,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【225】マンスーン・ヤスミノの音声放送「分解するのは理系のオタクくん」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をして […]
 公式記事ページ: https://omocoro.jp/radio/455051/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/225/225.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【224】マンスーン・ヤスミノの音声放送「石碑、キリなくない？」</title>
@@ -1205,6 +1368,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【224】マンスーン・ヤスミノの音声放送「石碑、キリなくない？」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！( […]
 公式記事ページ: https://omocoro.jp/radio/454089/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/224/224.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【223】マンスーン・ヤスミノの音声放送「詐欺電話にご用心」</title>
@@ -1214,6 +1378,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【223】マンスーン・ヤスミノの音声放送「詐欺電話にご用心」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3 […]
 公式記事ページ: https://omocoro.jp/radio/452994/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/223/223.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【222】マンスーン・ヤスミノの音声放送「事故物件かもしれない」</title>
@@ -1223,6 +1388,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【222】マンスーン・ヤスミノの音声放送「事故物件かもしれない」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp […]
 公式記事ページ: https://omocoro.jp/radio/452391/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/222/222.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【221】マンスーン・ヤスミノの音声放送「真夜中の誤タップ」</title>
@@ -1232,6 +1398,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【221】マンスーン・ヤスミノの音声放送「真夜中の誤タップ」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変 […]
 公式記事ページ: https://omocoro.jp/radio/451409/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/221/221.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【220】マンスーン・ヤスミノの音声放送「Googleは胸を張って『しない』と言って」</title>
@@ -1241,6 +1408,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【220】マンスーン・ヤスミノの音声放送「Googleは胸を張って『しない』と言って」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をし […]
 公式記事ページ: https://omocoro.jp/radio/450092/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/220/220.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【219】マンスーン・ヤスミノの音声放送「ヤスミノのお宅訪問（ゲスト：恐山、鬼谷）」</title>
@@ -1250,6 +1418,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【219】マンスーン・ヤスミノの音声放送「ヤスミノのお宅訪問（ゲスト：恐山、鬼谷）」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ ゲスト：ダ・ヴィンチ・恐山 / 鬼谷    […]
 公式記事ページ: https://omocoro.jp/radio/449385/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/219/219.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/04/17119863096o53j.jpg"/>
     </item>
     <item>
       <title>【218】マンスーン・ヤスミノの音声放送「こんなんホースですやん」</title>
@@ -1259,6 +1428,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【218】マンスーン・ヤスミノの音声放送「こんなんホースですやん」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変 […]
 公式記事ページ: https://omocoro.jp/radio/448077/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/218/218.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【217】マンスーン・ヤスミノの音声放送「新しいリマインド方法の提案」</title>
@@ -1268,6 +1438,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿﻿ 【217】マンスーン・ヤスミノの音声放送「新しいリマインド方法の提案」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は […]
 公式記事ページ: https://omocoro.jp/radio/446365/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/217/217.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【216】マンスーン・ヤスミノの音声放送「ペットボトルへの足払い【ヤスミノの考えてることのすべて】」</title>
@@ -1277,6 +1448,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿﻿ 【216】マンスーン・ヤスミノの音声放送「ペットボトルへの足払い【ヤスミノの考えてることのすべて】」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更 […]
 公式記事ページ: https://omocoro.jp/radio/445129/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/216/216.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【215】マンスーン・ヤスミノの音声放送「はじめての海外旅行」</title>
@@ -1286,6 +1458,7 @@
       <description>﻿﻿﻿﻿﻿﻿﻿ 【215】マンスーン・ヤスミノの音声放送「はじめての海外旅行」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこの […]
 公式記事ページ: https://omocoro.jp/radio/444112/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/215/215.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【214】マンスーン・ヤスミノの音声放送「沖縄 日帰り撮影の話」</title>
@@ -1295,6 +1468,7 @@
       <description>﻿﻿﻿﻿﻿﻿ 【214】マンスーン・ヤスミノの音声放送「沖縄 日帰り撮影の話」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこの […]
 公式記事ページ: https://omocoro.jp/radio/442497/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/214/214.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【213】マンスーン・ヤスミノの音声放送「音声放送テコ入れ会議」</title>
@@ -1304,6 +1478,7 @@
       <description>﻿﻿﻿﻿﻿ 【213】マンスーン・ヤスミノの音声放送「音声放送テコ入れ会議」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ ※とある事情によりマンスーンが酔っ払っています。   ※今後はYouTub […]
 公式記事ページ: https://omocoro.jp/radio/441437/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/213/213.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【212】マンスーン・ヤスミノの音声放送「AIができる範囲で逆襲された話」</title>
@@ -1313,6 +1488,7 @@
       <description>﻿﻿﻿﻿ 【212】マンスーン・ヤスミノの音声放送「AIができる範囲で逆襲された話」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わら […]
 公式記事ページ: https://omocoro.jp/radio/439326/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/212/212.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【211】マンスーン・ヤスミノの音声放送「キャッチボールを知らない男」</title>
@@ -1322,6 +1498,7 @@
       <description>﻿﻿﻿ 【211】マンスーン・ヤスミノの音声放送「キャッチボールを知らない男」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこの […]
 公式記事ページ: https://omocoro.jp/radio/437506/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/211/211.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【210】マンスーン・ヤスミノの音声放送「こんなに頑張って紙一枚」</title>
@@ -1331,6 +1508,7 @@
       <description>﻿﻿ 【210】マンスーン・ヤスミノの音声放送「こんなに頑張って紙一枚」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページ […]
 公式記事ページ: https://omocoro.jp/radio/436026/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/210/210.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【209】マンスーン・ヤスミノの音声放送「再引っ越し完了しました」</title>
@@ -1340,6 +1518,7 @@
       <description>﻿ 【209】マンスーン・ヤスミノの音声放送「再引っ越し完了しました」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページに […]
 公式記事ページ: https://omocoro.jp/radio/435235/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/209/209.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【208】マンスーン・ヤスミノの音声放送「ヤスミノ、同人音声を大いに語る」</title>
@@ -1349,6 +1528,7 @@
       <description>【208】マンスーン・ヤスミノの音声放送「ヤスミノ、同人音声を大いに語る」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのペー […]
 公式記事ページ: https://omocoro.jp/radio/434216/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/208/208.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【207】マンスーン・ヤスミノの音声放送「ヤスミノの提言/ネタバレできない展示」</title>
@@ -1358,6 +1538,7 @@
       <description>【207】マンスーン・ヤスミノの音声放送「ヤスミノの提言/ネタバレできない展示」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこ […]
 公式記事ページ: https://omocoro.jp/radio/433334/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/207/207.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【206】マンスーン・ヤスミノの音声放送「『土佐犬』が入ってる歌詞はあるの？！ ギリギリ歌詞クイズ！」</title>
@@ -1367,6 +1548,7 @@
       <description>【206】マンスーン・ヤスミノの音声放送「『土佐犬』が入ってる歌詞はあるの？！ ギリギリ歌詞クイズ！」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます […]
 公式記事ページ: https://omocoro.jp/radio/432028/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/206/206.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【205】マンスーン・ヤスミノの音声放送「【劇場版】元ギャルのおばあちゃん」</title>
@@ -1376,6 +1558,7 @@
       <description>【205】マンスーン・ヤスミノの音声放送「【劇場版】元ギャルのおばあちゃん」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのペ […]
 公式記事ページ: https://omocoro.jp/radio/431003/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/205/205.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【204】マンスーン・ヤスミノの音声放送「セルフレジを見守る人」</title>
@@ -1385,6 +1568,7 @@
       <description>【204】マンスーン・ヤスミノの音声放送「セルフレジを見守る人」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページにありま […]
 公式記事ページ: https://omocoro.jp/radio/429989/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/204/204.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【203】マンスーン・ヤスミノの音声放送「雑草盆栽という提案」</title>
@@ -1394,6 +1578,7 @@
       <description>【203】マンスーン・ヤスミノの音声放送「雑草盆栽という提案」 ※ダウンロードはこちらから 音声: マンスーン/ヤスミノ   ▼雑草盆栽▼   改めてみると雑草でしかないですね。でも本人にしてみたら、 […]
 公式記事ページ: https://omocoro.jp/radio/428890/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/203/203.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/12/17016970131fjiy-401x534.jpg"/>
     </item>
     <item>
       <title>【202】マンスーン・ヤスミノの音声放送「花澤香菜＆De La Soul ツーマンライブ」</title>
@@ -1403,6 +1588,7 @@
       <description>【202】マンスーン・ヤスミノの音声放送「花澤香菜＆De La Soul ツーマンライブ」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は […]
 公式記事ページ: https://omocoro.jp/radio/427378/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/202/202.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【201】マンスーン・ヤスミノの音声放送「コールスローを疑え」</title>
@@ -1412,6 +1598,7 @@
       <description>【201】マンスーン・ヤスミノの音声放送「コールスローを疑え」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページにあります […]
 公式記事ページ: https://omocoro.jp/radio/426496/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/201/201.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【200】マンスーン・ヤスミノの音声放送「別の部屋でテレビ番組を流すライフハック」</title>
@@ -1421,6 +1608,7 @@
       <description>【200】マンスーン・ヤスミノの音声放送「別の部屋でテレビ番組を流すライフハック」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらず […]
 公式記事ページ: https://omocoro.jp/radio/425642/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/200/200.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【199】マンスーン・ヤスミノの音声放送「ギャルの流行語を学ぼう2023 」</title>
@@ -1430,6 +1618,7 @@
       <description>﻿ 【199】マンスーン・ヤスミノの音声放送「ギャルの流行語を学ぼう2023」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこの […]
 公式記事ページ: https://omocoro.jp/radio/424390/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/199/199.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【198】マンスーン・ヤスミノの音声放送「もう二度としません 」</title>
@@ -1439,6 +1628,7 @@
       <description>【198】マンスーン・ヤスミノの音声放送「もう二度としません」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページにあります […]
 公式記事ページ: https://omocoro.jp/radio/421909/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/198/198.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【197】マンスーン・ヤスミノの音声放送「金沢旅行に行った/断水」</title>
@@ -1448,6 +1638,7 @@
       <description>【197】マンスーン・ヤスミノの音声放送「金沢旅行に行った/断水」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページにあり […]
 公式記事ページ: https://omocoro.jp/radio/421046/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/197/197.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【196】マンスーン・ヤスミノの音声放送「わたくしクレーマーになってしまいました」</title>
@@ -1457,6 +1648,7 @@
       <description>【196】マンスーン・ヤスミノの音声放送「わたくしクレーマーになってしまいました」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらず […]
 公式記事ページ: https://omocoro.jp/radio/419055/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/196/196.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【195】マンスーン・ヤスミノの音声放送「つり革の射程圏内に入るな【ヤスミノの考えてることのすべて】」</title>
@@ -1466,6 +1658,7 @@
       <description>【195】マンスーン・ヤスミノの音声放送「つり革の射程圏内に入るな【ヤスミノの考えてることのすべて】」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます […]
 公式記事ページ: https://omocoro.jp/radio/418409/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/195/195.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【194】マンスーン・ヤスミノの音声放送「悲しくてやりきれないレシピ」</title>
@@ -1475,6 +1668,7 @@
       <description>【194】マンスーン・ヤスミノの音声放送「悲しくてやりきれないレシピ」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページに […]
 公式記事ページ: https://omocoro.jp/radio/417613/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/194/194.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【193】マンスーン・ヤスミノの音声放送「有給を取ってディズニーシーに行った」</title>
@@ -1484,6 +1678,7 @@
       <description>【193】マンスーン・ヤスミノの音声放送「有給を取ってディズニーシーに行った」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこの […]
 公式記事ページ: https://omocoro.jp/radio/416241/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/193/193.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【192】マンスーン・ヤスミノの音声放送「ぬけがけマンスーンを許さない」</title>
@@ -1493,6 +1688,7 @@
       <description>【192】マンスーン・ヤスミノの音声放送「ぬけがけマンスーンを許さない」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページ […]
 公式記事ページ: https://omocoro.jp/radio/415233/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/192/192.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【191】マンスーン・ヤスミノの音声放送「【疑問】吹き矢みたいに押し出されないの？」</title>
@@ -1502,6 +1698,7 @@
       <description>【191】マンスーン・ヤスミノの音声放送「【疑問】吹き矢みたいに押し出されないの？」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わら […]
 公式記事ページ: https://omocoro.jp/radio/414152/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/191/191.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【190】マンスーン・ヤスミノの音声放送「信じがたいおばあさん2人の話（みくのしんカバーverあり）」</title>
@@ -1511,6 +1708,7 @@
       <description>【190】マンスーン・ヤスミノの音声放送「信じがたいおばあさん2人の話（みくのしんカバーverあり）」 ※ダウンロードはこちらから   音声: マンスーン(休み)/ヤスミノ/みくのしん ※今後はYouTubeに […]
 公式記事ページ: https://omocoro.jp/radio/413382/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/190/190.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【189】マンスーン・ヤスミノの音声放送「ワンモアタイム ワンモアタイム プリーズ」</title>
@@ -1520,6 +1718,7 @@
       <description>【189】マンスーン・ヤスミノの音声放送「ワンモアタイム ワンモアタイム プリーズ」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わら […]
 公式記事ページ: https://omocoro.jp/radio/412512/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/189/189.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【188】マンスーン・ヤスミノの音声放送「『まだ無職だよ』と言っているそうです…」</title>
@@ -1529,6 +1728,7 @@
       <description>【188】マンスーン・ヤスミノの音声放送「『まだ無職だよ』と言っているそうです…」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらず […]
 公式記事ページ: https://omocoro.jp/radio/411306/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/188/188.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【187】マンスーン・ヤスミノの音声放送「盛り上がってない時の火柱は熱いと思う」</title>
@@ -1538,6 +1738,7 @@
       <description>【187】マンスーン・ヤスミノの音声放送「盛り上がってない時の火柱は熱いと思う」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこ […]
 公式記事ページ: https://omocoro.jp/radio/410172/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/187/187.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【186】マンスーン・ヤスミノの音声放送「動物はすべてフィクションっぽい」</title>
@@ -1547,6 +1748,7 @@
       <description>【186】マンスーン・ヤスミノの音声放送「動物はすべてフィクションっぽい」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのペー […]
 公式記事ページ: https://omocoro.jp/radio/408568/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/186/186.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【185】マンスーン・ヤスミノの音声放送「《音声あり》マンスーンのすごいいびき」</title>
@@ -1556,6 +1758,7 @@
       <description>【185】マンスーン・ヤスミノの音声放送「《音声あり》マンスーンのすごいいびき」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこ […]
 公式記事ページ: https://omocoro.jp/radio/407244/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/185/185.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【184】マンスーン・ヤスミノの音声放送「サーキュレーターすごいね」</title>
@@ -1565,6 +1768,7 @@
       <description>【184】マンスーン・ヤスミノの音声放送「サーキュレーターすごいね」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページにあ […]
 公式記事ページ: https://omocoro.jp/radio/406359/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/184/184.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【183】マンスーン・ヤスミノの音声放送「モバイルバッテリー貸し出しの罠」</title>
@@ -1574,6 +1778,7 @@
       <description>【183】マンスーン・ヤスミノの音声放送「モバイルバッテリー貸し出しの罠」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのペー […]
 公式記事ページ: https://omocoro.jp/radio/405390/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/183/183.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【182】マンスーン・ヤスミノの音声放送「Googleレビュー VS 引っ越し屋さんの美意識」</title>
@@ -1583,6 +1788,7 @@
       <description>【182】マンスーン・ヤスミノの音声放送「Googleレビュー VS 引っ越し屋さんの美意識」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp […]
 公式記事ページ: https://omocoro.jp/radio/404565/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/182/182.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【181】マンスーン・ヤスミノの音声放送「YouTubeを許しません」</title>
@@ -1592,6 +1798,7 @@
       <description>【181】マンスーン・ヤスミノの音声放送「YouTubeを許しません」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYouTubeにて更新をしていきます！(mp3は変わらずこのページに […]
 公式記事ページ: https://omocoro.jp/radio/403834/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/181/181.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【180】マンスーン・ヤスミノの音声放送「心霊ICレコーダー/映画『アフターサン』の話」</title>
@@ -1601,6 +1808,7 @@
       <description>【180】マンスーン・ヤスミノの音声放送「心霊ICレコーダー/映画『アフターサン』の話」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYou Tubeにて更新をしていきます！(mp3は […]
 公式記事ページ: https://omocoro.jp/radio/402829/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/180/180.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【179】マンスーン・ヤスミノの音声放送「すごいラップの歌詞」</title>
@@ -1610,6 +1818,7 @@
       <description>【179】マンスーン・ヤスミノの音声放送「すごいラップの歌詞」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今後はYou Tubeにて更新をしていきます！(mp3は変わらずこのページにありま […]
 公式記事ページ: https://omocoro.jp/radio/401760/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/179/179.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【178】マンスーン・ヤスミノの音声放送「エノキとしめじ、エリンギとキリンジ」</title>
@@ -1619,6 +1828,7 @@
       <description>【178】マンスーン・ヤスミノの音声放送「エノキとしめじ、エリンギとキリンジ」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ※今週からYou Tubeにて更新をしていきます！(mp3は変わらず […]
 公式記事ページ: https://omocoro.jp/radio/400753/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/178/178.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【177】マンスーン・ヤスミノの音声放送「【特別企画】マンスーンの考えていることのすべて」</title>
@@ -1628,6 +1838,7 @@
       <description>【177】マンスーン・ヤスミノの音声放送「【特別企画】マンスーンの考えていることのすべて」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Ka […]
 公式記事ページ: https://omocoro.jp/radio/398751/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/177/177.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【176】マンスーン・ヤスミノの音声放送「オモコロ合宿に行った」</title>
@@ -1637,6 +1848,7 @@
       <description>【176】マンスーン・ヤスミノの音声放送「オモコロ合宿に行った」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」 kaba […]
 公式記事ページ: https://omocoro.jp/radio/397716/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/176/176.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/05/16847272959ok03.jpg"/>
     </item>
     <item>
       <title>【175】マンスーン・ヤスミノの音声放送「私が働いて稼いだ財産であり……」</title>
@@ -1646,6 +1858,7 @@
       <description>【175】マンスーン・ヤスミノの音声放送「私が働いて稼いだ財産であり……」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」 […]
 公式記事ページ: https://omocoro.jp/radio/396683/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/175/175.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【174】マンスーン・ヤスミノの音声放送「奇跡のブックオフ」</title>
@@ -1655,6 +1868,7 @@
       <description>【174】マンスーン・ヤスミノの音声放送「奇跡のブックオフ」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」 kabana […]
 公式記事ページ: https://omocoro.jp/radio/396034/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/174/174.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【173】マンスーン・ヤスミノの音声放送「【特別企画】ヤスミノの考えていることのすべて」</title>
@@ -1664,6 +1878,7 @@
       <description>﻿ 【173】マンスーン・ヤスミノの音声放送「【特別企画】ヤスミノの考えていることのすべて」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;K […]
 公式記事ページ: https://omocoro.jp/radio/395028/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/173/173.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【172】マンスーン・ヤスミノの音声放送「お前は記事に魂を込めているか？」</title>
@@ -1673,6 +1888,7 @@
       <description>【172】マンスーン・ヤスミノの音声放送「お前は記事に魂を込めているか？」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」 […]
 公式記事ページ: https://omocoro.jp/radio/394338/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/172/172.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【171】マンスーン・ヤスミノの音声放送「喫煙愛好家のつどい（ゲスト：ギャラクシー、みくのしん）」</title>
@@ -1682,6 +1898,7 @@
       <description>【171】マンスーン・ヤスミノの音声放送「喫煙愛好家のつどい（ゲスト：ギャラクシー、みくのしん）」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ゲスト：ギャラクシー、みくのしん    […]
 公式記事ページ: https://omocoro.jp/radio/393177/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/171/171.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【170】マンスーン・ヤスミノの音声放送「Y2Kという言葉の乱用、それを指摘するジジイ」</title>
@@ -1691,6 +1908,7 @@
       <description>【170】マンスーン・ヤスミノの音声放送「Y2Kという言葉の乱用、それを指摘するジジイ」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kab […]
 公式記事ページ: https://omocoro.jp/radio/391592/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/170/170.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【169】マンスーン・ヤスミノの音声放送「バス釣りのちカツアゲ」</title>
@@ -1700,6 +1918,7 @@
       <description>【169】マンスーン・ヤスミノの音声放送「バス釣りのちカツアゲ」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」 kaba […]
 公式記事ページ: https://omocoro.jp/radio/391170/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/169/169.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【168】マンスーン・ヤスミノの音声放送「『Internet Media Awards2023』を受賞した話」</title>
@@ -1709,6 +1928,7 @@
       <description>【168】マンスーン・ヤスミノの音声放送「『Internet Media Awards2023』を受賞した話」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！  […]
 公式記事ページ: https://omocoro.jp/radio/390764/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/168/168.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【167】マンスーン・ヤスミノの音声放送「おばあちゃんのマイナポイントはどこにある？」</title>
@@ -1718,6 +1938,7 @@
       <description>【167】マンスーン・ヤスミノの音声放送「おばあちゃんのマイナポイントはどこにある？」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kaba […]
 公式記事ページ: https://omocoro.jp/radio/389786/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/167/167.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【166】マンスーン・ヤスミノの音声放送「人を狂わせる車内環境」</title>
@@ -1727,6 +1948,7 @@
       <description>【166】マンスーン・ヤスミノの音声放送「人を狂わせる車内環境」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」 kaba […]
 公式記事ページ: https://omocoro.jp/radio/388269/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/166/166.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【165】マンスーン・ヤスミノの音声放送「店名を背負ったラーメンなのに」</title>
@@ -1736,6 +1958,7 @@
       <description>【165】マンスーン・ヤスミノの音声放送「店名を背負ったラーメンなのに」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」  […]
 公式記事ページ: https://omocoro.jp/radio/387426/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/165/165.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【164】マンスーン・ヤスミノの音声放送「スタバの席空かなすぎ問題/ヤスミノターミナル荷物問題」</title>
@@ -1745,6 +1968,7 @@
       <description>【164】マンスーン・ヤスミノの音声放送「スタバの席空かなすぎ問題/ヤスミノターミナル荷物問題』 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;amp […]
 公式記事ページ: https://omocoro.jp/radio/386613/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/164/164.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/02/1677477828830p6.jpg"/>
     </item>
     <item>
       <title>【163】マンスーン・ヤスミノの音声放送「誕生日ってめでたいんですか？」</title>
@@ -1754,6 +1978,7 @@
       <description>【163】マンスーン・ヤスミノの音声放送「誕生日ってめでたいんですか？』 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」  […]
 公式記事ページ: https://omocoro.jp/radio/385419/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/163/163.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/12/16720358551m1ks.jpg"/>
     </item>
     <item>
       <title>【162】マンスーン・ヤスミノの音声放送「小学生向けの『インターネットのルール本』を読もう」</title>
@@ -1763,6 +1988,7 @@
       <description>【162】マンスーン・ヤスミノの音声放送「小学生向けの『インターネットのルール本』を読もう」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;K […]
 公式記事ページ: https://omocoro.jp/radio/384291/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/162/162.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/12/16720358551m1ks.jpg"/>
     </item>
     <item>
       <title>【161】マンスーン・ヤスミノの音声放送「10,000円の使い道が気に入らない」</title>
@@ -1781,6 +2007,7 @@
       <description>【160】マンスーン・ヤスミノの音声放送「音声放送イベント 無事終了！」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」  […]
 公式記事ページ: https://omocoro.jp/radio/382037/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/160/160.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/01/16744838864k023.jpg"/>
     </item>
     <item>
       <title>【159】マンスーン・ヤスミノの音声放送「おじいちゃんの弟 VS マンスーン」</title>
@@ -1790,6 +2017,7 @@
       <description>【159】マンスーン・ヤスミノの音声放送「おじいちゃんの弟 VS マンスーン」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu […]
 公式記事ページ: https://omocoro.jp/radio/380329/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/159/159.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2023/01/16744838864k023.jpg"/>
     </item>
     <item>
       <title>【158】マンスーン・ヤスミノの音声放送「ニューバランス だだかぶり事件」</title>
@@ -1799,6 +2027,7 @@
       <description>【158】マンスーン・ヤスミノの音声放送「ニューバランス だだかぶり事件」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」 […]
 公式記事ページ: https://omocoro.jp/radio/379212/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/158/158.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/12/16720358551m1ks.jpg"/>
     </item>
     <item>
       <title>【157】マンスーン・ヤスミノの音声放送「ビュッフェでエビをいっぱい食べる冴えた方法」</title>
@@ -1808,6 +2037,7 @@
       <description>【157】マンスーン・ヤスミノの音声放送「ビュッフェでエビをいっぱい食べる冴えた方法」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kaba […]
 公式記事ページ: https://omocoro.jp/radio/378515/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/157/157.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/12/16720358551m1ks.jpg"/>
     </item>
     <item>
       <title>【156】マンスーン・ヤスミノの音声放送「3ヶ月間メーターボックスに放置された荷物」</title>
@@ -1817,6 +2047,7 @@
       <description>【156】マンスーン・ヤスミノの音声放送「3ヶ月間メーターボックスに放置された荷物」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kaban […]
 公式記事ページ: https://omocoro.jp/radio/377420/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/156/156.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/12/16720358551m1ks.jpg"/>
     </item>
     <item>
       <title>【155】マンスーン・ヤスミノの音声放送「親戚オンリーのSNSがあったら」</title>
@@ -1970,6 +2201,7 @@
       <description>【139】マンスーン・ヤスミノの音声放送「ビリー・アイリッシュの香り、ミニイカ娘の香り」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp; […]
 公式記事ページ: https://omocoro.jp/radio/358248/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/139/139.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/08/16617768414d6kk.jpg"/>
     </item>
     <item>
       <title>【138】マンスーン・ヤスミノの音声放送「ちいかわソーセージを求めて」</title>
@@ -2078,6 +2310,7 @@
       <description>【127】マンスーン・ヤスミノの音声放送「競馬には向かない男」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabanagu)」 kaban […]
 公式記事ページ: https://omocoro.jp/radio/347612/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/127/127.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/06/1654524804akgat.jpg"/>
     </item>
     <item>
       <title>【126】マンスーン・ヤスミノの音声放送「日常へのクレーム回」</title>
@@ -2168,6 +2401,7 @@
       <description>※stand.fmのアプリからお便りが送れるようになりました。   【117】マンスーン・ヤスミノの音声放送「ひたひたベランダ事件」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ &amp;n […]
 公式記事ページ: https://omocoro.jp/radio/337536/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/117/117.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/03/1648475147e3l8r.jpg"/>
     </item>
     <item>
       <title>【116】マンスーン・ヤスミノの音声放送「『どこで』『なにをする』かをランダムに決めて散歩しよう！」</title>
@@ -2177,6 +2411,7 @@
       <description>※stand.fmのアプリからお便りが送れるようになりました。   【116】マンスーン・ヤスミノの音声放送「『どこで』『なにをする』かをランダムに決めて散歩しよう！」 ※ダウンロードはこちらから […]
 公式記事ページ: https://omocoro.jp/radio/336605/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/116/116.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2022/03/1647872554abw97.jpg"/>
     </item>
     <item>
       <title>【115】マンスーン・ヤスミノの音声放送「劇団を立ち上げたあと安居酒屋に行く願望」</title>
@@ -2447,6 +2682,7 @@
       <description>【85】「ピザ1人前のサイズ感について」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   OP「牧場へゴー！ (柴田&amp;Kabana […]
 公式記事ページ: https://omocoro.jp/radio/301956/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/085/085.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/08/1627914458dr0jz-1000x750.jpg"/>
     </item>
     <item>
       <title>【84】マンスーン・ヤスミノの音声放送「『背中であわせますか』の謎」</title>
@@ -2456,6 +2692,7 @@
       <description>【84】「『背中であわせますか』の謎」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   新オープニング「牧場へゴー！ (柴田&amp;Kabanagu)」 kaban […]
 公式記事ページ: https://omocoro.jp/radio/300646/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/084/084.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【83】マンスーン・ヤスミノの音声放送「『花束みたいな恋をした』の感想」</title>
@@ -2465,6 +2702,7 @@
       <description>【83】「『花束みたいな恋をした』の感想」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/299233/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/083/083.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【82】マンスーン・ヤスミノの音声放送「フリー音源ディグ３」</title>
@@ -2474,6 +2712,7 @@
       <description>【82】「フリー音源ディグ3」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   マンスーン 1曲目：騒音のない世界 – 蜃気楼 2曲目：OtoLogic &amp; […]
 公式記事ページ: https://omocoro.jp/radio/297384/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/082/082.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【81】マンスーン・ヤスミノの音声放送「義父のYou Tubeチャンネル」</title>
@@ -2483,6 +2722,7 @@
       <description>【81】「義父のYou Tubeチャンネル」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/296226/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/081/081.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【80】マンスーン・ヤスミノの音声放送「朝ごはんに炭酸水」</title>
@@ -2492,6 +2732,7 @@
       <description>【80】「朝ごはんに炭酸水」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   ジャッキー・チェンの キーホルダー
 公式記事ページ: https://omocoro.jp/radio/295221/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/080/080.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【79】マンスーン・ヤスミノの音声放送「終わりを信じてJCのキーホルダーを買う人たち」</title>
@@ -2501,6 +2742,7 @@
       <description>【79】「終わりを信じてJCのキーホルダーを買う人たち」 ※ダウンロードはこちらから   今回は、ひょんな事からジャッキー・チェンのオンラインストアでキーホルダーを買うことになった二人の様子をお届 […]
 公式記事ページ: https://omocoro.jp/radio/294110/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/079/079.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【78】マンスーン・ヤスミノの音声放送「死んだ歯を抱えながら生活は続く」</title>
@@ -2510,6 +2752,7 @@
       <description>【78】「死んだ歯を抱えながら生活は続く」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/293011/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/078/078.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【77】マンスーン・ヤスミノの音声放送「COOLな引っ越し業者」</title>
@@ -2519,6 +2762,7 @@
       <description>【77】「COOLな引っ越し業者」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/291782/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/077/077.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【76】マンスーン・ヤスミノの音声放送「ジムのバッドサイクル」</title>
@@ -2528,6 +2772,7 @@
       <description>【76】「ジムのバッドサイクル」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/290692/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/076/076.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【75】マンスーン・ヤスミノの音声放送「星野源/30歳/ちいかわ/山下達郎」</title>
@@ -2537,6 +2782,7 @@
       <description>【75】「星野源/30歳/ちいかわ/山下達郎」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/289735/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/075/075.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【74】マンスーン・ヤスミノの音声放送「ハサミを持った生きた人間」</title>
@@ -2546,6 +2792,7 @@
       <description>【74】「ハサミを持った生きた人間」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/288360/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/074/074.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【73】マンスーン・ヤスミノの音声放送「フリートでレコードを見せびらかすことは罪なのか？」</title>
@@ -2555,6 +2802,7 @@
       <description>【73】「フリートでレコードを見せびらかすことは罪なのか？」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ ゲスト：かまど、みくのしん
 公式記事ページ: https://omocoro.jp/radio/287559/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/073/073.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【72】マンスーン・ヤスミノの音声放送「お会計お願いします」</title>
@@ -2564,6 +2812,7 @@
       <description>【72】「お会計お願いします」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/285231/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/072/072.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【71】マンスーン・ヤスミノの音声放送「椅子の価値と半袖シャツの価値」</title>
@@ -2573,6 +2822,7 @@
       <description>【71】「椅子の価値と半袖シャツの価値」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   ラジオで話してる椅子
 公式記事ページ: https://omocoro.jp/radio/284112/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/071/071.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【70】マンスーン・ヤスミノの音声放送「雑誌＆ノイズ」</title>
@@ -2582,6 +2832,7 @@
       <description>【70】「雑誌＆ノイズ」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   ※ラジオ内で『電脳奥様』の作者を秋月りす先生と言っていますが、後藤ユタカ先生の間違いです &amp;n […]
 公式記事ページ: https://omocoro.jp/radio/283008/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/070/070.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【69】マンスーン・ヤスミノの音声放送「ファッションについてのまっすぐな悩み」</title>
@@ -2591,6 +2842,7 @@
       <description>【69】「ファッションのについてのまっすぐな悩み」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/282092/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/069/069.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【68】マンスーン・ヤスミノの音声放送「老いの弊害」</title>
@@ -2600,6 +2852,7 @@
       <description>【68】「老いの弊害」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/280955/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/068/068.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【67】マンスーン・ヤスミノの音声放送「スキンケアにハマる」</title>
@@ -2609,6 +2862,7 @@
       <description>【67】「スキンケアにハマる」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/280020/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/067/067.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【66】マンスーン・ヤスミノの音声放送「ネットがない2」</title>
@@ -2618,6 +2872,7 @@
       <description>【66】「ネットがない2」 ※ダウンロードはこちらから   音声: マンスーン/ヤスミノ   インターネットが無くなった人間の顔          […]
 公式記事ページ: https://omocoro.jp/radio/278713/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/066/066.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2021/03/1615818302aqr5l.jpg"/>
     </item>
     <item>
       <title>【65】マンスーン・ヤスミノの音声放送「インターネットが終わって、人生が始まる」</title>
@@ -2627,6 +2882,7 @@
       <description>【65】「インターネットが終わって、人生が始まる」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ/公園にいた方々
 公式記事ページ: https://omocoro.jp/radio/277880/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/065/065.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【64】マンスーン・ヤスミノの音声放送「マンスーン、弱り目に祟り目」</title>
@@ -2636,6 +2892,7 @@
       <description>【64】「マンスーン、弱り目に祟り目」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/276644/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/064/064.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【63】マンスーン・ヤスミノの音声放送「2009年のテレビアニメ」</title>
@@ -2645,6 +2902,7 @@
       <description>【63】「2009年のテレビアニメ」 ※ダウンロードはこちらから   音声：マンスーン / ヤスミノ / ARuFa
 公式記事ページ: https://omocoro.jp/radio/275043/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/063/063.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【62】マンスーン・ヤスミノの音声放送「難しいあるあるを50個言ってみよう」</title>
@@ -2654,6 +2912,7 @@
       <description>【62】「難しいあるあるを50個言ってみよう」 ※ダウンロードはこちらから   音声：マンスーン / ヤスミノ 収録場所：洞窟
 公式記事ページ: https://omocoro.jp/radio/273714/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/062/062.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【61】マンスーン・ヤスミノの音声放送「果てしなき手続きの果てに」</title>
@@ -2663,6 +2922,7 @@
       <description>【61】「果てしなき手続きの果てに」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/272453/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/061/061.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【60】マンスーン・ヤスミノの音声放送「若者に理解のあるジジイになりたくない」</title>
@@ -2672,6 +2932,7 @@
       <description>【60】「若者に理解のあるジジイになりたくない」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/271528/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/060/060.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【59】マンスーン・ヤスミノの音声放送「『ボカロ曲っぽいタイトル』の中から本当のボカロ曲を当てろクイズ！」</title>
@@ -2681,6 +2942,7 @@
       <description>【59】「『ボカロ曲っぽいタイトル』の中から本当のボカロ曲を当てろクイズ！」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ         […]
 公式記事ページ: https://omocoro.jp/radio/270688/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/059/059.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【58】マンスーン・ヤスミノの音声放送「とり野菜みそ＆ヤスミノのむね肉」</title>
@@ -2690,6 +2952,7 @@
       <description>【57】「とり野菜みそ＆ヤスミノのむね肉」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ヤスミノのむね肉レシピ ▼むね肉　…　食べたい分 ▼【もみ込むやつ】 ・酒 […]
 公式記事ページ: https://omocoro.jp/radio/269711/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/058/058.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【57】マンスーン・ヤスミノの音声放送「年末年始の話」</title>
@@ -2699,6 +2962,7 @@
       <description>【57】「年末年始の話」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ※ラジオ内で「エボラ・シンドローム～恐怖の殺人ウィルス～」と言っていますが、正しくは「エボラ […]
 公式記事ページ: https://omocoro.jp/radio/269254/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/057/057.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【56】マンスーン・ヤスミノの音声放送「俺の2020ベスト3を発表する」</title>
@@ -2708,6 +2972,7 @@
       <description>【56】「俺の2020ベスト3を発表する」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ===== ラジオ内で話したトルティーヤチップス
 公式記事ページ: https://omocoro.jp/radio/266419/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/056/056.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【55】マンスーン・ヤスミノの音声放送「オモコロ記事を書く時に大切なこと」</title>
@@ -2717,6 +2982,7 @@
       <description>【55】「オモコロ記事を書く時に大切なこと」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ===== ↓ラジオ内で話してる記事↓ ボディソープ 続きを読む エロマ […]
 公式記事ページ: https://omocoro.jp/radio/264606/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/055/055.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【54】マンスーン・ヤスミノの音声放送「ヤスミノ 怒りのラジオ First Blood」</title>
@@ -2726,6 +2992,7 @@
       <description>【54】「ヤスミノ 怒りのラジオ First Blood」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/263141/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/054/054.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【53】マンスーン・ヤスミノの音声放送「ヤスミノはどう思われてるの？【ゲスト：加藤 、モンゴルナイフ】」</title>
@@ -2735,6 +3002,7 @@
       <description>【53】「ヤスミノはどう思われてるの？【ゲスト：加藤 、モンゴルナイフ】」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ ゲスト：加藤、モンゴルナイフ
 公式記事ページ: https://omocoro.jp/radio/262237/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/053/053.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【52】マンスーン・ヤスミノの音声放送「思いついた話題を話そう」</title>
@@ -2744,6 +3012,7 @@
       <description>【52】「思いついた話題を話そう」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/261317/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/052/052.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【51】マンスーン・ヤスミノの音声放送「ニュースに適切なコメントをして、コメンテーター力を鍛えよう！」</title>
@@ -2753,6 +3022,7 @@
       <description>【51】ニュースに適切なコメントをして、コメンテーター力を鍛えよう！」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/260074/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/051/051.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【50】マンスーン・ヤスミノの音声放送「謎の『税関情報銀行』を追え！」</title>
@@ -2762,6 +3032,7 @@
       <description>【50】「謎の『税関情報銀行』を追え！」 ※ダウンロードはこちらから 音声:マンスーン / ヤスミノ   ▼『税関情報銀行』について情報知ってる方いたら連絡ください！     &amp;nbsp […]
 公式記事ページ: https://omocoro.jp/radio/259095/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/050/050.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【49】マンスーン・ヤスミノの音声放送「においについて」</title>
@@ -2771,6 +3042,7 @@
       <description>【49】「においについて」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/258118/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/049/049.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【48】マンスーン・ヤスミノの音声放送「50の質問でお互いを知ろう」</title>
@@ -2780,6 +3052,7 @@
       <description>【48】「50の質問でお互いを知ろう」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/257090/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/048/048.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【47】マンスーン・ヤスミノの音声放送「今期アニメをビジュアルだけで話す」</title>
@@ -2789,6 +3062,7 @@
       <description>【47】「今期アニメをビジュアルだけで話す」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/256315/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/047/047.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【46】マンスーン・ヤスミノの音声放送「結婚について」</title>
@@ -2798,6 +3072,7 @@
       <description>【46】「結婚について」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/255431/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/046/046.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【45】マンスーン・ヤスミノの音声放送「めでたい出来事あります」</title>
@@ -2807,6 +3082,7 @@
       <description>【45】「めでたい出来事あります」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/254689/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/045/045.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【44】マンスーン・ヤスミノの音声放送「死後に評価されたい」</title>
@@ -2816,6 +3092,7 @@
       <description>【44】「死後に評価されたい」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ▼ネジが気になる鼻コレクター ネジが気になる鼻コレクター 続きを読む   ▼ […]
 公式記事ページ: https://omocoro.jp/radio/253520/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/044/044.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【43】マンスーン・ヤスミノの音声放送「『もってけ!セーラーふく』初聴き選手権、開催！！」</title>
@@ -2825,6 +3102,7 @@
       <description>【43】「『もってけ!セーラーふく』初聴き選手権、開催！！」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ▼挑戦者の歌詞が下にあります　（ラジオを聞いてから、ある […]
 公式記事ページ: https://omocoro.jp/radio/252537/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/043/043.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【42】マンスーン・ヤスミノの音声放送「夏休みの自由研究について」</title>
@@ -2834,6 +3112,7 @@
       <description>【42】「夏休みの自由研究について」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ▼ヤスミノ　6年生の時の工作
 公式記事ページ: https://omocoro.jp/radio/251793/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/042/042.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【41】マンスーン・ヤスミノの音声放送「アマゾンで一番はじめに買ったもの」</title>
@@ -2843,6 +3122,7 @@
       <description>【41】「アマゾンで一番はじめに買ったもの」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/250695/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/041/041.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【40】マンスーン・ヤスミノの音声放送「ゲスト：モンゴルナイフ」</title>
@@ -2852,6 +3132,7 @@
       <description>【40】「ゲスト：モンゴルナイフ」 ※ダウンロードはこちらから   音声:ヤスミノ（マンスーン 休み） ゲスト：モンゴルナイフ
 公式記事ページ: https://omocoro.jp/radio/249514/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/040/040.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【39】マンスーン・ヤスミノの音声放送「ブックマークの話」</title>
@@ -2861,6 +3142,7 @@
       <description>【39】「ブックマークの話」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ▼『灯油ポンプ笛の作り方』   ▼映像技術部   ▼アフロ圏 &amp;nb […]
 公式記事ページ: https://omocoro.jp/radio/248433/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/039/039.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【38】マンスーン・ヤスミノの音声放送「気温の話からはじまるラジオ」</title>
@@ -2870,6 +3152,7 @@
       <description>【38】「気温の話からはじまるラジオ」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/247475/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/038/038.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【37】マンスーン・ヤスミノの音声放送「給付金の申請完了」</title>
@@ -2879,6 +3162,7 @@
       <description>【37】「給付金の申請完了」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/246513/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/037/037.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【36】マンスーン・ヤスミノの音声放送「ジングルを作ろう」</title>
@@ -2888,6 +3172,7 @@
       <description>【36】「ジングルを作ろう」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ ゲスト:神宮寺仁愚弄さん(神田)
 公式記事ページ: https://omocoro.jp/radio/245094/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/036/036.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【35】マンスーン・ヤスミノの音声放送「落語について質問しよう【ゲスト：かまど】」</title>
@@ -2897,6 +3182,7 @@
       <description>【35】「落語について質問しよう【ゲスト：かまど】」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/243235/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/035/035.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【34】マンスーン・ヤスミノの音声放送「倍返し」</title>
@@ -2906,6 +3192,7 @@
       <description>【34】「倍返し」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/241823/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/034/034.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【33】マンスーン・ヤスミノの音声放送「グルグル」</title>
@@ -2915,6 +3202,7 @@
       <description>【33】「グルグル」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/240898/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/033/033.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【32】マンスーン・ヤスミノの音声放送「AirPods静かすぎ」</title>
@@ -2924,6 +3212,7 @@
       <description>【32】「AirPods静かすぎ」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/240233/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/032/032.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【31】マンスーン・ヤスミノの音声放送「ボコーダーラジオ」</title>
@@ -2933,6 +3222,7 @@
       <description>【31】「ボコーダーラジオ」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ(休み)
 公式記事ページ: https://omocoro.jp/radio/239622/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/031/031.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【30】マンスーン・ヤスミノの音声放送「2010年のテレビアニメ」</title>
@@ -2942,6 +3232,7 @@
       <description>【30】「2010年のテレビアニメ」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/238456/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/030/030.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【29】マンスーン・ヤスミノの音声放送「らむ屋敷の近況」</title>
@@ -2951,6 +3242,7 @@
       <description>【29】「らむ屋敷の近況」 ※ダウンロードはこちらから   ゲスト：らむ屋敷 音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/237622/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/029/029.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【28】マンスーン・ヤスミノの音声放送「もしもニートtokyoに呼ばれたら」</title>
@@ -2960,6 +3252,7 @@
       <description>【28】「もしもニートtokyoに呼ばれたら」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   会話内に出てくるニートtokyoの動画     &amp; […]
 公式記事ページ: https://omocoro.jp/radio/236662/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/028/028.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【27】マンスーン・ヤスミノの音声放送「今のmixiはしりとりが熱い」</title>
@@ -2969,6 +3262,7 @@
       <description>【27】「今のmixiはしりとりが熱い」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/235615/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/027/027.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【26】マンスーン・ヤスミノの音声放送「全部言うコンビニ店員」</title>
@@ -2978,6 +3272,7 @@
       <description>【26】「全部言うコンビニ店員」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/234606/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/026/026.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【25】マンスーン・ヤスミノの音声放送「OH!MYコンブ30周年記念 リトルグルメ選手権」</title>
@@ -2987,6 +3282,7 @@
       <description>【25】「OH!MYコンブ30周年記念 リトルグルメ選手権」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ヤスミノのリトルグルメ 【材料】 ブラックサンダー アボ […]
 公式記事ページ: https://omocoro.jp/radio/232915/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/025/025.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【24】マンスーン・ヤスミノの音声放送「YouTubeの広告」</title>
@@ -2996,6 +3292,7 @@
       <description>【24】「YouTubeの広告」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/232118/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/024/024.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【23】マンスーン・ヤスミノの音声放送「ポテト論争」</title>
@@ -3005,6 +3302,7 @@
       <description>【23】「ポテト論争」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/230303/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/023/023.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【22】マンスーン・ヤスミノの音声放送「キジバトの鳴き方」</title>
@@ -3014,6 +3312,7 @@
       <description>【22】「キジバトの鳴き方」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/229302/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/022/022.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【21】マンスーン・ヤスミノの音声放送「ゲスト：神田」</title>
@@ -3023,6 +3322,7 @@
       <description>【21】「ゲスト：神田」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ ゲスト：神田
 公式記事ページ: https://omocoro.jp/radio/227932/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/021/021.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【20】マンスーン・ヤスミノの音声放送「リモートワークの弊害と物欲」</title>
@@ -3032,6 +3332,7 @@
       <description>【20】「リモートワークの弊害と物欲」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/227035/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/020/020.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【19】マンスーン・ヤスミノの音声放送「サイゼリヤのステーキを食おう」</title>
@@ -3041,6 +3342,7 @@
       <description>※外で収録してるためノイズ多めです 【19】「サイゼリヤのステーキを食おう」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ         […]
 公式記事ページ: https://omocoro.jp/radio/226026/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/019/019.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【18】マンスーン・ヤスミノの音声放送「100円CDを聞こう」</title>
@@ -3050,6 +3352,7 @@
       <description>第18回「100円CDを聞こう」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   【1枚目】   【2枚目】   【3枚目】
 公式記事ページ: https://omocoro.jp/radio/225338/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/018/018.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【17】マンスーン・ヤスミノの音声放送「Back In The Day」</title>
@@ -3059,6 +3362,7 @@
       <description>第17回「Back In The Day」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/223967/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/017/017.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【16】マンスーン・ヤスミノの音声放送「フリー音源ディグ２」</title>
@@ -3068,6 +3372,7 @@
       <description>第16回「フリー音源ディグ2」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ヤスミノの曲 ・1曲目『魔法使い見習い』 ・2曲目『 pop36xg.mid』 &amp;nb […]
 公式記事ページ: https://omocoro.jp/radio/223328/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/016/016.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【15】マンスーン・ヤスミノの音声放送「STOP！映画の観てるふり」</title>
@@ -3077,6 +3382,7 @@
       <description>第15回「STOP！映画の観てるふり」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/222044/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/015/015.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【14】マンスーン・ヤスミノの音声放送「ちっちゃい生活の知恵と出会い」</title>
@@ -3086,6 +3392,7 @@
       <description>第14回「ちっちゃい生活の知恵と出会い」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ / みくのしん
 公式記事ページ: https://omocoro.jp/radio/221002/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/014/014.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【13】マンスーン・ヤスミノの音声放送「リサイクルショップに行きました」</title>
@@ -3095,6 +3402,7 @@
       <description>第13回「リサイクルショップに行きました」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ▼ラジオ内で話している記事 閉店間際の凄いリサ […]
 公式記事ページ: https://omocoro.jp/radio/220510/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/013/013.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【12】マンスーン・ヤスミノの音声放送「2011年のテレビアニメ」</title>
@@ -3104,6 +3412,7 @@
       <description>第12回「2011年のテレビアニメ」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/219494/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/012/012.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【11】マンスーン・ヤスミノの音声放送「立ち振る舞いについて」</title>
@@ -3113,6 +3422,7 @@
       <description>第11回「立ち振る舞いについて」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/218032/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/011/011.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【10】マンスーン・ヤスミノの音声放送「新居へ建物探訪」</title>
@@ -3122,6 +3432,7 @@
       <description>第10回「新居へ建物探訪」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ヤスミノ邸の屋上から見える夜景
 公式記事ページ: https://omocoro.jp/radio/217078/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/010/010.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2020/01/15801344965z81o.png"/>
     </item>
     <item>
       <title>【9】マンスーン・ヤスミノの音声放送「クリームシチュー」</title>
@@ -3131,6 +3442,7 @@
       <description>第9回「クリームシチュー」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   マンスーンが推薦コメントを書いた本↓
 公式記事ページ: https://omocoro.jp/radio/215986/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/009/009.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【8】マンスーン・ヤスミノの音声放送「アパート探し」</title>
@@ -3140,6 +3452,7 @@
       <description>第8回「アパート探し」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/214780/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/008/008.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【7】マンスーン・ヤスミノの音声放送「親戚の距離感」</title>
@@ -3149,6 +3462,7 @@
       <description>第7回「親戚の距離感」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/214308/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/007/007.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【6】マンスーン・ヤスミノの音声放送「新企画 フリー音源ディグ」</title>
@@ -3158,6 +3472,7 @@
       <description>第6回「新企画 フリー音源ディグ」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ   ◎1曲目 アーティスト：Black Ant タイトル：Fater L […]
 公式記事ページ: https://omocoro.jp/radio/213063/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/006/006.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【5】マンスーン・ヤスミノの音声放送「YMO」</title>
@@ -3167,6 +3482,7 @@
       <description>第4回「YMO」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ ゲスト：おおきち
 公式記事ページ: https://omocoro.jp/radio/212115/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/005/005.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/12/15765059744fey6.jpg"/>
     </item>
     <item>
       <title>【4】マンスーン・ヤスミノの音声放送「ベスト・オブ・ザ・イヤー」</title>
@@ -3176,6 +3492,7 @@
       <description>第4回「ベスト・オブ・ザ・イヤー」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/211539/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/004/004.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/11/15734845236jtjh.jpg"/>
     </item>
     <item>
       <title>【3】マンスーン・ヤスミノの音声放送「母親の呼び方」</title>
@@ -3185,6 +3502,7 @@
       <description>第3回「母親の呼び方」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/210095/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/003/radio03.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/11/15734845236jtjh.jpg"/>
     </item>
     <item>
       <title>【2】マンスーン・ヤスミノの音声放送「墓参りに人を呼ぶには」</title>
@@ -3194,6 +3512,7 @@
       <description>第2回「墓参りに人を呼ぶには」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/207331/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/002/03.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/11/15734845236jtjh.jpg"/>
     </item>
     <item>
       <title>【1】マンスーン・ヤスミノの音声放送「すみっコぐらし」</title>
@@ -3203,6 +3522,7 @@
       <description>第1回「すみっコぐらし」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/206861/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/001/001.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/11/15734845236jtjh.jpg"/>
     </item>
     <item>
       <title>【0】マンスーン・ヤスミノの音声放送「ここにタイトルを入れる」</title>
@@ -3212,6 +3532,7 @@
       <description>第0回「ここにタイトルを入れる」 ※ダウンロードはこちらから   音声:マンスーン / ヤスミノ
 公式記事ページ: https://omocoro.jp/radio/206180/</description>
       <enclosure url="https://omocoro.heteml.net/radio/kayouradio/000/000.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2019/11/15734845236jtjh.jpg"/>
     </item>
   </channel>
 </rss>
