@@ -79,6 +79,87 @@ const SHOWS: &[Show] = &[
         description: "かまどとみくのしんのかまみく（前身のかまってみくのしんを含む）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["かまみく", "かまってみくのしん"],
     },
+    // ---- 終了した番組 ----
+    Show {
+        slug: "iuteruma",
+        title: "長島・加藤のイうてるマにイっちゃってる",
+        author: "長島 / 加藤",
+        description: "長島と加藤のイうてるマにイっちゃってる（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["イうてるマにイっちゃってる"],
+    },
+    Show {
+        slug: "radio-mangaken",
+        title: "ラジオ漫画犬",
+        author: "オモコロ",
+        description: "ラジオ漫画犬（漂流編／血道編／咆哮編、終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["ラジオ漫画犬"],
+    },
+    Show {
+        slug: "furakoto",
+        title: "店長・リックェのフラコト",
+        author: "店長 / リックェ",
+        description: "店長とリックェのフラコト（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["店長・リックェ"],
+    },
+    Show {
+        slug: "pakupaku",
+        title: "たかや・マンスーンのパクパクラジオ",
+        author: "たかや / マンスーン",
+        description: "たかやとマンスーンのパクパクラジオ（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["パクパクラジオ", "パクｐ"],
+    },
+    Show {
+        slug: "radio-kgb",
+        title: "加藤・ギャラクシーのラジオKGB",
+        author: "加藤 / ギャラクシー",
+        description: "加藤とギャラクシーのラジオKGB（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["ラジオKGB"],
+    },
+    Show {
+        slug: "shimoda-tetsuya",
+        title: "シモダテツヤと私",
+        author: "シモダテツヤ / ヨッピー / 地獄のミサワ",
+        description: "シモダテツヤと私（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["シモダテツヤと私"],
+    },
+    Show {
+        slug: "soldier-radio",
+        title: "ソルジャーラジオ",
+        author: "オモコロ",
+        description: "ソルジャーラジオ（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["ソルジャーラジオ"],
+    },
+    Show {
+        slug: "nagamiku",
+        title: "ながみく",
+        author: "永田 / みくのしん",
+        description: "ながみく（ながみく∞を含む、終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["ながみく"],
+    },
+    Show {
+        slug: "noda-ramu",
+        title: "野田せいぞとらむ屋敷のラジオ",
+        author: "野田せいぞ / らむ屋敷",
+        description: "野田せいぞとらむ屋敷のラジオ（一般公開された記念回など）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["野田せいぞとらむ屋敷のラジオ"],
+    },
+    Show {
+        slug: "sonota",
+        title: "オモコロ その他・単発ラジオ",
+        author: "オモコロ",
+        description: "シャッフルコンビや感想ラジオなど、単発・特別回のまとめ。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &[
+            "シャッフルコンビ",
+            "ペポペポラジオ",
+            "結婚報告ラジオ",
+            "感想ラジオ",
+            "振り返りラジオ",
+            "逆襲とアマゾネス",
+            "彩雲の怒髪天",
+            "ご報告",
+            "スーちゃんミーちゃんシーちゃん",
+        ],
+    },
 ];
 
 fn classify(title: &str) -> Option<&'static str> {
@@ -691,6 +772,11 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     let feeds_dir = root.join("docs/feeds");
 
     let mut episodes = load_state(&data_file);
+    for ep in &mut episodes {
+        if let Some(show) = classify(&ep.title) {
+            ep.show = Some(show.to_string());
+        }
+    }
     let mut known: HashSet<u64> = episodes.iter().map(|e| e.id).collect();
     println!("cached episodes: {}", episodes.len());
 
@@ -811,7 +897,16 @@ mod tests {
         );
         assert_eq!(
             classify("【021】長島・加藤のイうてるマにイっちゃってる「x」"),
-            None
+            Some("iuteruma")
+        );
+        assert_eq!(
+            classify("ラジオ漫画犬漂流編24「x」"),
+            Some("radio-mangaken")
+        );
+        assert_eq!(classify("【01】ながみく∞「x」"), Some("nagamiku"));
+        assert_eq!(
+            classify("【スペシャルウィーク】凸ノ・セブ山のシャッフルコンビラジオ"),
+            Some("sonota")
         );
     }
 

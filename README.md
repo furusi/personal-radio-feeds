@@ -28,6 +28,16 @@ RSSフィード生成ツールです。
 | `feeds/omocoro-watch.xml` | ニュース！オモコロウォッチ！ |
 | `feeds/ariccha-ari.xml` | ありっちゃありシリーズ（アワー／スパーク／梵／YEAH！） |
 | `feeds/kamamiku.xml` | かまみく（前身のかまってみくのしんを含む） |
+| `feeds/iuteruma.xml` | 長島・加藤のイうてるマにイっちゃってる（終了） |
+| `feeds/radio-mangaken.xml` | ラジオ漫画犬（終了） |
+| `feeds/furakoto.xml` | 店長・リックェのフラコト（終了） |
+| `feeds/pakupaku.xml` | たかや・マンスーンのパクパクラジオ（終了） |
+| `feeds/radio-kgb.xml` | 加藤・ギャラクシーのラジオKGB（終了） |
+| `feeds/shimoda-tetsuya.xml` | シモダテツヤと私（終了） |
+| `feeds/soldier-radio.xml` | ソルジャーラジオ（終了） |
+| `feeds/nagamiku.xml` | ながみく（終了） |
+| `feeds/noda-ramu.xml` | 野田せいぞとらむ屋敷のラジオ（一般公開分） |
+| `feeds/sonota.xml` | その他・単発ラジオ |
 
 各フィードには、その番組の全エピソードが入ります。
 
@@ -81,6 +91,5 @@ cargo run --release -- --pages 0 --base-url https://<user>.github.io/<repo>
 ## 番組を追加・変更する
 
 `src/main.rs` の `SHOWS` に、タイトルの判定キーワードと番組情報を追加してください。
-終了した番組（長島・加藤のイうてるマにイっちゃってる、ラジオ漫画犬など）も
-同じ方法で追加できます。判定に一致しなかったエピソードは、実行ログの末尾に
+番組を追加したら、カバー画像 `docs/feeds/<slug>.png` も用意してください。判定に一致しなかったエピソードは、実行ログの末尾に
 `? タイトル` の形で表示されます。
