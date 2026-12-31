@@ -180,6 +180,9 @@ struct Episode {
     length: Option<u64>,
     #[serde(default)]
     duration_secs: Option<u64>,
+    /// 記事ページのヘッダー画像（og:image等）。APIには無いため記事HTMLから取得する。
+    #[serde(default)]
+    header_image: Option<String>,
 }
 
 // ------------------------------------------------------------------ HTML処理
@@ -445,20 +448,12 @@ fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> String {
 
     let base = base_url.trim_end_matches('/');
     let feed_url = format!("{base}/feeds/{}.xml", show.slug);
-    // チャンネル画像は、エピソード画像の中で最も多く使われている公式画像
-    // （番組バナー）を使う。無ければ自作カバー画像にフォールバック。
-    let artwork = {
-        let mut counts: std::collections::HashMap<&str, usize> = std::collections::HashMap::new();
-        for e in &eps {
-            if let Some(image) = &e.image {
-                *counts.entry(image.as_str()).or_default() += 1;
-            }
-        }
-        match counts.into_iter().max_by_key(|(_, count)| *count) {
-            Some((image, count)) if count >= 3 => image.to_string(),
-            _ => format!("{base}/feeds/{}.png", show.slug),
-        }
-    };
+    // チャンネル画像は最新エピソードの記事ヘッダー画像を使う。
+    // 最新回に画像が無ければ、直近で画像のある回のもの、それも無ければ自作画像。
+    let artwork = eps
+        .iter()
+        .find_map(|e| e.header_image.clone().or_else(|| e.image.clone()))
+        .unwrap_or_else(|| format!("{base}/feeds/{}.png", show.slug));
 
     let mut items = String::new();
     for e in eps {
@@ -478,7 +473,7 @@ fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> String {
             ),
             None => String::new(),
         };
-        let image_tag = match &e.image {
+        let image_tag = match e.header_image.as_ref().or(e.image.as_ref()) {
             Some(image) => format!("\n      <itunes:image href=\"{}\"/>", escape_xml(image)),
             None => String::new(),
         };
@@ -588,6 +583,7 @@ fn parse_post(post: &Post) -> Option<Episode> {
         image: extract_image(&post.content.rendered),
         length: None,
         duration_secs: None,
+        header_image: None,
     })
 }
 
@@ -721,6 +717,60 @@ fn parse_mp3_duration(head: &[u8], total_length: u64) -> Option<u64> {
     // 推定: (ファイルサイズ - ID3タグ) / ビットレート
     let audio_bytes = total_length.saturating_sub(offset as u64);
     Some(audio_bytes * 8 / (bitrate_kbps * 1000))
+}
+
+/// 記事ページHTMLからヘッダー画像URLを取り出す。
+/// og:image / twitter:image メタタグを優先し、無ければ背景画像を探す。
+fn parse_header_image(html: &str) -> Option<String> {
+    for marker in ["og:image", "twitter:image"] {
+        let mut rest = html;
+        while let Some(pos) = rest.find(marker) {
+            let tag_start = rest[..pos].rfind('<').unwrap_or(pos);
+            let tag = &rest[tag_start..];
+            let tag_end = tag.find('>').unwrap_or(tag.len());
+            let tag = &tag[..tag_end];
+            if let Some(content_pos) = tag.find("content=\"") {
+                let after = &tag[content_pos + 9..];
+                if let Some(end) = after.find('"') {
+                    let url = decode_entities(&after[..end]);
+                    if url.starts_with("http") {
+                        return Some(url);
+                    }
+                }
+            }
+            rest = &rest[pos + marker.len()..];
+        }
+    }
+    // 背景画像（background-image:url(...)）から公式アップロード画像を探す
+    let mut rest = html;
+    while let Some(pos) = rest.find("background-image") {
+        let after = &rest[pos..];
+        if let Some(url_pos) = after.find("url(") {
+            let url_start = &after[url_pos + 4..];
+            let url_start = url_start.trim_start_matches(['"', '\'']);
+            if let Some(end) = url_start.find(['"', '\'', ')']) {
+                let url = decode_entities(&url_start[..end]);
+                if url.contains("omocoro.jp") && url.contains("/uploads/") {
+                    return Some(url);
+                }
+            }
+        }
+        rest = &rest[pos + 16..];
+    }
+    None
+}
+
+/// 記事ページを取得してヘッダー画像URLを求める。
+/// APIにはヘッダー画像が含まれないため、記事HTMLのhead部分を読む。
+fn fetch_header_image(agent: &ureq::Agent, link: &str) -> Option<String> {
+    let mut response = agent.get(link).call().ok()?;
+    let body = response
+        .body_mut()
+        .with_config()
+        .limit(512 * 1024)
+        .read_to_vec()
+        .ok()?;
+    parse_header_image(&String::from_utf8_lossy(&body))
 }
 
 /// MP3の先頭64KBだけをRangeリクエストで取得し、
@@ -875,6 +925,7 @@ fn scan_category(
                             fetch_mp3_metadata(agent, ep.mp3.as_deref().unwrap_or(""));
                         ep.length = length;
                         ep.duration_secs = duration;
+                        ep.header_image = fetch_header_image(agent, &ep.link);
                         std::thread::sleep(Duration::from_secs_f64(args.delay));
                     }
                     println!(
@@ -902,6 +953,7 @@ fn scan_category(
                         image: None,
                         length: None,
                         duration_secs: None,
+                        header_image: None,
                     });
                 }
             }
@@ -993,25 +1045,41 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             let mut targets: Vec<usize> = episodes
                 .iter()
                 .enumerate()
-                .filter(|(_, e)| e.mp3.is_some() && e.duration_secs.is_none())
+                .filter(|(_, e)| {
+                    e.mp3.is_some() && (e.duration_secs.is_none() || e.header_image.is_none())
+                })
                 .map(|(i, _)| i)
                 .collect();
             targets.sort_by(|&a, &b| episodes[b].published.cmp(&episodes[a].published));
             let remaining = targets.len();
             let mut done = 0usize;
             for index in targets.into_iter().take(args.backfill) {
-                let mp3 = episodes[index].mp3.clone().unwrap_or_default();
-                let (length, duration) = fetch_mp3_metadata(&agent, &mp3);
-                if duration.is_some() {
-                    episodes[index].length = length;
-                    episodes[index].duration_secs = duration;
+                let mut progressed = false;
+                if episodes[index].duration_secs.is_none() {
+                    let mp3 = episodes[index].mp3.clone().unwrap_or_default();
+                    let (length, duration) = fetch_mp3_metadata(&agent, &mp3);
+                    if duration.is_some() {
+                        episodes[index].length = length;
+                        episodes[index].duration_secs = duration;
+                        progressed = true;
+                    }
+                    std::thread::sleep(Duration::from_secs_f64(args.delay));
+                }
+                if episodes[index].header_image.is_none() {
+                    let link = episodes[index].link.clone();
+                    if let Some(image) = fetch_header_image(&agent, &link) {
+                        episodes[index].header_image = Some(image);
+                        progressed = true;
+                    }
+                    std::thread::sleep(Duration::from_secs_f64(args.delay));
+                }
+                if progressed {
                     done += 1;
                 }
-                std::thread::sleep(Duration::from_secs_f64(args.delay));
             }
             if remaining > 0 {
                 println!(
-                    "duration backfill: {done} done, {} remaining",
+                    "metadata backfill: {done} done, {} remaining",
                     remaining - done
                 );
                 save_state(&data_file, &episodes)?;
@@ -1192,38 +1260,58 @@ mod tests {
 
     #[test]
     fn test_channel_artwork() {
-        let make_ep = |id: u64, image: Option<&str>| Episode {
-            id,
-            show: Some("tokumei".to_string()),
-            title: format!("回{id}"),
-            link: format!("https://omocoro.jp/radio/{id}/"),
-            mp3: Some("https://omocoro.heteml.net/radio/tokumei/x.mp3".to_string()),
-            published: Some("2026-01-01T00:00:00+09:00".to_string()),
-            description: None,
-            image: image.map(str::to_string),
-            length: None,
-            duration_secs: None,
-        };
-        // 同じバナー画像が3件以上あればチャンネル画像に使う
+        let make_ep =
+            |id: u64, published: &str, header: Option<&str>, image: Option<&str>| Episode {
+                id,
+                show: Some("tokumei".to_string()),
+                title: format!("回{id}"),
+                link: format!("https://omocoro.jp/radio/{id}/"),
+                mp3: Some("https://omocoro.heteml.net/radio/tokumei/x.mp3".to_string()),
+                published: Some(published.to_string()),
+                description: None,
+                image: image.map(str::to_string),
+                length: None,
+                duration_secs: None,
+                header_image: header.map(str::to_string),
+            };
+        // チャンネル画像は最新エピソードのヘッダー画像
         let eps = vec![
-            make_ep(1, Some("https://omocoro.jp/assets/uploads/banner.png")),
-            make_ep(2, Some("https://omocoro.jp/assets/uploads/banner.png")),
-            make_ep(3, Some("https://omocoro.jp/assets/uploads/banner.png")),
-            make_ep(4, Some("https://omocoro.jp/assets/uploads/photo.jpg")),
+            make_ep(
+                1,
+                "2026-01-01T00:00:00+09:00",
+                Some("https://omocoro.jp/assets/uploads/old.png"),
+                None,
+            ),
+            make_ep(
+                2,
+                "2026-01-08T00:00:00+09:00",
+                Some("https://omocoro.jp/assets/uploads/new.png"),
+                None,
+            ),
         ];
         let xml = build_feed(&SHOWS[0], &eps, "https://user.github.io/repo");
-        assert!(
-            xml.contains("<itunes:image href=\"https://omocoro.jp/assets/uploads/banner.png\"/>")
-        );
-        // 画像が少なければ自作カバー画像
-        let eps = vec![make_ep(
-            1,
-            Some("https://omocoro.jp/assets/uploads/photo.jpg"),
-        )];
+        assert!(xml.contains("<itunes:image href=\"https://omocoro.jp/assets/uploads/new.png\"/>"));
+        // 最新回に画像が無ければ直近で画像のある回、それも無ければ自作画像
+        let eps = vec![make_ep(1, "2026-01-01T00:00:00+09:00", None, None)];
         let xml = build_feed(&SHOWS[0], &eps, "https://user.github.io/repo");
         assert!(
             xml.contains("<itunes:image href=\"https://user.github.io/repo/feeds/tokumei.png\"/>")
         );
+    }
+
+    #[test]
+    fn test_parse_header_image() {
+        let html = r#"<head><meta property="og:image" content="https://omocoro.jp/assets/uploads/header.jpg"></head>"#;
+        assert_eq!(
+            parse_header_image(html).as_deref(),
+            Some("https://omocoro.jp/assets/uploads/header.jpg")
+        );
+        let html = r#"<div style="background-image:url('https://omocoro.jp/assets/uploads/bg.jpg')"></div>"#;
+        assert_eq!(
+            parse_header_image(html).as_deref(),
+            Some("https://omocoro.jp/assets/uploads/bg.jpg")
+        );
+        assert_eq!(parse_header_image("<html>no image</html>"), None);
     }
 
     #[test]
@@ -1240,6 +1328,7 @@ mod tests {
                 image: None,
                 length: Some(12345678),
                 duration_secs: Some(3723),
+                header_image: None,
             },
             Episode {
                 id: 1,
@@ -1252,6 +1341,7 @@ mod tests {
                 image: None,
                 length: None,
                 duration_secs: None,
+                header_image: None,
             },
         ];
         let xml = build_feed(&SHOWS[0], &episodes, "https://user.github.io/repo");
