@@ -8,13 +8,13 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/omocoro-watch.xml" rel="self" type="application/rss+xml"/>
     <description>ニュース！オモコロウォッチ！。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:04:03 +0000</lastBuildDate>
     <itunes:author>永田 / 原宿 / ダ・ヴィンチ・恐山</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/171655045398ql5.jpg"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/2026/12/1797582782crwmg.jpg"/>
     <image>
-      <url>https://omocoro.jp/assets/uploads/2024/05/171655045398ql5.jpg</url>
+      <url>https://omocoro.jp/assets/uploads/2026/12/1797582782crwmg.jpg</url>
       <title>ニュース！オモコロウォッチ！</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
@@ -27,6 +27,7 @@
 公式記事ページ: https://omocoro.jp/radio/604083/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch201.mp3" length="40413893" type="audio/mpeg"/>
       <itunes:duration>0:35:53</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/12/1797582782crwmg.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！200「お前のサムネなあ、青くなってきている」</title>
@@ -37,6 +38,7 @@
 公式記事ページ: https://omocoro.jp/radio/602498/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch200.mp3" length="31341719" type="audio/mpeg"/>
       <itunes:duration>0:27:48</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2026/12/1797582782crwmg.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！199「異国でバフをかけまくっていたら追放されてしまったのだが」</title>
@@ -47,6 +49,7 @@
 公式記事ページ: https://omocoro.jp/radio/601213/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch199.mp3" length="30731209" type="audio/mpeg"/>
       <itunes:duration>0:28:02</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！198「ギュらってギュらってお盆玉」</title>
@@ -57,6 +60,7 @@
 公式記事ページ: https://omocoro.jp/radio/600591/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch198.mp3" length="28222450" type="audio/mpeg"/>
       <itunes:duration>0:25:00</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！197「Be cool！ Everybody, be cool！」</title>
@@ -67,6 +71,7 @@
 公式記事ページ: https://omocoro.jp/radio/599537/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch197.mp3" length="25586869" type="audio/mpeg"/>
       <itunes:duration>0:22:24</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！196「モグラは囮」</title>
@@ -77,6 +82,7 @@
 公式記事ページ: https://omocoro.jp/radio/598925/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch196.mp3" length="31093232" type="audio/mpeg"/>
       <itunes:duration>0:27:38</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！195「ピザにパイナップルをブチまけるがごとき思想!!!」</title>
@@ -87,6 +93,7 @@
 公式記事ページ: https://omocoro.jp/radio/597744/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch195.mp3" length="28082605" type="audio/mpeg"/>
       <itunes:duration>0:24:38</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！194「遊ちゃんの『遊』ってそういう意味だったのねん」</title>
@@ -97,6 +104,7 @@
 公式記事ページ: https://omocoro.jp/radio/596600/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch194.mp3" length="26112110" type="audio/mpeg"/>
       <itunes:duration>0:23:08</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！193「Minor scale」</title>
@@ -107,6 +115,7 @@
 公式記事ページ: https://omocoro.jp/radio/595712/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch193.mp3" length="32074168" type="audio/mpeg"/>
       <itunes:duration>0:28:55</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！192「捨てる神あれば拾う神あり（どちらも犯罪です）」</title>
@@ -117,6 +126,7 @@
 公式記事ページ: https://omocoro.jp/radio/595010/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch192.mp3" length="29359864" type="audio/mpeg"/>
       <itunes:duration>0:26:22</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！191「80億分の1のしっこ達」</title>
@@ -127,6 +137,7 @@
 公式記事ページ: https://omocoro.jp/radio/594065/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch191.mp3" length="30064262" type="audio/mpeg"/>
       <itunes:duration>0:27:39</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！190「チエクラベ」</title>
@@ -137,6 +148,7 @@
 公式記事ページ: https://omocoro.jp/radio/593301/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch190.mp3" length="25753297" type="audio/mpeg"/>
       <itunes:duration>0:23:42</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！189「セメシコは抜けません!!」</title>
@@ -147,6 +159,7 @@
 公式記事ページ: https://omocoro.jp/radio/592373/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch189.mp3" length="33192848" type="audio/mpeg"/>
       <itunes:duration>0:29:13</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！188「耳毛…生えそめし頃に…」</title>
@@ -157,6 +170,7 @@
 公式記事ページ: https://omocoro.jp/radio/591816/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch188.mp3" length="27536893" type="audio/mpeg"/>
       <itunes:duration>0:24:31</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！187「”盗賊の極意” ～コーン茶ありませんか？～」</title>
@@ -167,6 +181,7 @@
 公式記事ページ: https://omocoro.jp/radio/591331/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch187.mp3" length="26202989" type="audio/mpeg"/>
       <itunes:duration>0:22:59</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！186「遊ちゃん先生のキャナダ ペラってペラってSP!!!」</title>
@@ -177,6 +192,7 @@
 公式記事ページ: https://omocoro.jp/radio/590202/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch186.mp3" length="29941155" type="audio/mpeg"/>
       <itunes:duration>0:26:40</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！185「編集は一度覚えるとクセになりそうで」</title>
@@ -187,6 +203,7 @@
 公式記事ページ: https://omocoro.jp/radio/589230/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch185.mp3" length="32531393" type="audio/mpeg"/>
       <itunes:duration>0:29:02</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！184「ええぃ！セブンのコショウソバは化け物か！」</title>
@@ -197,6 +214,7 @@
 公式記事ページ: https://omocoro.jp/radio/588621/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch184.mp3" length="28633770" type="audio/mpeg"/>
       <itunes:duration>0:26:01</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！183「レッツゴー回帰組」</title>
@@ -207,6 +225,7 @@
 公式記事ページ: https://omocoro.jp/radio/587535/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch183.mp3" length="35519842" type="audio/mpeg"/>
       <itunes:duration>0:24:39</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！182「自腹は文化」</title>
@@ -217,6 +236,7 @@
 公式記事ページ: https://omocoro.jp/radio/586664/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch182.mp3" length="38327901" type="audio/mpeg"/>
       <itunes:duration>0:26:36</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！181「ただの死神代行だ」</title>
@@ -227,6 +247,7 @@
 公式記事ページ: https://omocoro.jp/radio/585495/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch181.mp3" length="38296554" type="audio/mpeg"/>
       <itunes:duration>0:26:35</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！180「紫蘇に包まれたポテチの美味しさを愛でて、折々に製氷しております」</title>
@@ -237,6 +258,7 @@
 公式記事ページ: https://omocoro.jp/radio/584751/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch180.mp3" length="39389935" type="audio/mpeg"/>
       <itunes:duration>0:27:21</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！179「ゆっくり見つめ合ったらええやん」</title>
@@ -257,6 +279,7 @@
 公式記事ページ: https://omocoro.jp/radio/582574/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch178.mp3" length="38445138" type="audio/mpeg"/>
       <itunes:duration>0:26:41</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！177「AIだってスベるのは怖いんだ」</title>
@@ -267,6 +290,7 @@
 公式記事ページ: https://omocoro.jp/radio/581575/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch177.mp3" length="40808697" type="audio/mpeg"/>
       <itunes:duration>0:28:20</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！176「ｽﾏｾﾝのﾊﾞｸﾁｸ」</title>
@@ -277,6 +301,7 @@
 公式記事ページ: https://omocoro.jp/radio/580544/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch176.mp3" length="31115597" type="audio/mpeg"/>
       <itunes:duration>0:21:36</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！175「そうじゃない！こいつ1人の身体に3匹だ！」</title>
@@ -287,6 +312,7 @@
 公式記事ページ: https://omocoro.jp/radio/579199/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch175.mp3" length="29698715" type="audio/mpeg"/>
       <itunes:duration>0:20:37</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！174「『この店を食い殺せ』だ」</title>
@@ -297,6 +323,7 @@
 公式記事ページ: https://omocoro.jp/radio/578267/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch174.mp3" length="23042782" type="audio/mpeg"/>
       <itunes:duration>0:21:24</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！173「笑っちゃうほど鮭ハラス」</title>
@@ -307,6 +334,7 @@
 公式記事ページ: https://omocoro.jp/radio/576825/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch173.mp3" length="27392208" type="audio/mpeg"/>
       <itunes:duration>0:19:01</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！172「あけみ」</title>
@@ -317,6 +345,7 @@
 公式記事ページ: https://omocoro.jp/radio/575902/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch172.mp3" length="33780087" type="audio/mpeg"/>
       <itunes:duration>0:23:27</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！171「デスーザ有言実行」</title>
@@ -327,6 +356,7 @@
 公式記事ページ: https://omocoro.jp/radio/575225/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch171.mp3" length="31896531" type="audio/mpeg"/>
       <itunes:duration>0:28:34</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！170「お会計済んでませんよね？」</title>
@@ -337,6 +367,7 @@
 公式記事ページ: https://omocoro.jp/radio/574928/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch170.mp3" length="33244054" type="audio/mpeg"/>
       <itunes:duration>0:23:05</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！169「【全てをお話します】大人気YouTuber 公式Xアカウント凍結の真相」</title>
@@ -347,6 +378,7 @@
 公式記事ページ: https://omocoro.jp/radio/574014/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch169.mp3" length="33597648" type="audio/mpeg"/>
       <itunes:duration>0:23:19</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！168「俺は けっぺい」</title>
@@ -357,6 +389,7 @@
 公式記事ページ: https://omocoro.jp/radio/572659/</description>
       <enclosure url="https://omocoro.heteml.net/radio/watch/watch168.mp3" length="42348459" type="audio/mpeg"/>
       <itunes:duration>0:29:24</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2024/12/1735271459alohu.jpg"/>
     </item>
     <item>
       <title>ニュース！オモコロウォッチ！167「インディーズで『県』をやらせてもらってます」</title>

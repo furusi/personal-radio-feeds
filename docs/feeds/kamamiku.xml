@@ -8,13 +8,13 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/kamamiku.xml" rel="self" type="application/rss+xml"/>
     <description>かまどとみくのしんのかまみく（前身のかまってみくのしん、ながみくを含む）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:04:03 +0000</lastBuildDate>
     <itunes:author>かまど / みくのしん</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://omocoro.jp/assets/uploads/14939918356oeev.png"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     <image>
-      <url>https://omocoro.jp/assets/uploads/14939918356oeev.png</url>
+      <url>https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg</url>
       <title>かまみく</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
@@ -27,6 +27,7 @@
 公式記事ページ: https://omocoro.jp/radio/604517/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/40.mp3" length="79010920" type="audio/mpeg"/>
       <itunes:duration>0:54:50</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【39】かまみく「もしも60万円払ったあとにサービス休止が発表されたら」</title>
@@ -37,6 +38,7 @@
 公式記事ページ: https://omocoro.jp/radio/603846/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/39.mp3" length="72478869" type="audio/mpeg"/>
       <itunes:duration>1:15:27</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【38】かまみく「ヨッピー主催のインターネット忘年会について話す日」</title>
@@ -47,6 +49,7 @@
 公式記事ページ: https://omocoro.jp/radio/602280/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/38.mp3" length="78814985" type="audio/mpeg"/>
       <itunes:duration>1:22:03</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【37】かまみく「言葉にあだ名をつける」</title>
@@ -57,6 +60,7 @@
 公式記事ページ: https://omocoro.jp/radio/601105/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/37.mp3" length="88202939" type="audio/mpeg"/>
       <itunes:duration>1:01:13</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【36】かまみく「ダ・ヴィンチの名画を見て勃起しちゃったみくのしん」</title>
@@ -67,6 +71,7 @@
 公式記事ページ: https://omocoro.jp/radio/600360/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/36.mp3" length="128956488" type="audio/mpeg"/>
       <itunes:duration>1:29:31</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【35】かまみく「厄介なのはどっち？クレーマーにクレームをつける男」</title>
@@ -77,6 +82,7 @@
 公式記事ページ: https://omocoro.jp/radio/599450/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/35.mp3" length="77007470" type="audio/mpeg"/>
       <itunes:duration>1:20:10</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【34】かまみく「Yes！雨穴の変な世界展。ツアー！」</title>
@@ -87,6 +93,7 @@
 公式記事ページ: https://omocoro.jp/radio/598900/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/34.mp3" length="96049006" type="audio/mpeg"/>
       <itunes:duration>1:06:40</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【33】かまみく「足元だけを懐中電灯で照らして走るしかなかった」</title>
@@ -97,6 +104,7 @@
 公式記事ページ: https://omocoro.jp/radio/597766/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/33.mp3" length="70225322" type="audio/mpeg"/>
       <itunes:duration>1:13:06</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【32】かまみく「みくのしんは大学に行きたい」</title>
@@ -107,6 +115,7 @@
 公式記事ページ: https://omocoro.jp/radio/596395/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/32.mp3" length="53296750" type="audio/mpeg"/>
       <itunes:duration>0:55:28</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【31】かまみく「正確な本人認証のために秘密の合言葉を決めておこう」</title>
@@ -117,6 +126,7 @@
 公式記事ページ: https://omocoro.jp/radio/595657/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/31.mp3" length="92521383" type="audio/mpeg"/>
       <itunes:duration>1:04:13</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【30】かまみく「お金がおもちゃじゃないことに気づいたかまど」</title>
@@ -127,6 +137,7 @@
 公式記事ページ: https://omocoro.jp/radio/594775/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/30.mp3" length="54763747" type="audio/mpeg"/>
       <itunes:duration>0:57:00</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【29】かまみく「カッコいいぜ！僕らのお兄さんイマクニ？の話」</title>
@@ -137,6 +148,7 @@
 公式記事ページ: https://omocoro.jp/radio/593813/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/29.mp3" length="63592453" type="audio/mpeg"/>
       <itunes:duration>1:06:12</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【28】かまみく「どっちも等しく間違っている」</title>
@@ -147,6 +159,7 @@
 公式記事ページ: https://omocoro.jp/radio/592931/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/28.mp3" length="66906289" type="audio/mpeg"/>
       <itunes:duration>1:09:39</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【27】かまみく「やれるもんならやってみろよ」</title>
@@ -157,6 +170,7 @@
 公式記事ページ: https://omocoro.jp/radio/592313/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/27.mp3" length="94049247" type="audio/mpeg"/>
       <itunes:duration>1:37:56</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【26】かまみく「大阪出張と 浜名湖旅行」</title>
@@ -167,6 +181,7 @@
 公式記事ページ: https://omocoro.jp/radio/591682/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/26.mp3" length="57472562" type="audio/mpeg"/>
       <itunes:duration>0:59:50</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【25】かまみく「30分のラジオと90分の雑談」</title>
@@ -176,6 +191,7 @@
       <description>﻿﻿﻿﻿﻿﻿ ※ダウンロードはこちら   メールコーナー ■みくのしんのパーフェクト算数教室 お金の計算に限り完璧な演算能力を見せるみくのしんが、あなたのお金にまつわるモヤモヤを解消します。 ・こないだこんなこ […]
 公式記事ページ: https://omocoro.jp/radio/591137/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/25.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【24】かまみく「３冊目、３人目、３パーセント」</title>
@@ -186,6 +202,7 @@
 公式記事ページ: https://omocoro.jp/radio/589691/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/24.mp3" length="89360463" type="audio/mpeg"/>
       <itunes:duration>1:33:03</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【23】かまみく「これ読んで死ね」</title>
@@ -196,6 +213,7 @@
 公式記事ページ: https://omocoro.jp/radio/589183/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/23.mp3" length="136296294" type="audio/mpeg"/>
       <itunes:duration>1:34:37</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【22】かまみく「anan新規に届けたいラジオ」</title>
@@ -206,6 +224,7 @@
 公式記事ページ: https://omocoro.jp/radio/588580/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/22.mp3" length="67249287" type="audio/mpeg"/>
       <itunes:duration>0:46:40</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【21】かまみく「佐賀空港のマスコットキャラクターの虜になる２人」</title>
@@ -216,6 +235,7 @@
 公式記事ページ: https://omocoro.jp/radio/587325/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/21.mp3" length="76211542" type="audio/mpeg"/>
       <itunes:duration>0:52:53</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【20】かまみく「上品な馬『ｷﾋｰﾝ』」</title>
@@ -226,6 +246,7 @@
 公式記事ページ: https://omocoro.jp/radio/586549/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/20.mp3" length="77038646" type="audio/mpeg"/>
       <itunes:duration>0:53:28</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【19】かまみく「そんなこと誰も言ってません」</title>
@@ -236,6 +257,7 @@
 公式記事ページ: https://omocoro.jp/radio/585567/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/19.mp3" length="71296759" type="audio/mpeg"/>
       <itunes:duration>1:14:13</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【18】かまみく「大腸にポリープが見つかったりアンチと化したりする」</title>
@@ -256,6 +278,7 @@
 公式記事ページ: https://omocoro.jp/radio/583330/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/17.mp3" length="74927633" type="audio/mpeg"/>
       <itunes:duration>1:18:00</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【16】かまみく「今日、お前と俺で0日目。よろしく」</title>
@@ -266,6 +289,7 @@
 公式記事ページ: https://omocoro.jp/radio/582398/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/16.mp3" length="94840461" type="audio/mpeg"/>
       <itunes:duration>1:05:50</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【15】かまみく「怪奇！怒れるストーム叉焼！」</title>
@@ -276,6 +300,7 @@
 公式記事ページ: https://omocoro.jp/radio/580446/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/14.mp3" length="117538989" type="audio/mpeg"/>
       <itunes:duration>1:21:36</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【13】かまみく「オモコロ編集長は泣いてるライターを見捨てない」</title>
@@ -286,6 +311,7 @@
 公式記事ページ: https://omocoro.jp/radio/578951/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/13.mp3" length="70356040" type="audio/mpeg"/>
       <itunes:duration>1:13:15</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【12】かまみく「トーマスランドはすごいたいけんだった」</title>
@@ -296,6 +322,7 @@
 公式記事ページ: https://omocoro.jp/radio/578172/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/12.mp3" length="64113068" type="audio/mpeg"/>
       <itunes:duration>1:06:44</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【11】かまみく「聞いたことないタイプの泥棒にやられた話」</title>
@@ -306,6 +333,7 @@
 公式記事ページ: https://omocoro.jp/radio/576676/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/11.mp3" length="58772659" type="audio/mpeg"/>
       <itunes:duration>1:01:11</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【10】かまみく「ひたすら社員旅行の話をする回（2026年）」</title>
@@ -316,6 +344,7 @@
 公式記事ページ: https://omocoro.jp/radio/575825/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/10.mp3" length="247116903" type="audio/mpeg"/>
       <itunes:duration>2:51:34</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【09】かまみく「何かに向き合ってるヤツがみっともないワケないだろ」</title>
@@ -326,6 +355,7 @@
 公式記事ページ: https://omocoro.jp/radio/575353/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/09.mp3" length="140532948" type="audio/mpeg"/>
       <itunes:duration>1:37:34</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【08】かまみく「クセになってんだ。ア＊ル締めて生きるの」</title>
@@ -336,6 +366,7 @@
 公式記事ページ: https://omocoro.jp/radio/574503/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/08.mp3" length="82487396" type="audio/mpeg"/>
       <itunes:duration>1:25:53</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【07】かまみく「憧れのおかあさんといっしょ、夢のリニアモーターカー」</title>
@@ -346,6 +377,7 @@
 公式記事ページ: https://omocoro.jp/radio/573820/</description>
       <enclosure url="https://omocoro.heteml.net/radio/00_kamamicu2026/07.mp3" length="74470075" type="audio/mpeg"/>
       <itunes:duration>1:17:32</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/04/174365819013f3z.jpg"/>
     </item>
     <item>
       <title>【06】かまみく「原宿引退式で泣いたかまどと奏でたみくのしん」</title>

@@ -8,13 +8,13 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/radio-mangaken.xml" rel="self" type="application/rss+xml"/>
     <description>ラジオ漫画犬（漂流編／血道編／咆哮編、終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:04:03 +0000</lastBuildDate>
     <itunes:author>オモコロ</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg"/>
     <image>
-      <url>https://omocoro.jp/assets/uploads/maninuhyouryuu.jpg</url>
+      <url>https://omocoro.jp/assets/uploads/2021/05/161987658446dv5.jpg</url>
       <title>ラジオ漫画犬</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
