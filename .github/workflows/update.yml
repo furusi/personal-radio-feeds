@@ -11,10 +11,14 @@ on:
         required: false
         default: "1"
       skip_length:
-        description: "MP3のファイルサイズ取得(HEAD)を省略する（全件取得時に推奨）"
+        description: "新着のMP3メタデータ取得を省略する（全件取得時に推奨）"
         required: false
         type: boolean
         default: false
+      backfill:
+        description: "再生時間を補完する件数（1件=先頭64KBのRangeリクエスト）"
+        required: false
+        default: "20"
 
 permissions:
   contents: write
@@ -38,6 +42,7 @@ jobs:
         env:
           PAGES: ${{ inputs.pages || '1' }}
           SKIP_LENGTH: ${{ inputs.skip_length || false }}
+          BACKFILL: ${{ inputs.backfill || '20' }}
         run: |
           OWNER="${{ github.repository_owner }}"
           REPO="${{ github.event.repository.name }}"
@@ -52,7 +57,7 @@ jobs:
             EXTRA="--skip-length"
           fi
           cargo run --release -- --pages "$PAGES" --delay 1.0 \
-            --base-url "$BASE_URL" $EXTRA
+            --base-url "$BASE_URL" --backfill "$BACKFILL" $EXTRA
 
       - name: Commit generated feeds
         run: |

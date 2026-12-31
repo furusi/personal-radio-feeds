@@ -178,6 +178,8 @@ struct Episode {
     image: Option<String>,
     #[serde(default)]
     length: Option<u64>,
+    #[serde(default)]
+    duration_secs: Option<u64>,
 }
 
 // ------------------------------------------------------------------ HTML処理
@@ -290,6 +292,30 @@ fn extract_mp3(content_html: &str) -> Option<String> {
             let clean = decode_entities(token);
             return Some(clean.split('?').next().unwrap_or(&clean).to_string());
         }
+    }
+    None
+}
+
+/// 記事本文の最初の画像URLを取り出す（番組バナー／アイキャッチ相当）。
+/// 追加リクエストなしで、取得済みの本文から抽出する。
+fn extract_image(content_html: &str) -> Option<String> {
+    let mut rest = content_html;
+    while let Some(pos) = rest.find("<img") {
+        let tag = &rest[pos..];
+        let Some(src_pos) = tag.find("src=\"") else {
+            rest = &tag[4..];
+            continue;
+        };
+        let after = &tag[src_pos + 5..];
+        let Some(end) = after.find('"') else { break };
+        let url = decode_entities(&after[..end]);
+        if (url.contains("omocoro.jp") || url.contains("omocoro.heteml.net"))
+            && !url.contains("emoji")
+            && !url.contains("gravatar")
+        {
+            return Some(url);
+        }
+        rest = &after[end..];
     }
     None
 }
@@ -430,12 +456,21 @@ fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> String {
         )
         .trim()
         .to_string();
+        let duration_tag = match e.duration_secs {
+            Some(secs) => format!(
+                "\n      <itunes:duration>{}:{:02}:{:02}</itunes:duration>",
+                secs / 3600,
+                (secs % 3600) / 60,
+                secs % 60
+            ),
+            None => String::new(),
+        };
         let image_tag = match &e.image {
             Some(image) => format!("\n      <itunes:image href=\"{}\"/>", escape_xml(image)),
             None => String::new(),
         };
         items.push_str(&format!(
-            "    <item>\n      <title>{}</title>\n      <link>{}</link>\n      <guid isPermaLink=\"false\">omocoro-radio-{}</guid>\n      <pubDate>{}</pubDate>\n      <description>{}</description>\n      <enclosure url=\"{}\" length=\"{}\" type=\"audio/mpeg\"/>{}\n    </item>\n",
+            "    <item>\n      <title>{}</title>\n      <link>{}</link>\n      <guid isPermaLink=\"false\">omocoro-radio-{}</guid>\n      <pubDate>{}</pubDate>\n      <description>{}</description>\n      <enclosure url=\"{}\" length=\"{}\" type=\"audio/mpeg\"/>{}{}\n    </item>\n",
             escape_xml(&e.title),
             escape_xml(&e.link),
             e.id,
@@ -443,6 +478,7 @@ fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> String {
             escape_xml(&desc),
             escape_xml(e.mp3.as_deref().unwrap_or("")),
             e.length.unwrap_or(0),
+            duration_tag,
             image_tag,
         ));
     }
@@ -536,8 +572,9 @@ fn parse_post(post: &Post) -> Option<Episode> {
             .as_ref()
             .map(|e| strip_tags(&e.rendered))
             .filter(|s| !s.is_empty()),
-        image: None,
+        image: extract_image(&post.content.rendered),
         length: None,
+        duration_secs: None,
     })
 }
 
@@ -586,13 +623,122 @@ fn fetch_posts_page(
     Ok((posts, total_pages))
 }
 
-fn fetch_length(agent: &ureq::Agent, mp3_url: &str) -> Option<u64> {
-    let response = agent.head(mp3_url).call().ok()?;
-    response
+/// MP3の先頭部分（ID3タグ＋最初のフレーム）から再生時間を求める。
+/// Xing/Infoヘッダに総フレーム数があれば正確に、無ければ
+/// ファイルサイズとビットレートから推定する。
+fn parse_mp3_duration(head: &[u8], total_length: u64) -> Option<u64> {
+    // ID3v2タグをスキップ
+    let mut offset = 0usize;
+    if head.len() > 10 && &head[0..3] == b"ID3" {
+        let size = ((head[6] as usize & 0x7f) << 21)
+            | ((head[7] as usize & 0x7f) << 14)
+            | ((head[8] as usize & 0x7f) << 7)
+            | (head[9] as usize & 0x7f);
+        offset = 10 + size;
+    }
+    // フレーム同期を探す
+    let mut i = offset;
+    while i + 4 <= head.len() {
+        if head[i] == 0xff && head[i + 1] & 0xe0 == 0xe0 {
+            break;
+        }
+        i += 1;
+    }
+    if i + 4 > head.len() {
+        return None;
+    }
+    let b1 = head[i + 1];
+    let b2 = head[i + 2];
+    let version = (b1 >> 3) & 0x03; // 3=MPEG1, 2=MPEG2, 0=MPEG2.5
+    let layer = (b1 >> 1) & 0x03; // 1=Layer III
+    if version == 1 || layer != 1 {
+        return None;
+    }
+    let bitrate_index = (b2 >> 4) & 0x0f;
+    let sample_rate_index = (b2 >> 2) & 0x03;
+    if bitrate_index == 0 || bitrate_index == 15 || sample_rate_index == 3 {
+        return None;
+    }
+    let bitrate_kbps: u64 = if version == 3 {
+        [
+            0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320,
+        ][bitrate_index as usize]
+    } else {
+        [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160][bitrate_index as usize]
+    };
+    let sample_rate: u64 = match (version, sample_rate_index) {
+        (3, 0) => 44100,
+        (3, 1) => 48000,
+        (3, 2) => 32000,
+        (2, 0) => 22050,
+        (2, 1) => 24000,
+        (2, 2) => 16000,
+        (0, 0) => 11025,
+        (0, 1) => 12000,
+        (0, 2) => 8000,
+        _ => return None,
+    };
+    // Xing/Infoヘッダ（総フレーム数）を探す
+    let frame_area = &head[i..head.len().min(i + 1024)];
+    for tag in [b"Xing".as_slice(), b"Info".as_slice()] {
+        if let Some(pos) = frame_area.windows(4).position(|w| w == tag) {
+            let p = pos + 4;
+            if p + 8 <= frame_area.len() {
+                let flags = u32::from_be_bytes([
+                    frame_area[p],
+                    frame_area[p + 1],
+                    frame_area[p + 2],
+                    frame_area[p + 3],
+                ]);
+                if flags & 0x01 != 0 {
+                    let frames = u32::from_be_bytes([
+                        frame_area[p + 4],
+                        frame_area[p + 5],
+                        frame_area[p + 6],
+                        frame_area[p + 7],
+                    ]) as u64;
+                    let samples_per_frame = if version == 3 { 1152 } else { 576 };
+                    if frames > 0 {
+                        return Some(frames * samples_per_frame / sample_rate);
+                    }
+                }
+            }
+        }
+    }
+    // 推定: (ファイルサイズ - ID3タグ) / ビットレート
+    let audio_bytes = total_length.saturating_sub(offset as u64);
+    Some(audio_bytes * 8 / (bitrate_kbps * 1000))
+}
+
+/// MP3の先頭64KBだけをRangeリクエストで取得し、
+/// ファイルサイズと再生時間を求める（全ダウンロードはしない）。
+fn fetch_mp3_metadata(agent: &ureq::Agent, mp3_url: &str) -> (Option<u64>, Option<u64>) {
+    let Ok(mut response) = agent.get(mp3_url).header("Range", "bytes=0-65535").call() else {
+        return (None, None);
+    };
+    let total_length = response
         .headers()
-        .get("content-length")
+        .get("content-range")
         .and_then(|v| v.to_str().ok())
-        .and_then(|v| v.parse().ok())
+        .and_then(|v| v.rsplit('/').next())
+        .and_then(|v| v.parse::<u64>().ok())
+        .or_else(|| {
+            response
+                .headers()
+                .get("content-length")
+                .and_then(|v| v.to_str().ok())
+                .and_then(|v| v.parse::<u64>().ok())
+        });
+    let Ok(head) = response
+        .body_mut()
+        .with_config()
+        .limit(128 * 1024)
+        .read_to_vec()
+    else {
+        return (total_length, None);
+    };
+    let duration = total_length.and_then(|total| parse_mp3_duration(&head, total));
+    (total_length, duration)
 }
 
 fn is_http_status(err: &(dyn std::error::Error + 'static), status: u16) -> bool {
@@ -610,6 +756,7 @@ struct Args {
     base_url: String,
     skip_length: bool,
     max_new: usize,
+    backfill: usize,
 }
 
 fn parse_args() -> Args {
@@ -619,6 +766,7 @@ fn parse_args() -> Args {
         base_url: "https://example.github.io/REPO".to_string(),
         skip_length: false,
         max_new: 0,
+        backfill: 20,
     };
     let mut iter = std::env::args().skip(1);
     while let Some(arg) = iter.next() {
@@ -628,10 +776,11 @@ fn parse_args() -> Args {
             "--base-url" => args.base_url = iter.next().unwrap_or(args.base_url),
             "--skip-length" => args.skip_length = true,
             "--max-new" => args.max_new = iter.next().and_then(|v| v.parse().ok()).unwrap_or(0),
+            "--backfill" => args.backfill = iter.next().and_then(|v| v.parse().ok()).unwrap_or(20),
             "--help" | "-h" => {
                 println!(
                     "使い方: personal-radio-feeds [--pages N] [--delay 秒] \
-                     [--base-url URL] [--skip-length] [--max-new N]\n\
+                     [--base-url URL] [--skip-length] [--max-new N] [--backfill N]\n\
                      --pages 0 で取得せず、キャッシュからフィードだけ再生成します。"
                 );
                 std::process::exit(0);
@@ -691,6 +840,12 @@ fn scan_category(
         let mut new_on_page = 0usize;
         for post in &posts {
             if known.contains(&post.id) {
+                // 取得済みでも画像が無ければ本文から補完する（追加リクエストなし）
+                if let Some(ep) = episodes.iter_mut().find(|e| e.id == post.id) {
+                    if ep.image.is_none() {
+                        ep.image = extract_image(&post.content.rendered);
+                    }
+                }
                 continue;
             }
             let title = strip_tags(&post.title.rendered);
@@ -703,7 +858,10 @@ fn scan_category(
             match parse_post(post) {
                 Some(mut ep) => {
                     if !args.skip_length {
-                        ep.length = fetch_length(agent, ep.mp3.as_deref().unwrap_or(""));
+                        let (length, duration) =
+                            fetch_mp3_metadata(agent, ep.mp3.as_deref().unwrap_or(""));
+                        ep.length = length;
+                        ep.duration_secs = duration;
                         std::thread::sleep(Duration::from_secs_f64(args.delay));
                     }
                     println!(
@@ -730,6 +888,7 @@ fn scan_category(
                         description: None,
                         image: None,
                         length: None,
+                        duration_secs: None,
                     });
                 }
             }
@@ -814,6 +973,37 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             "fetched: {fetched}, skipped(no audio): {skipped}, total cached: {}",
             episodes.len()
         );
+
+        // 再生時間・ファイルサイズの漸進バックフィル。
+        // 負荷をかけないよう、1回の実行で args.backfill 件まで（新しい順）。
+        if args.backfill > 0 {
+            let mut targets: Vec<usize> = episodes
+                .iter()
+                .enumerate()
+                .filter(|(_, e)| e.mp3.is_some() && e.duration_secs.is_none())
+                .map(|(i, _)| i)
+                .collect();
+            targets.sort_by(|&a, &b| episodes[b].published.cmp(&episodes[a].published));
+            let remaining = targets.len();
+            let mut done = 0usize;
+            for index in targets.into_iter().take(args.backfill) {
+                let mp3 = episodes[index].mp3.clone().unwrap_or_default();
+                let (length, duration) = fetch_mp3_metadata(&agent, &mp3);
+                if duration.is_some() {
+                    episodes[index].length = length;
+                    episodes[index].duration_secs = duration;
+                    done += 1;
+                }
+                std::thread::sleep(Duration::from_secs_f64(args.delay));
+            }
+            if remaining > 0 {
+                println!(
+                    "duration backfill: {done} done, {} remaining",
+                    remaining - done
+                );
+                save_state(&data_file, &episodes)?;
+            }
+        }
     }
 
     save_state(&data_file, &episodes)?;
@@ -955,6 +1145,39 @@ mod tests {
     }
 
     #[test]
+    fn test_parse_mp3_duration() {
+        // MPEG1 Layer III, 128kbps, 44.1kHz のフレームヘッダ
+        let mut head = vec![0xff, 0xfb, 0x90, 0x00];
+        head.resize(1024, 0);
+        // 128kbps で 3600秒分 = 57,600,000 バイト
+        assert_eq!(parse_mp3_duration(&head, 57_600_000), Some(3600));
+        // ID3v2タグ付き
+        let mut tagged = b"ID3\x03\x00\x00\x00\x00\x00\x21".to_vec(); // サイズ33
+        tagged.resize(10 + 33, 0);
+        tagged.extend_from_slice(&head);
+        assert_eq!(parse_mp3_duration(&tagged, 57_600_000 + 43), Some(3600));
+        // Xingヘッダ（総フレーム数）優先
+        let mut xing = head.clone();
+        xing[36..40].copy_from_slice(b"Xing");
+        xing[40..44].copy_from_slice(&1u32.to_be_bytes()); // flags: framesあり
+        xing[44..48].copy_from_slice(&44100u32.to_be_bytes()); // 44100フレーム
+                                                               // 44100 * 1152 / 44100 = 1152秒
+        assert_eq!(parse_mp3_duration(&xing, 57_600_000), Some(1152));
+        assert_eq!(parse_mp3_duration(b"not mp3", 1000), None);
+    }
+
+    #[test]
+    fn test_extract_image() {
+        let content =
+            r#"<p><img src="https://omocoro.jp/assets/uploads/banner.png" alt="タイトル"></p>"#;
+        assert_eq!(
+            extract_image(content).as_deref(),
+            Some("https://omocoro.jp/assets/uploads/banner.png")
+        );
+        assert_eq!(extract_image("<p>画像なし</p>"), None);
+    }
+
+    #[test]
     fn test_build_feed() {
         let episodes = vec![
             Episode {
@@ -967,6 +1190,7 @@ mod tests {
                 description: Some("説明".to_string()),
                 image: None,
                 length: Some(12345678),
+                duration_secs: Some(3723),
             },
             Episode {
                 id: 1,
@@ -978,6 +1202,7 @@ mod tests {
                 description: None,
                 image: None,
                 length: None,
+                duration_secs: None,
             },
         ];
         let xml = build_feed(&SHOWS[0], &episodes, "https://user.github.io/repo");
@@ -986,5 +1211,6 @@ mod tests {
         assert!(xml.contains("<itunes:block>Yes</itunes:block>"));
         assert!(xml.contains("【548】テスト &amp; &lt;回&gt;"));
         assert!(xml.contains("Wed, 30 Dec 2026 15:00:40 +0000"));
+        assert!(xml.contains("<itunes:duration>1:02:03</itunes:duration>"));
     }
 }
