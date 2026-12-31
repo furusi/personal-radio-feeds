@@ -980,7 +980,28 @@ fn sync_missing_parts(episodes: &mut Vec<Episode>, post: &Post) -> usize {
         }
     }
     let mut added = 0;
-    for part in parts {
+    for mut part in parts {
+        // part番号が既存エピソードと衝突する場合は末尾に振り直す
+        if episodes
+            .iter()
+            .any(|e| e.id == post.id && e.part == part.part && e.mp3 != part.mp3)
+        {
+            let next = episodes
+                .iter()
+                .filter(|e| e.id == post.id)
+                .map(|e| e.part)
+                .max()
+                .unwrap_or(0)
+                + 1;
+            part.title = format!(
+                "{}{}",
+                part.title
+                    .trim_end_matches(&part_suffix("", part.part, 0))
+                    .to_string(),
+                part_suffix("", next, 0)
+            );
+            part.part = next;
+        }
         if let Some(mp3) = &part.mp3 {
             if !existing_mp3s.contains(mp3)
                 && !episodes
