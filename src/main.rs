@@ -183,6 +183,13 @@ struct Episode {
     /// 記事ページのヘッダー画像（og:image等）。APIには無いため記事HTMLから取得する。
     #[serde(default)]
     header_image: Option<String>,
+    /// 1記事に複数音声がある場合の分割番号（1始まり）
+    #[serde(default = "default_part")]
+    part: u32,
+}
+
+fn default_part() -> u32 {
+    1
 }
 
 // ------------------------------------------------------------------ HTML処理
@@ -248,15 +255,17 @@ fn is_official_mp3(url: &str) -> bool {
 
 /// 記事本文から公式MP3へのリンクを取り出す。
 /// 「ダウンロード」「音声」等の文言のアンカーを優先し、無ければ最初のMP3リンク。
-fn extract_mp3(content_html: &str) -> Option<String> {
-    let mut candidates: Vec<(i32, String)> = Vec::new();
+/// 記事本文から公式MP3リンクをすべて取り出す（文書順、重複除去）。
+/// 戻り値は (URL, アンカーテキスト) のリスト。
+/// 「前回」へのリンクは除外し、音声リンクらしいアンカーを優先する。
+fn extract_mp3s(content_html: &str) -> Vec<(String, String)> {
+    let mut candidates: Vec<(i32, String, String)> = Vec::new();
     let mut rest = content_html;
     while let Some(pos) = rest.find("href=\"") {
         let after = &rest[pos + 6..];
         let Some(end) = after.find('"') else { break };
         let url = decode_entities(&after[..end]);
         let after_tag = &after[end..];
-        // アンカーのテキスト（> の次から </a> まで）
         let anchor = after_tag
             .find('>')
             .and_then(|gt| {
@@ -266,7 +275,7 @@ fn extract_mp3(content_html: &str) -> Option<String> {
                     .map(|close| strip_tags(&text_start[..close]))
             })
             .unwrap_or_default();
-        if url.contains(".mp3") && is_official_mp3(&url) {
+        if url.contains(".mp3") && is_official_mp3(&url) && !anchor.contains("前回") {
             let mut score = 0;
             if anchor.contains("ダウンロード") {
                 score += 3;
@@ -277,26 +286,73 @@ fn extract_mp3(content_html: &str) -> Option<String> {
             if anchor.contains("こちら") {
                 score += 1;
             }
-            if anchor.contains("前回") {
-                score -= 5;
+            // 分割ファイルのアンカー（その①、前編、パート1 など）
+            if anchor.contains("その")
+                || anchor.contains("前編")
+                || anchor.contains("後編")
+                || anchor.contains("パート")
+                || anchor.to_lowercase().contains("part")
+            {
+                score += 2;
             }
             let clean = url.split('?').next().unwrap_or(&url).to_string();
-            candidates.push((score, clean));
+            if !candidates.iter().any(|(_, u, _)| *u == clean) {
+                candidates.push((score, clean, anchor));
+            }
         }
         rest = &after[end..];
     }
-    candidates.sort_by_key(|(score, _)| -score);
-    if let Some((_, url)) = candidates.into_iter().next() {
-        return Some(url);
+    // 音声リンクらしいものが複数あればそれら全部（分割ファイル）、
+    // 1つだけならそれ、無ければ最初のMP3リンクを単独で使う
+    let scored: Vec<(String, String)> = candidates
+        .iter()
+        .filter(|(score, _, _)| *score > 0)
+        .map(|(_, url, anchor)| (url.clone(), anchor.clone()))
+        .collect();
+    if !scored.is_empty() {
+        return scored;
+    }
+    if let Some((_, url, anchor)) = candidates.into_iter().next() {
+        return vec![(url, anchor)];
     }
     // アンカーでない裸のURLにも対応
     for token in content_html.split(|c: char| c.is_whitespace() || c == '"' || c == '\'') {
         if token.starts_with("http") && token.contains(".mp3") && is_official_mp3(token) {
             let clean = decode_entities(token);
-            return Some(clean.split('?').next().unwrap_or(&clean).to_string());
+            return vec![(
+                clean.split('?').next().unwrap_or(&clean).to_string(),
+                String::new(),
+            )];
         }
     }
-    None
+    Vec::new()
+}
+
+fn extract_mp3(content_html: &str) -> Option<String> {
+    extract_mp3s(content_html)
+        .into_iter()
+        .next()
+        .map(|(url, _)| url)
+}
+
+/// 分割エピソードのタイトル接尾辞をアンカーテキストから作る。
+fn part_suffix(anchor: &str, part: u32, total: usize) -> String {
+    // 「500分ラジオその①（01:27:35）」→「その①」
+    if let Some(pos) = anchor.find("その") {
+        let tail: String = anchor[pos..]
+            .chars()
+            .take_while(|c| !matches!(c, '（' | '(' | ' ' | '　'))
+            .collect();
+        if tail.chars().count() > 2 {
+            return format!(" {tail}");
+        }
+    }
+    for keyword in ["前編", "後編"] {
+        if anchor.contains(keyword) {
+            return format!(" {keyword}");
+        }
+    }
+    format!(" （{part}/{total}）")
 }
 
 /// 記事本文の最初の画像URLを取り出す（番組バナー／アイキャッチ相当）。
@@ -411,9 +467,10 @@ fn parse_iso_to_unix(iso: &str) -> Option<i64> {
     )
 }
 
-fn pub_date(published: Option<&str>, fallback_id: u64) -> String {
+/// 分割エピソードの並び順を保つため、partごとに1分ずらす。
+fn pub_date_offset(published: Option<&str>, fallback_id: u64, offset_secs: i64) -> String {
     if let Some(unix) = published.and_then(parse_iso_to_unix) {
-        return format_rfc2822(unix);
+        return format_rfc2822(unix + offset_secs);
     }
     // 日付が取れない場合は記事IDから単調増加する仮日時を使う（並び順維持のため）
     format_rfc2822(1_400_000_000 + fallback_id as i64)
@@ -442,8 +499,11 @@ fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> String {
         .filter(|e| e.show.as_deref() == Some(show.slug))
         .collect();
     eps.sort_by(|a, b| {
-        (b.published.as_deref().unwrap_or(""), b.id)
-            .cmp(&(a.published.as_deref().unwrap_or(""), a.id))
+        (b.published.as_deref().unwrap_or(""), b.id, b.part).cmp(&(
+            a.published.as_deref().unwrap_or(""),
+            a.id,
+            a.part,
+        ))
     });
 
     let base = base_url.trim_end_matches('/');
@@ -478,11 +538,15 @@ fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> String {
             None => String::new(),
         };
         items.push_str(&format!(
-            "    <item>\n      <title>{}</title>\n      <link>{}</link>\n      <guid isPermaLink=\"false\">omocoro-radio-{}</guid>\n      <pubDate>{}</pubDate>\n      <description>{}</description>\n      <enclosure url=\"{}\" length=\"{}\" type=\"audio/mpeg\"/>{}{}\n    </item>\n",
+            "    <item>\n      <title>{}</title>\n      <link>{}</link>\n      <guid isPermaLink=\"false\">{}</guid>\n      <pubDate>{}</pubDate>\n      <description>{}</description>\n      <enclosure url=\"{}\" length=\"{}\" type=\"audio/mpeg\"/>{}{}\n    </item>\n",
             escape_xml(&e.title),
             escape_xml(&e.link),
-            e.id,
-            pub_date(e.published.as_deref(), e.id),
+            if e.part > 1 {
+                format!("omocoro-radio-{}-part{}", e.id, e.part)
+            } else {
+                format!("omocoro-radio-{}", e.id)
+            },
+            pub_date_offset(e.published.as_deref(), e.id, (e.part as i64 - 1) * 60),
             escape_xml(&desc),
             escape_xml(e.mp3.as_deref().unwrap_or("")),
             e.length.unwrap_or(0),
@@ -584,7 +648,31 @@ fn parse_post(post: &Post) -> Option<Episode> {
         length: None,
         duration_secs: None,
         header_image: None,
+        part: 1,
     })
+}
+
+/// 記事をエピソードに変換する。音声ファイルが複数あれば分割する。
+fn parse_post_parts(post: &Post) -> Vec<Episode> {
+    let Some(base) = parse_post(post) else {
+        return Vec::new();
+    };
+    let mp3s = extract_mp3s(&post.content.rendered);
+    if mp3s.len() <= 1 {
+        return vec![base];
+    }
+    let total = mp3s.len();
+    mp3s.into_iter()
+        .enumerate()
+        .map(|(i, (mp3, anchor))| {
+            let part = (i + 1) as u32;
+            let mut ep = base.clone();
+            ep.part = part;
+            ep.mp3 = Some(mp3);
+            ep.title = format!("{}{}", base.title, part_suffix(&anchor, part, total));
+            ep
+        })
+        .collect()
 }
 
 fn agent() -> ureq::Agent {
@@ -871,35 +959,48 @@ fn save_state(path: &Path, episodes: &[Episode]) -> std::io::Result<()> {
     std::fs::write(path, text)
 }
 
-/// 「音声リンクなし」として記録済みの記事を再チェックする。
-/// 公開後に音声リンクが追加されることがあるため、走査のたびに確認し、
-/// 見つかればエピソードとして復活させる。戻り値は復活したかどうか。
-fn recheck_no_audio(episode: &mut Episode, post: &Post) -> bool {
-    if episode.mp3.is_some() {
-        return false;
+/// 取得済み記事について、分割分のエピソードが不足していれば追加する。
+/// 戻り値は追加した件数。
+fn sync_missing_parts(episodes: &mut Vec<Episode>, post: &Post) -> usize {
+    let parts = parse_post_parts(post);
+    if parts.is_empty() {
+        return 0;
     }
-    // 日付や画像などの欠けも補完する
-    if episode.published.is_none() {
-        episode.published = post.date_gmt.as_ref().map(|gmt| format!("{gmt}+00:00"));
-    }
-    if episode.image.is_none() {
-        episode.image = extract_image(&post.content.rendered);
-    }
-    match parse_post(post) {
-        Some(parsed) => {
-            episode.show = parsed.show;
-            episode.title = parsed.title;
-            episode.link = parsed.link;
-            episode.mp3 = parsed.mp3;
-            episode.published = parsed.published;
-            episode.description = parsed.description;
-            if episode.image.is_none() {
-                episode.image = parsed.image;
-            }
-            true
+    let existing_mp3s: HashSet<String> = episodes
+        .iter()
+        .filter(|e| e.id == post.id)
+        .filter_map(|e| e.mp3.clone())
+        .collect();
+    // 「音声リンクなし」マーカーがあれば part1 で置き換える
+    if existing_mp3s.is_empty() {
+        if let Some(marker) = episodes
+            .iter_mut()
+            .find(|e| e.id == post.id && e.mp3.is_none())
+        {
+            let header_image = marker.header_image.clone();
+            *marker = parts[0].clone();
+            marker.header_image = header_image;
         }
-        None => false,
     }
+    let mut added = 0;
+    for part in parts {
+        if let Some(mp3) = &part.mp3 {
+            if !existing_mp3s.contains(mp3)
+                && !episodes
+                    .iter()
+                    .any(|e| e.id == post.id && e.mp3.as_ref() == Some(mp3))
+            {
+                println!(
+                    "  + [{}] {} (分割分を追加)",
+                    part.show.as_deref().unwrap_or("other"),
+                    part.title
+                );
+                episodes.push(part);
+                added += 1;
+            }
+        }
+    }
+    added
 }
 
 /// カテゴリを新しい順に走査し、未取得の記事をキャッシュに追加する。
@@ -934,21 +1035,14 @@ fn scan_category(
         let mut new_on_page = 0usize;
         for post in &posts {
             if known.contains(&post.id) {
-                if let Some(ep) = episodes.iter_mut().find(|e| e.id == post.id) {
-                    // 取得済みでも画像が無ければ本文から補完する（追加リクエストなし）
+                // 取得済みでも画像が無ければ本文から補完する（追加リクエストなし）
+                for ep in episodes.iter_mut().filter(|e| e.id == post.id) {
                     if ep.image.is_none() {
                         ep.image = extract_image(&post.content.rendered);
                     }
-                    // 「音声リンクなし」記録は、後からリンクが追加されていないか再チェック
-                    if recheck_no_audio(ep, post) {
-                        println!(
-                            "  + [{}] {} (音声リンク追加を検出)",
-                            ep.show.as_deref().unwrap_or("other"),
-                            ep.title
-                        );
-                        new_on_page += 1;
-                    }
                 }
+                // 「音声リンクなし」記録の再チェックと、分割分の不足追加
+                new_on_page += sync_missing_parts(episodes, post);
                 continue;
             }
             let title = strip_tags(&post.title.rendered);
@@ -958,16 +1052,24 @@ fn scan_category(
             }
             new_on_page += 1;
             known.insert(post.id);
-            match parse_post(post) {
-                Some(mut ep) => {
+            let parts = parse_post_parts(post);
+            if !parts.is_empty() {
+                let header_image = if args.skip_length {
+                    None
+                } else {
+                    let image = fetch_header_image(agent, &parts[0].link);
+                    std::thread::sleep(Duration::from_secs_f64(args.delay));
+                    image
+                };
+                for mut ep in parts {
                     if !args.skip_length {
                         let (length, duration) =
                             fetch_mp3_metadata(agent, ep.mp3.as_deref().unwrap_or(""));
                         ep.length = length;
                         ep.duration_secs = duration;
-                        ep.header_image = fetch_header_image(agent, &ep.link);
                         std::thread::sleep(Duration::from_secs_f64(args.delay));
                     }
+                    ep.header_image = header_image.clone();
                     println!(
                         "  + [{}] {}",
                         ep.show.as_deref().unwrap_or("other"),
@@ -976,26 +1078,26 @@ fn scan_category(
                     episodes.push(ep);
                     fetched += 1;
                 }
-                None => {
-                    // 音声リンクの無い記事は再取得しないよう印を付けて保存する
-                    skipped += 1;
-                    episodes.push(Episode {
-                        id: post.id,
-                        show: show.map(str::to_string),
-                        title,
-                        link: post
-                            .link
-                            .clone()
-                            .unwrap_or_else(|| format!("{SITE}/radio/{}/", post.id)),
-                        mp3: None,
-                        published: post.date_gmt.as_ref().map(|gmt| format!("{gmt}+00:00")),
-                        description: None,
-                        image: None,
-                        length: None,
-                        duration_secs: None,
-                        header_image: None,
-                    });
-                }
+            } else {
+                // 音声リンクの無い記事は再取得しないよう印を付けて保存する
+                skipped += 1;
+                episodes.push(Episode {
+                    id: post.id,
+                    show: show.map(str::to_string),
+                    title,
+                    link: post
+                        .link
+                        .clone()
+                        .unwrap_or_else(|| format!("{SITE}/radio/{}/", post.id)),
+                    mp3: None,
+                    published: post.date_gmt.as_ref().map(|gmt| format!("{gmt}+00:00")),
+                    description: None,
+                    image: None,
+                    length: None,
+                    duration_secs: None,
+                    header_image: None,
+                    part: 1,
+                });
             }
             if args.max_new > 0 && fetched + skipped >= args.max_new {
                 break;
@@ -1255,11 +1357,11 @@ mod tests {
     fn test_dates() {
         // 2026-12-30 は水曜日、2026-12-31 は木曜日
         assert_eq!(
-            pub_date(Some("2026-12-30T15:00:40+00:00"), 1),
+            pub_date_offset(Some("2026-12-30T15:00:40+00:00"), 1, 0),
             "Wed, 30 Dec 2026 15:00:40 +0000"
         );
         assert_eq!(
-            pub_date(Some("2026-12-31T00:00:40+09:00"), 1),
+            pub_date_offset(Some("2026-12-31T00:00:40+09:00"), 1, 0),
             "Wed, 30 Dec 2026 15:00:40 +0000"
         );
         assert_eq!(format_rfc2822(0), "Thu, 01 Jan 1970 00:00:00 +0000");
@@ -1313,6 +1415,7 @@ mod tests {
                 length: None,
                 duration_secs: None,
                 header_image: header.map(str::to_string),
+                part: 1,
             };
         // チャンネル画像は最新エピソードのヘッダー画像
         let eps = vec![
@@ -1355,40 +1458,41 @@ mod tests {
     }
 
     #[test]
-    fn test_recheck_no_audio() {
-        let mut ep = Episode {
-            id: 604275,
-            show: Some("onsei-hoso".to_string()),
-            title: "【359】マンスーン・ヤスミノの音声放送「x」".to_string(),
-            link: "https://omocoro.jp/radio/604275/".to_string(),
-            mp3: None,
-            published: None,
-            description: None,
-            image: None,
-            length: None,
-            duration_secs: None,
-            header_image: None,
-        };
-        // 音声リンクがまだ無い場合
+    fn test_multi_part_episodes() {
         let post: Post = serde_json::from_str(
-            r#"{"id":604275,"date":"2026-12-29T06:30:26","date_gmt":"2026-12-28T21:30:26",
-                "link":"https://omocoro.jp/radio/604275/",
-                "title":{"rendered":"【359】マンスーン・ヤスミノの音声放送「x」"},
-                "content":{"rendered":"<p>YouTube埋め込みのみ</p>"}}"#,
+            r#"{"id":558629,"date":"2026-01-29T00:00:05","date_gmt":"2026-01-28T15:00:05",
+                "link":"https://omocoro.jp/radio/558629/",
+                "title":{"rendered":"【500】ARuFa・恐山の匿名ラジオ「祝500回記念！500分ラジオ」"},
+                "content":{"rendered":"<p>音声だけ聴くときは↓のリンク①～⑦からどうぞ！</p><p><a href=\"https://omocoro.heteml.net/radio/tokumei/500no1.mp3\">500分ラジオその①（01:27:35）</a><a href=\"https://omocoro.heteml.net/radio/tokumei/500no2.mp3\">500分ラジオその②（01:00:19）</a><a href=\"https://omocoro.heteml.net/radio/tokumei/500no3.mp3\">500分ラジオその③（01:03:04）</a></p>"}}"#,
         )
         .unwrap();
-        assert!(!recheck_no_audio(&mut ep, &post));
-        assert_eq!(ep.published.as_deref(), Some("2026-12-28T21:30:26+00:00"));
-        // 音声リンクが追加された場合
-        let post: Post = serde_json::from_str(
-            r#"{"id":604275,"date":"2026-12-29T06:30:26","date_gmt":"2026-12-28T21:30:26",
-                "link":"https://omocoro.jp/radio/604275/",
-                "title":{"rendered":"【359】マンスーン・ヤスミノの音声放送「x」"},
-                "content":{"rendered":"<p><a href=\"https://omocoro.heteml.net/radio/onsei/359.mp3\">音声だけ聴くときはこちらから</a></p>"}}"#,
-        )
-        .unwrap();
-        assert!(recheck_no_audio(&mut ep, &post));
-        assert!(ep.mp3.unwrap().ends_with("359.mp3"));
+        let parts = parse_post_parts(&post);
+        assert_eq!(parts.len(), 3);
+        assert!(parts[0].title.ends_with("その①"));
+        assert!(parts[1].title.ends_with("その②"));
+        assert_eq!(parts[2].part, 3);
+        assert!(parts[2].mp3.as_deref().unwrap().ends_with("500no3.mp3"));
+
+        // 既存キャッシュに part1 だけある場合、不足分が追加される
+        let mut episodes = vec![parts[0].clone()];
+        assert_eq!(sync_missing_parts(&mut episodes, &post), 2);
+        assert_eq!(episodes.len(), 3);
+        // 再度呼んでも重複しない
+        assert_eq!(sync_missing_parts(&mut episodes, &post), 0);
+
+        // 「音声リンクなし」マーカーは part1 に置き換わる
+        let mut marker = parts[0].clone();
+        marker.mp3 = None;
+        marker.title = "【500】ARuFa・恐山の匿名ラジオ「祝500回記念！500分ラジオ」".to_string();
+        let mut episodes = vec![marker];
+        assert_eq!(sync_missing_parts(&mut episodes, &post), 2);
+        assert_eq!(episodes.len(), 3);
+        assert!(episodes.iter().all(|e| e.mp3.is_some()));
+
+        // フィードでは guid と pubDate が part ごとに分かれる
+        let xml = build_feed(&SHOWS[0], &episodes, "https://user.github.io/repo");
+        assert_eq!(xml.matches("<item>").count(), 3);
+        assert!(xml.contains("omocoro-radio-558629-part2"));
     }
 
     #[test]
@@ -1406,6 +1510,7 @@ mod tests {
                 length: Some(12345678),
                 duration_secs: Some(3723),
                 header_image: None,
+                part: 1,
             },
             Episode {
                 id: 1,
@@ -1419,6 +1524,7 @@ mod tests {
                 length: None,
                 duration_secs: None,
                 header_image: None,
+                part: 1,
             },
         ];
         let xml = build_feed(&SHOWS[0], &episodes, "https://user.github.io/repo");
