@@ -5,8 +5,8 @@
 //! - フィードにはタイトル・日付・公式記事ページへのリンクだけを入れる。
 //! - 有料会員限定コンテンツは対象にしない（一般公開のラジオ記事のみ）。
 //! - 取得は公式のWordPress REST APIから低頻度・逐次・ウェイト付きで行う。
-//!   親カテゴリ「ラジオ」だけでなく子カテゴリも対象にする
-//!   （初期の回は子カテゴリにだけ登録されているため）。
+//!   全件取得時はカテゴリ「連載」も走査する
+//!   （匿名ラジオ初期回など、ラジオカテゴリができる前の回はこちらにあるため）。
 //! - 公式RSSフィードの enclosure は前回分の音声を指す不整合があったため使わず、
 //!   記事本文中のMP3リンク（ダウンロードリンク）を使う。
 //! - 取得済みエピソードは data/episodes.json にキャッシュし、再取得しない。
@@ -21,6 +21,9 @@ use serde::{Deserialize, Serialize};
 const SITE: &str = "https://omocoro.jp";
 /// WordPressカテゴリ「ラジオ」のID
 const RADIO_CATEGORY_ID: u64 = 690;
+/// WordPressカテゴリ「連載」のID。匿名ラジオ初期回など、
+/// ラジオカテゴリができる前の回はこちらに属している。
+const RENSAI_CATEGORY_ID: u64 = 4;
 const USER_AGENT: &str =
     "personal-podcast-feed-generator/1.0 (private, non-commercial; links only to official audio)";
 
@@ -472,8 +475,7 @@ fn agent() -> ureq::Agent {
         .into()
 }
 
-/// 親カテゴリ「ラジオ」と、その子カテゴリすべてのIDを取得する。
-/// 初期の回は子カテゴリにだけ登録されていることがあるため、両方を対象にする。
+/// カテゴリ「ラジオ」と、その子カテゴリすべてのIDを取得する。
 fn fetch_category_ids(agent: &ureq::Agent) -> Result<Vec<u64>, Box<dyn std::error::Error>> {
     let url = format!(
         "{SITE}/wp-json/wp/v2/categories?parent={RADIO_CATEGORY_ID}&per_page=100&_fields=id,name"
@@ -583,6 +585,105 @@ fn save_state(path: &Path, episodes: &[Episode]) -> std::io::Result<()> {
     std::fs::write(path, text)
 }
 
+/// カテゴリを新しい順に走査し、未取得の記事をキャッシュに追加する。
+/// `only_configured_shows` が true の場合は、対象番組のタイトルに一致する記事だけを取り込む
+/// （「連載」カテゴリにはラジオ以外の記事も多いため）。
+#[allow(clippy::too_many_arguments)]
+fn scan_category(
+    agent: &ureq::Agent,
+    category_ids: &[u64],
+    max_pages: u32,
+    only_configured_shows: bool,
+    label: &str,
+    args: &Args,
+    episodes: &mut Vec<Episode>,
+    known: &mut HashSet<u64>,
+    data_file: &Path,
+) -> Result<(usize, usize), Box<dyn std::error::Error>> {
+    let (mut fetched, mut skipped) = (0usize, 0usize);
+    for page in 1..=max_pages {
+        let (posts, total_pages) = match fetch_posts_page(agent, category_ids, page) {
+            Ok(result) => result,
+            Err(err) if is_http_status(&*err, 400) => {
+                println!("{label} page {page}: out of range (end of archive)");
+                break;
+            }
+            Err(err) => return Err(err),
+        };
+        if posts.is_empty() {
+            println!("{label} page {page}: empty (end of archive)");
+            break;
+        }
+        let mut new_on_page = 0usize;
+        for post in &posts {
+            if known.contains(&post.id) {
+                continue;
+            }
+            let title = strip_tags(&post.title.rendered);
+            let show = classify(&title);
+            if only_configured_shows && show.is_none() {
+                continue;
+            }
+            new_on_page += 1;
+            known.insert(post.id);
+            match parse_post(post) {
+                Some(mut ep) => {
+                    if !args.skip_length {
+                        ep.length = fetch_length(agent, ep.mp3.as_deref().unwrap_or(""));
+                        std::thread::sleep(Duration::from_secs_f64(args.delay));
+                    }
+                    println!(
+                        "  + [{}] {}",
+                        ep.show.as_deref().unwrap_or("other"),
+                        ep.title
+                    );
+                    episodes.push(ep);
+                    fetched += 1;
+                }
+                None => {
+                    // 音声リンクの無い記事は再取得しないよう印を付けて保存する
+                    skipped += 1;
+                    episodes.push(Episode {
+                        id: post.id,
+                        show: show.map(str::to_string),
+                        title,
+                        link: post
+                            .link
+                            .clone()
+                            .unwrap_or_else(|| format!("{SITE}/radio/{}/", post.id)),
+                        mp3: None,
+                        published: post.date_gmt.as_ref().map(|gmt| format!("{gmt}+00:00")),
+                        description: None,
+                        image: None,
+                        length: None,
+                    });
+                }
+            }
+            if args.max_new > 0 && fetched + skipped >= args.max_new {
+                break;
+            }
+        }
+        println!(
+            "{label} page {page}/{total_pages}: {} posts, {new_on_page} new",
+            posts.len()
+        );
+        // 中断しても再開できるようページごとに保存
+        save_state(data_file, episodes)?;
+        if page >= total_pages {
+            break;
+        }
+        if args.max_new > 0 && fetched + skipped >= args.max_new {
+            break;
+        }
+        // 日次実行では、既知の記事だけのページで打ち切る
+        if max_pages <= 2 && new_on_page == 0 {
+            break;
+        }
+        std::thread::sleep(Duration::from_secs_f64(args.delay));
+    }
+    Ok((fetched, skipped))
+}
+
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let args = parse_args();
     let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
@@ -596,83 +697,39 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     if args.pages > 0 {
         let agent = agent();
         let category_ids = fetch_category_ids(&agent)?;
-        println!("categories: {} (parent + children)", category_ids.len());
+        println!(
+            "radio categories: {} (parent + children)",
+            category_ids.len()
+        );
+        let (mut fetched, mut skipped) = scan_category(
+            &agent,
+            &category_ids,
+            args.pages,
+            false,
+            "radio",
+            &args,
+            &mut episodes,
+            &mut known,
+            &data_file,
+        )?;
 
-        let (mut fetched, mut skipped) = (0usize, 0usize);
-        'pages: for page in 1..=args.pages {
-            let (posts, total_pages) = match fetch_posts_page(&agent, &category_ids, page) {
-                Ok(result) => result,
-                Err(err) if is_http_status(&*err, 400) => {
-                    println!("page {page}: out of range (end of archive)");
-                    break;
-                }
-                Err(err) => return Err(err),
-            };
-            if posts.is_empty() {
-                println!("page {page}: empty (end of archive)");
-                break;
-            }
-            let mut new_on_page = 0usize;
-            for post in &posts {
-                if known.contains(&post.id) {
-                    continue;
-                }
-                new_on_page += 1;
-                known.insert(post.id);
-                match parse_post(post) {
-                    Some(mut ep) => {
-                        if !args.skip_length {
-                            ep.length = fetch_length(&agent, ep.mp3.as_deref().unwrap_or(""));
-                            std::thread::sleep(Duration::from_secs_f64(args.delay));
-                        }
-                        println!(
-                            "  + [{}] {}",
-                            ep.show.as_deref().unwrap_or("other"),
-                            ep.title
-                        );
-                        episodes.push(ep);
-                        fetched += 1;
-                    }
-                    None => {
-                        // 音声リンクの無い記事は再取得しないよう印を付けて保存する
-                        skipped += 1;
-                        episodes.push(Episode {
-                            id: post.id,
-                            show: None,
-                            title: strip_tags(&post.title.rendered),
-                            link: post
-                                .link
-                                .clone()
-                                .unwrap_or_else(|| format!("{SITE}/radio/{}/", post.id)),
-                            mp3: None,
-                            published: None,
-                            description: None,
-                            image: None,
-                            length: None,
-                        });
-                    }
-                }
-                if args.max_new > 0 && fetched + skipped >= args.max_new {
-                    break;
-                }
-            }
-            println!(
-                "page {page}/{total_pages}: {} posts, {new_on_page} new",
-                posts.len()
-            );
-            // 中断しても再開できるようページごとに保存
-            save_state(&data_file, &episodes)?;
-            if page >= total_pages {
-                break;
-            }
-            if args.max_new > 0 && fetched + skipped >= args.max_new {
-                break 'pages;
-            }
-            // 日次実行では、既知の記事だけのページで打ち切る
-            if args.pages <= 2 && new_on_page == 0 {
-                break;
-            }
-            std::thread::sleep(Duration::from_secs_f64(args.delay));
+        // 全件取得時は「連載」カテゴリも走査する。
+        // 匿名ラジオ第1〜51回など、ラジオカテゴリができる前の回はこちらにある。
+        if args.pages >= 10 {
+            println!("also scanning rensai category for early episodes");
+            let (f, sk) = scan_category(
+                &agent,
+                &[RENSAI_CATEGORY_ID],
+                20,
+                true,
+                "rensai",
+                &args,
+                &mut episodes,
+                &mut known,
+                &data_file,
+            )?;
+            fetched += f;
+            skipped += sk;
         }
         println!(
             "fetched: {fetched}, skipped(no audio): {skipped}, total cached: {}",
