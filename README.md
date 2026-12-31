@@ -13,7 +13,7 @@ RSSフィード生成ツールです。
 - `itunes:block` を付け、ポッドキャストディレクトリへの掲載を防ぎます。
 - サイト側には `noindex` と robots.txt を置き、検索に載らないようにします。
 - 取得は公式の WordPress REST API から、1日1回・低頻度で行います。
-  全件取得でも100件ずつ約31リクエストです。
+  全件取得でも100件ずつ約31リクエストです。親カテゴリだけでなく子カテゴリも対象にします（初期の回は子カテゴリにだけ登録されているため）。
 - 公式RSSフィードの enclosure には前回分の音声を指す不整合があったため使わず、
   記事本文中のダウンロードリンクを使います。
 - 権利者から停止の要請があった場合は、速やかに公開を停止してください。
@@ -40,7 +40,7 @@ RSSフィード生成ツールです。
 3. **Actions** タブ →「Update podcast feeds」→「Run workflow」で初回実行する。
    - `pages`: `40`（全件取得。1ページ=100件、ラジオ記事は約3000件）
    - `skip_length`: チェックする（MP3へのHEADリクエストを省略）
-4. 実行が終わると `docs/feeds/*.xml`（と初回のみカバー画像PNG）がコミットされ、Pagesに公開される。
+4. 実行が終わると `docs/feeds/*.xml` がコミットされ、Pagesに公開される。
    以後は毎日 00:30 (JST) に自動で新着分だけが追加される。
 
 ## ポッドキャストアプリへの登録
@@ -63,25 +63,24 @@ https://<GitHubユーザー名>.github.io/<リポジトリ名>/feeds/tokumei.xml
 
 ```sh
 # 新着のみ（直近100件を確認）
-python3 generate.py --base-url https://<user>.github.io/<repo>
+cargo run --release -- --base-url https://<user>.github.io/<repo>
 
 # 全件取得
-python3 generate.py --pages 40 --skip-length --base-url https://<user>.github.io/<repo>
+cargo run --release -- --pages 40 --skip-length --base-url https://<user>.github.io/<repo>
+
+# 取得せず、キャッシュからフィードだけ再生成
+cargo run --release -- --pages 0 --base-url https://<user>.github.io/<repo>
 ```
 
 取得済みエピソードは `data/episodes.json` にキャッシュされ、再取得しません。
 中断しても、再実行すれば続きから取得します。
 
-カバー画像を作り直す場合（Pillow が必要）:
-
-```sh
-pip install pillow
-python3 make_artwork.py
-```
+カバー画像（`docs/feeds/*.png`）は番組名だけの自作画像です。
+差し替えたい場合は同じファイル名で置き換えてください。
 
 ## 番組を追加・変更する
 
-`generate.py` の `SHOWS` に、タイトルの判定パターンと番組情報を追加してください。
+`src/main.rs` の `SHOWS` に、タイトルの判定キーワードと番組情報を追加してください。
 終了した番組（長島・加藤のイうてるマにイっちゃってる、ラジオ漫画犬など）も
 同じ方法で追加できます。判定に一致しなかったエピソードは、実行ログの末尾に
 `? タイトル` の形で表示されます。

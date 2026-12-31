@@ -26,22 +26,13 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@stable
 
-      - name: Generate artwork (first run only)
-        run: |
-          if [ ! -f docs/feeds/tokumei.png ]; then
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq fonts-noto-cjk
-            pip install --quiet pillow
-            python3 make_artwork.py
-          fi
+      - uses: Swatinem/rust-cache@v2
 
       - name: Generate feeds
         env:
@@ -60,7 +51,7 @@ jobs:
           if [ "$SKIP_LENGTH" = "true" ]; then
             EXTRA="--skip-length"
           fi
-          python3 generate.py --pages "$PAGES" --delay 1.0 \
+          cargo run --release -- --pages "$PAGES" --delay 1.0 \
             --base-url "$BASE_URL" $EXTRA
 
       - name: Commit generated feeds

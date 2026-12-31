@@ -1,0 +1,845 @@
+//! オモコロの一般公開ラジオ記事から、個人利用のポッドキャストRSSを生成する。
+//!
+//! 方針（権利面への配慮）:
+//! - 音声ファイルは一切コピー・再ホストしない。enclosure は公式MP3へのリンクのみ。
+//! - フィードにはタイトル・日付・公式記事ページへのリンクだけを入れる。
+//! - 有料会員限定コンテンツは対象にしない（一般公開のラジオ記事のみ）。
+//! - 取得は公式のWordPress REST APIから低頻度・逐次・ウェイト付きで行う。
+//!   親カテゴリ「ラジオ」だけでなく子カテゴリも対象にする
+//!   （初期の回は子カテゴリにだけ登録されているため）。
+//! - 公式RSSフィードの enclosure は前回分の音声を指す不整合があったため使わず、
+//!   記事本文中のMP3リンク（ダウンロードリンク）を使う。
+//! - 取得済みエピソードは data/episodes.json にキャッシュし、再取得しない。
+//! - itunes:block を付けてポッドキャストディレクトリへの掲載を防ぐ。
+
+use std::collections::HashSet;
+use std::path::{Path, PathBuf};
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
+
+use serde::{Deserialize, Serialize};
+
+const SITE: &str = "https://omocoro.jp";
+/// WordPressカテゴリ「ラジオ」のID
+const RADIO_CATEGORY_ID: u64 = 690;
+const USER_AGENT: &str =
+    "personal-podcast-feed-generator/1.0 (private, non-commercial; links only to official audio)";
+
+struct Show {
+    slug: &'static str,
+    title: &'static str,
+    author: &'static str,
+    description: &'static str,
+    /// タイトルに含まれるキーワードで判定する。改名した番組は前身も同じ番組として扱う。
+    keywords: &'static [&'static str],
+}
+
+const SHOWS: &[Show] = &[
+    Show {
+        slug: "tokumei",
+        title: "ARuFa・恐山の匿名ラジオ",
+        author: "ARuFa / ダ・ヴィンチ・恐山",
+        description: "ARuFaとダ・ヴィンチ・恐山の匿名ラジオ。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["匿名ラジオ"],
+    },
+    Show {
+        slug: "onsei-hoso",
+        title: "マンスーン・ヤスミノの音声放送",
+        author: "マンスーン / ヤスミノ",
+        description: "マンスーンとヤスミノの音声放送。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["音声放送"],
+    },
+    Show {
+        slug: "mongol-night-fever",
+        title: "ラジオ・モンゴルナイトフィーバー",
+        author: "モンゴルナイフ / 山口むつお / ヤスミノ",
+        description: "ラジオ・モンゴルナイトフィーバー。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["モンゴルナイトフィーバー"],
+    },
+    Show {
+        slug: "omocoro-watch",
+        title: "ニュース！オモコロウォッチ！",
+        author: "永田 / 原宿 / ダ・ヴィンチ・恐山",
+        description: "ニュース！オモコロウォッチ！。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["オモコロウォッチ"],
+    },
+    Show {
+        slug: "ariccha-ari",
+        title: "ありっちゃありスパークYEAH！",
+        author: "原宿 / 室木おすし",
+        description: "原宿と室木おすしのありっちゃありシリーズ（アワー／スパーク／スパーク・梵／スパークYEAH！）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["ありっちゃあり"],
+    },
+    Show {
+        slug: "kamamiku",
+        title: "かまみく",
+        author: "かまど / みくのしん",
+        description: "かまどとみくのしんのかまみく（前身のかまってみくのしんを含む）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["かまみく", "かまってみくのしん"],
+    },
+];
+
+fn classify(title: &str) -> Option<&'static str> {
+    SHOWS
+        .iter()
+        .find(|show| show.keywords.iter().any(|kw| title.contains(kw)))
+        .map(|show| show.slug)
+}
+
+/// キャッシュ（data/episodes.json）の1件。Python版と互換の形式。
+#[derive(Debug, Clone, Serialize, Deserialize)]
+struct Episode {
+    id: u64,
+    show: Option<String>,
+    title: String,
+    link: String,
+    mp3: Option<String>,
+    #[serde(default)]
+    published: Option<String>,
+    #[serde(default)]
+    description: Option<String>,
+    #[serde(default)]
+    image: Option<String>,
+    #[serde(default)]
+    length: Option<u64>,
+}
+
+// ------------------------------------------------------------------ HTML処理
+
+/// HTMLエンティティをデコードする（よくあるものと数値参照）。
+fn decode_entities(text: &str) -> String {
+    let mut out = String::with_capacity(text.len());
+    let mut rest = text;
+    while let Some(pos) = rest.find('&') {
+        out.push_str(&rest[..pos]);
+        let tail = &rest[pos..];
+        let Some(end) = tail.find(';').filter(|&i| i <= 10) else {
+            out.push('&');
+            rest = &tail[1..];
+            continue;
+        };
+        let entity = &tail[1..end];
+        let decoded = match entity {
+            "amp" => Some('&'),
+            "lt" => Some('<'),
+            "gt" => Some('>'),
+            "quot" => Some('"'),
+            "apos" | "#39" => Some('\''),
+            "nbsp" => Some(' '),
+            _ => entity
+                .strip_prefix("#x")
+                .and_then(|hex| u32::from_str_radix(hex, 16).ok())
+                .or_else(|| entity.strip_prefix('#')?.parse::<u32>().ok())
+                .and_then(char::from_u32),
+        };
+        match decoded {
+            Some(c) => {
+                out.push(c);
+                rest = &tail[end + 1..];
+            }
+            None => {
+                out.push('&');
+                rest = &tail[1..];
+            }
+        }
+    }
+    out.push_str(rest);
+    out
+}
+
+fn strip_tags(html: &str) -> String {
+    let mut out = String::with_capacity(html.len());
+    let mut in_tag = false;
+    for c in html.chars() {
+        match c {
+            '<' => in_tag = true,
+            '>' => in_tag = false,
+            _ if !in_tag => out.push(c),
+            _ => {}
+        }
+    }
+    decode_entities(&out).trim().to_string()
+}
+
+fn is_official_mp3(url: &str) -> bool {
+    url.contains("omocoro.heteml.net") || url.contains("omocoro.jp")
+}
+
+/// 記事本文から公式MP3へのリンクを取り出す。
+/// 「ダウンロード」「音声」等の文言のアンカーを優先し、無ければ最初のMP3リンク。
+fn extract_mp3(content_html: &str) -> Option<String> {
+    let mut candidates: Vec<(i32, String)> = Vec::new();
+    let mut rest = content_html;
+    while let Some(pos) = rest.find("href=\"") {
+        let after = &rest[pos + 6..];
+        let Some(end) = after.find('"') else { break };
+        let url = decode_entities(&after[..end]);
+        let after_tag = &after[end..];
+        // アンカーのテキスト（> の次から </a> まで）
+        let anchor = after_tag
+            .find('>')
+            .and_then(|gt| {
+                let text_start = &after_tag[gt + 1..];
+                text_start
+                    .find("</a>")
+                    .map(|close| strip_tags(&text_start[..close]))
+            })
+            .unwrap_or_default();
+        if url.contains(".mp3") && is_official_mp3(&url) {
+            let mut score = 0;
+            if anchor.contains("ダウンロード") {
+                score += 3;
+            }
+            if anchor.contains("音声") {
+                score += 2;
+            }
+            if anchor.contains("こちら") {
+                score += 1;
+            }
+            if anchor.contains("前回") {
+                score -= 5;
+            }
+            let clean = url.split('?').next().unwrap_or(&url).to_string();
+            candidates.push((score, clean));
+        }
+        rest = &after[end..];
+    }
+    candidates.sort_by_key(|(score, _)| -score);
+    if let Some((_, url)) = candidates.into_iter().next() {
+        return Some(url);
+    }
+    // アンカーでない裸のURLにも対応
+    for token in content_html.split(|c: char| c.is_whitespace() || c == '"' || c == '\'') {
+        if token.starts_with("http") && token.contains(".mp3") && is_official_mp3(token) {
+            let clean = decode_entities(token);
+            return Some(clean.split('?').next().unwrap_or(&clean).to_string());
+        }
+    }
+    None
+}
+
+// ------------------------------------------------------------------ 日付処理
+
+/// (年, 月, 日) から 1970-01-01 からの日数を求める（Howard Hinnantのアルゴリズム）。
+fn days_from_civil(y: i64, m: u32, d: u32) -> i64 {
+    let y = if m <= 2 { y - 1 } else { y };
+    let era = if y >= 0 { y } else { y - 399 } / 400;
+    let yoe = y - era * 400;
+    let mp = if m > 2 { m - 3 } else { m + 9 } as i64;
+    let doy = (153 * mp + 2) / 5 + d as i64 - 1;
+    let doe = yoe * 365 + yoe / 4 - yoe / 100 + doy;
+    era * 146097 + doe - 719468
+}
+
+/// 1970-01-01 からの日数から (年, 月, 日) を求める。
+fn civil_from_days(z: i64) -> (i64, u32, u32) {
+    let z = z + 719468;
+    let era = if z >= 0 { z } else { z - 146096 } / 146097;
+    let doe = z - era * 146097;
+    let yoe = (doe - doe / 1460 + doe / 36524 - doe / 146096) / 365;
+    let y = yoe + era * 400;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let d = (doy - (153 * mp + 2) / 5 + 1) as u32;
+    let m = if mp < 10 { mp + 3 } else { mp - 9 } as u32;
+    (if m <= 2 { y + 1 } else { y }, m, d)
+}
+
+const WEEKDAYS: [&str; 7] = ["Thu", "Fri", "Sat", "Sun", "Mon", "Tue", "Wed"];
+const MONTHS: [&str; 12] = [
+    "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
+
+/// Unix時刻（秒, UTC）を RFC 2822 形式にする。例: "Wed, 30 Dec 2026 15:00:40 +0000"
+fn format_rfc2822(unix_secs: i64) -> String {
+    let days = unix_secs.div_euclid(86400);
+    let secs = unix_secs.rem_euclid(86400);
+    let (year, month, day) = civil_from_days(days);
+    let weekday = WEEKDAYS[days.rem_euclid(7) as usize];
+    format!(
+        "{}, {:02} {} {} {:02}:{:02}:{:02} +0000",
+        weekday,
+        day,
+        MONTHS[(month - 1) as usize],
+        year,
+        secs / 3600,
+        (secs % 3600) / 60,
+        secs % 60
+    )
+}
+
+/// ISO形式の日時文字列を Unix時刻（秒, UTC）に変換する。
+/// "2026-12-30T15:00:40+00:00" / "2026-12-31T00:00:40+09:00" / 末尾Z に対応。
+fn parse_iso_to_unix(iso: &str) -> Option<i64> {
+    let (date, rest) = iso.split_once('T')?;
+    let mut date_parts = date.split('-');
+    let year: i64 = date_parts.next()?.parse().ok()?;
+    let month: u32 = date_parts.next()?.parse().ok()?;
+    let day: u32 = date_parts.next()?.parse().ok()?;
+
+    let (time, offset_secs) = if let Some(t) = rest.strip_suffix('Z') {
+        (t, 0i64)
+    } else if let Some(pos) = rest.rfind(['+', '-']) {
+        let (t, offset) = rest.split_at(pos);
+        let sign = if offset.starts_with('-') { -1 } else { 1 };
+        let mut parts = offset[1..].split(':');
+        let oh: i64 = parts.next()?.parse().ok()?;
+        let om: i64 = parts.next().unwrap_or("0").parse().ok()?;
+        (t, sign * (oh * 3600 + om * 60))
+    } else {
+        (rest, 0)
+    };
+    let mut time_parts = time.split(':');
+    let hour: i64 = time_parts.next()?.parse().ok()?;
+    let minute: i64 = time_parts.next().unwrap_or("0").parse().ok()?;
+    let second: i64 = time_parts
+        .next()
+        .unwrap_or("0")
+        .split('.')
+        .next()?
+        .parse()
+        .ok()?;
+
+    Some(
+        days_from_civil(year, month, day) * 86400 + hour * 3600 + minute * 60 + second
+            - offset_secs,
+    )
+}
+
+fn pub_date(published: Option<&str>, fallback_id: u64) -> String {
+    if let Some(unix) = published.and_then(parse_iso_to_unix) {
+        return format_rfc2822(unix);
+    }
+    // 日付が取れない場合は記事IDから単調増加する仮日時を使う（並び順維持のため）
+    format_rfc2822(1_400_000_000 + fallback_id as i64)
+}
+
+fn now_rfc2822() -> String {
+    let secs = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|d| d.as_secs() as i64)
+        .unwrap_or(0);
+    format_rfc2822(secs)
+}
+
+// ------------------------------------------------------------------ フィード生成
+
+fn escape_xml(text: &str) -> String {
+    text.replace('&', "&amp;")
+        .replace('<', "&lt;")
+        .replace('>', "&gt;")
+        .replace('"', "&quot;")
+}
+
+fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> String {
+    let mut eps: Vec<&Episode> = episodes
+        .iter()
+        .filter(|e| e.show.as_deref() == Some(show.slug))
+        .collect();
+    eps.sort_by(|a, b| {
+        (b.published.as_deref().unwrap_or(""), b.id)
+            .cmp(&(a.published.as_deref().unwrap_or(""), a.id))
+    });
+
+    let base = base_url.trim_end_matches('/');
+    let feed_url = format!("{base}/feeds/{}.xml", show.slug);
+    let artwork = format!("{base}/feeds/{}.png", show.slug);
+
+    let mut items = String::new();
+    for e in eps {
+        let desc = format!(
+            "{}\n公式記事ページ: {}",
+            e.description.as_deref().unwrap_or(""),
+            e.link
+        )
+        .trim()
+        .to_string();
+        let image_tag = match &e.image {
+            Some(image) => format!("\n      <itunes:image href=\"{}\"/>", escape_xml(image)),
+            None => String::new(),
+        };
+        items.push_str(&format!(
+            "    <item>\n      <title>{}</title>\n      <link>{}</link>\n      <guid isPermaLink=\"false\">omocoro-radio-{}</guid>\n      <pubDate>{}</pubDate>\n      <description>{}</description>\n      <enclosure url=\"{}\" length=\"{}\" type=\"audio/mpeg\"/>{}\n    </item>\n",
+            escape_xml(&e.title),
+            escape_xml(&e.link),
+            e.id,
+            pub_date(e.published.as_deref(), e.id),
+            escape_xml(&desc),
+            escape_xml(e.mp3.as_deref().unwrap_or("")),
+            e.length.unwrap_or(0),
+            image_tag,
+        ));
+    }
+
+    format!(
+        r#"<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{}（非公式・個人利用）</title>
+    <link>{}/radio/</link>
+    <atom:link href="{}" rel="self" type="application/rss+xml"/>
+    <description>{}</description>
+    <language>ja</language>
+    <lastBuildDate>{}</lastBuildDate>
+    <itunes:author>{}</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:image href="{}"/>
+    <image>
+      <url>{}</url>
+      <title>{}</title>
+      <link>{}/radio/</link>
+    </image>
+{}  </channel>
+</rss>
+"#,
+        escape_xml(show.title),
+        SITE,
+        escape_xml(&feed_url),
+        escape_xml(show.description),
+        now_rfc2822(),
+        escape_xml(show.author),
+        escape_xml(&artwork),
+        escape_xml(&artwork),
+        escape_xml(show.title),
+        SITE,
+        items,
+    )
+}
+
+// ------------------------------------------------------------------ API取得
+
+#[derive(Debug, Deserialize)]
+struct Rendered {
+    rendered: String,
+}
+
+#[derive(Debug, Deserialize)]
+struct Post {
+    id: u64,
+    date: Option<String>,
+    date_gmt: Option<String>,
+    link: Option<String>,
+    title: Rendered,
+    content: Rendered,
+    excerpt: Option<Rendered>,
+}
+
+#[derive(Debug, Deserialize)]
+struct Category {
+    id: u64,
+    #[allow(dead_code)]
+    name: String,
+}
+
+fn parse_post(post: &Post) -> Option<Episode> {
+    let title = strip_tags(&post.title.rendered);
+    let mp3 = extract_mp3(&post.content.rendered)?;
+    if title.is_empty() {
+        return None;
+    }
+    let published = match (&post.date_gmt, &post.date) {
+        (Some(gmt), _) => Some(format!("{gmt}+00:00")),
+        (None, Some(local)) => Some(format!("{local}+09:00")),
+        (None, None) => None,
+    };
+    Some(Episode {
+        id: post.id,
+        show: classify(&title).map(str::to_string),
+        title,
+        link: post
+            .link
+            .clone()
+            .unwrap_or_else(|| format!("{SITE}/radio/{}/", post.id)),
+        mp3: Some(mp3),
+        published,
+        description: post
+            .excerpt
+            .as_ref()
+            .map(|e| strip_tags(&e.rendered))
+            .filter(|s| !s.is_empty()),
+        image: None,
+        length: None,
+    })
+}
+
+fn agent() -> ureq::Agent {
+    ureq::Agent::config_builder()
+        .timeout_global(Some(Duration::from_secs(30)))
+        .user_agent(USER_AGENT)
+        .build()
+        .into()
+}
+
+/// 親カテゴリ「ラジオ」と、その子カテゴリすべてのIDを取得する。
+/// 初期の回は子カテゴリにだけ登録されていることがあるため、両方を対象にする。
+fn fetch_category_ids(agent: &ureq::Agent) -> Result<Vec<u64>, Box<dyn std::error::Error>> {
+    let url = format!(
+        "{SITE}/wp-json/wp/v2/categories?parent={RADIO_CATEGORY_ID}&per_page=100&_fields=id,name"
+    );
+    let children: Vec<Category> = agent.get(&url).call()?.body_mut().read_json()?;
+    let mut ids = vec![RADIO_CATEGORY_ID];
+    ids.extend(children.iter().map(|c| c.id));
+    Ok(ids)
+}
+
+/// ラジオ記事を1ページ分（100件）取得する。戻り値は (投稿リスト, 総ページ数)。
+fn fetch_posts_page(
+    agent: &ureq::Agent,
+    category_ids: &[u64],
+    page: u32,
+) -> Result<(Vec<Post>, u32), Box<dyn std::error::Error>> {
+    let categories = category_ids
+        .iter()
+        .map(u64::to_string)
+        .collect::<Vec<_>>()
+        .join(",");
+    let url = format!(
+        "{SITE}/wp-json/wp/v2/posts?categories={categories}&per_page=100&page={page}\
+         &orderby=date&order=desc&_fields=id,date,date_gmt,link,title,content,excerpt"
+    );
+    let mut response = agent.get(&url).call()?;
+    let total_pages = response
+        .headers()
+        .get("x-wp-totalpages")
+        .and_then(|v| v.to_str().ok())
+        .and_then(|v| v.parse().ok())
+        .unwrap_or(page);
+    let posts: Vec<Post> = response.body_mut().read_json()?;
+    Ok((posts, total_pages))
+}
+
+fn fetch_length(agent: &ureq::Agent, mp3_url: &str) -> Option<u64> {
+    let response = agent.head(mp3_url).call().ok()?;
+    response
+        .headers()
+        .get("content-length")
+        .and_then(|v| v.to_str().ok())
+        .and_then(|v| v.parse().ok())
+}
+
+fn is_http_status(err: &(dyn std::error::Error + 'static), status: u16) -> bool {
+    matches!(
+        err.downcast_ref::<ureq::Error>(),
+        Some(ureq::Error::StatusCode(code)) if *code == status
+    )
+}
+
+// ------------------------------------------------------------------ メイン
+
+struct Args {
+    pages: u32,
+    delay: f64,
+    base_url: String,
+    skip_length: bool,
+    max_new: usize,
+}
+
+fn parse_args() -> Args {
+    let mut args = Args {
+        pages: 1,
+        delay: 1.0,
+        base_url: "https://example.github.io/REPO".to_string(),
+        skip_length: false,
+        max_new: 0,
+    };
+    let mut iter = std::env::args().skip(1);
+    while let Some(arg) = iter.next() {
+        match arg.as_str() {
+            "--pages" => args.pages = iter.next().and_then(|v| v.parse().ok()).unwrap_or(1),
+            "--delay" => args.delay = iter.next().and_then(|v| v.parse().ok()).unwrap_or(1.0),
+            "--base-url" => args.base_url = iter.next().unwrap_or(args.base_url),
+            "--skip-length" => args.skip_length = true,
+            "--max-new" => args.max_new = iter.next().and_then(|v| v.parse().ok()).unwrap_or(0),
+            "--help" | "-h" => {
+                println!(
+                    "使い方: personal-radio-feeds [--pages N] [--delay 秒] \
+                     [--base-url URL] [--skip-length] [--max-new N]\n\
+                     --pages 0 で取得せず、キャッシュからフィードだけ再生成します。"
+                );
+                std::process::exit(0);
+            }
+            other => eprintln!("不明な引数: {other}"),
+        }
+    }
+    args
+}
+
+fn load_state(path: &Path) -> Vec<Episode> {
+    std::fs::read_to_string(path)
+        .ok()
+        .and_then(|text| serde_json::from_str(&text).ok())
+        .unwrap_or_default()
+}
+
+fn save_state(path: &Path, episodes: &[Episode]) -> std::io::Result<()> {
+    if let Some(parent) = path.parent() {
+        std::fs::create_dir_all(parent)?;
+    }
+    let mut sorted: Vec<&Episode> = episodes.iter().collect();
+    sorted.sort_by_key(|e| e.id);
+    let text = serde_json::to_string_pretty(&sorted).expect("serialize episodes");
+    std::fs::write(path, text)
+}
+
+fn main() -> Result<(), Box<dyn std::error::Error>> {
+    let args = parse_args();
+    let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+    let data_file = root.join("data/episodes.json");
+    let feeds_dir = root.join("docs/feeds");
+
+    let mut episodes = load_state(&data_file);
+    let mut known: HashSet<u64> = episodes.iter().map(|e| e.id).collect();
+    println!("cached episodes: {}", episodes.len());
+
+    if args.pages > 0 {
+        let agent = agent();
+        let category_ids = fetch_category_ids(&agent)?;
+        println!("categories: {} (parent + children)", category_ids.len());
+
+        let (mut fetched, mut skipped) = (0usize, 0usize);
+        'pages: for page in 1..=args.pages {
+            let (posts, total_pages) = match fetch_posts_page(&agent, &category_ids, page) {
+                Ok(result) => result,
+                Err(err) if is_http_status(&*err, 400) => {
+                    println!("page {page}: out of range (end of archive)");
+                    break;
+                }
+                Err(err) => return Err(err),
+            };
+            if posts.is_empty() {
+                println!("page {page}: empty (end of archive)");
+                break;
+            }
+            let mut new_on_page = 0usize;
+            for post in &posts {
+                if known.contains(&post.id) {
+                    continue;
+                }
+                new_on_page += 1;
+                known.insert(post.id);
+                match parse_post(post) {
+                    Some(mut ep) => {
+                        if !args.skip_length {
+                            ep.length = fetch_length(&agent, ep.mp3.as_deref().unwrap_or(""));
+                            std::thread::sleep(Duration::from_secs_f64(args.delay));
+                        }
+                        println!(
+                            "  + [{}] {}",
+                            ep.show.as_deref().unwrap_or("other"),
+                            ep.title
+                        );
+                        episodes.push(ep);
+                        fetched += 1;
+                    }
+                    None => {
+                        // 音声リンクの無い記事は再取得しないよう印を付けて保存する
+                        skipped += 1;
+                        episodes.push(Episode {
+                            id: post.id,
+                            show: None,
+                            title: strip_tags(&post.title.rendered),
+                            link: post
+                                .link
+                                .clone()
+                                .unwrap_or_else(|| format!("{SITE}/radio/{}/", post.id)),
+                            mp3: None,
+                            published: None,
+                            description: None,
+                            image: None,
+                            length: None,
+                        });
+                    }
+                }
+                if args.max_new > 0 && fetched + skipped >= args.max_new {
+                    break;
+                }
+            }
+            println!(
+                "page {page}/{total_pages}: {} posts, {new_on_page} new",
+                posts.len()
+            );
+            // 中断しても再開できるようページごとに保存
+            save_state(&data_file, &episodes)?;
+            if page >= total_pages {
+                break;
+            }
+            if args.max_new > 0 && fetched + skipped >= args.max_new {
+                break 'pages;
+            }
+            // 日次実行では、既知の記事だけのページで打ち切る
+            if args.pages <= 2 && new_on_page == 0 {
+                break;
+            }
+            std::thread::sleep(Duration::from_secs_f64(args.delay));
+        }
+        println!(
+            "fetched: {fetched}, skipped(no audio): {skipped}, total cached: {}",
+            episodes.len()
+        );
+    }
+
+    save_state(&data_file, &episodes)?;
+
+    let playable: Vec<Episode> = episodes
+        .iter()
+        .filter(|e| e.mp3.is_some() && e.show.is_some())
+        .cloned()
+        .collect();
+    std::fs::create_dir_all(&feeds_dir)?;
+    for show in SHOWS {
+        let xml = build_feed(show, &playable, &args.base_url);
+        let out = feeds_dir.join(format!("{}.xml", show.slug));
+        std::fs::write(&out, xml)?;
+        let count = playable
+            .iter()
+            .filter(|e| e.show.as_deref() == Some(show.slug))
+            .count();
+        println!("feed: {}.xml ({count} episodes)", show.slug);
+    }
+
+    let other: Vec<&Episode> = episodes
+        .iter()
+        .filter(|e| e.mp3.is_some() && e.show.is_none())
+        .collect();
+    if !other.is_empty() {
+        println!(
+            "note: {} episodes did not match any configured show",
+            other.len()
+        );
+        for e in other.iter().take(20) {
+            println!("  ? {}", e.title);
+        }
+    }
+    Ok(())
+}
+
+// ------------------------------------------------------------------ テスト
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_classify() {
+        assert_eq!(
+            classify("【548】ARuFa・恐山の匿名ラジオ「x」"),
+            Some("tokumei")
+        );
+        assert_eq!(
+            classify("【359】マンスーン・ヤスミノの音声放送「x」"),
+            Some("onsei-hoso")
+        );
+        assert_eq!(
+            classify("【344】ラジオ・モンゴルナイトフィーバー 「x」"),
+            Some("mongol-night-fever")
+        );
+        assert_eq!(
+            classify("ニュース！オモコロウォッチ！201「x」"),
+            Some("omocoro-watch")
+        );
+        assert_eq!(
+            classify("ありっちゃありアワー122「x」"),
+            Some("ariccha-ari")
+        );
+        assert_eq!(
+            classify("ありっちゃありスパーク・梵108「x」"),
+            Some("ariccha-ari")
+        );
+        assert_eq!(classify("【01】かまみく「x」"), Some("kamamiku"));
+        assert_eq!(
+            classify("【46】「くそラジオ」かまってみくのしんLove you"),
+            Some("kamamiku")
+        );
+        assert_eq!(
+            classify("【021】長島・加藤のイうてるマにイっちゃってる「x」"),
+            None
+        );
+    }
+
+    #[test]
+    fn test_extract_mp3_prefers_download_link() {
+        let content = r#"<p><a href="https://omocoro.heteml.net/radio/tokumei/old.mp3">前回の音声</a></p>
+            <p><a href="https://omocoro.heteml.net/radio/tokumei/abc123.mp3?_=1">※ダウンロードはこちら</a></p>"#;
+        assert_eq!(
+            extract_mp3(content).as_deref(),
+            Some("https://omocoro.heteml.net/radio/tokumei/abc123.mp3")
+        );
+        assert_eq!(extract_mp3("<p>音声なし</p>"), None);
+        // 公式以外のMP3は対象外
+        assert_eq!(
+            extract_mp3(r#"<a href="https://example.com/x.mp3">ダウンロード</a>"#),
+            None
+        );
+    }
+
+    #[test]
+    fn test_parse_post() {
+        let post: Post = serde_json::from_str(
+            r#"{
+                "id": 604268,
+                "date": "2026-12-31T00:00:40",
+                "date_gmt": "2026-12-30T15:00:40",
+                "link": "https://omocoro.jp/radio/604268/",
+                "title": {"rendered": "【548】ARuFa・恐山の匿名ラジオ「テスト回」"},
+                "excerpt": {"rendered": "<p>第548回はテストです。</p>"},
+                "content": {"rendered": "<p><a href=\"https://omocoro.heteml.net/radio/tokumei/abc123.mp3\">※ダウンロードはこちら</a></p>"}
+            }"#,
+        )
+        .unwrap();
+        let ep = parse_post(&post).unwrap();
+        assert_eq!(ep.show.as_deref(), Some("tokumei"));
+        assert!(ep.mp3.unwrap().ends_with("abc123.mp3"));
+        assert_eq!(ep.published.as_deref(), Some("2026-12-30T15:00:40+00:00"));
+        assert_eq!(ep.description.as_deref(), Some("第548回はテストです。"));
+    }
+
+    #[test]
+    fn test_dates() {
+        // 2026-12-30 は水曜日、2026-12-31 は木曜日
+        assert_eq!(
+            pub_date(Some("2026-12-30T15:00:40+00:00"), 1),
+            "Wed, 30 Dec 2026 15:00:40 +0000"
+        );
+        assert_eq!(
+            pub_date(Some("2026-12-31T00:00:40+09:00"), 1),
+            "Wed, 30 Dec 2026 15:00:40 +0000"
+        );
+        assert_eq!(format_rfc2822(0), "Thu, 01 Jan 1970 00:00:00 +0000");
+    }
+
+    #[test]
+    fn test_build_feed() {
+        let episodes = vec![
+            Episode {
+                id: 604268,
+                show: Some("tokumei".to_string()),
+                title: "【548】テスト & <回>".to_string(),
+                link: "https://omocoro.jp/radio/604268/".to_string(),
+                mp3: Some("https://omocoro.heteml.net/radio/tokumei/abc123.mp3".to_string()),
+                published: Some("2026-12-30T15:00:40+00:00".to_string()),
+                description: Some("説明".to_string()),
+                image: None,
+                length: Some(12345678),
+            },
+            Episode {
+                id: 1,
+                show: Some("kamamiku".to_string()),
+                title: "別番組".to_string(),
+                link: "https://omocoro.jp/radio/1/".to_string(),
+                mp3: Some("https://omocoro.heteml.net/radio/kamamicu/1.mp3".to_string()),
+                published: Some("2020-01-01T00:00:00+09:00".to_string()),
+                description: None,
+                image: None,
+                length: None,
+            },
+        ];
+        let xml = build_feed(&SHOWS[0], &episodes, "https://user.github.io/repo");
+        assert_eq!(xml.matches("<item>").count(), 1);
+        assert!(xml.contains(r#"length="12345678" type="audio/mpeg""#));
+        assert!(xml.contains("<itunes:block>Yes</itunes:block>"));
+        assert!(xml.contains("【548】テスト &amp; &lt;回&gt;"));
+        assert!(xml.contains("Wed, 30 Dec 2026 15:00:40 +0000"));
+    }
+}
