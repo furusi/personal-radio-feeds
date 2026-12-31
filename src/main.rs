@@ -445,7 +445,20 @@ fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> String {
 
     let base = base_url.trim_end_matches('/');
     let feed_url = format!("{base}/feeds/{}.xml", show.slug);
-    let artwork = format!("{base}/feeds/{}.png", show.slug);
+    // チャンネル画像は、エピソード画像の中で最も多く使われている公式画像
+    // （番組バナー）を使う。無ければ自作カバー画像にフォールバック。
+    let artwork = {
+        let mut counts: std::collections::HashMap<&str, usize> = std::collections::HashMap::new();
+        for e in &eps {
+            if let Some(image) = &e.image {
+                *counts.entry(image.as_str()).or_default() += 1;
+            }
+        }
+        match counts.into_iter().max_by_key(|(_, count)| *count) {
+            Some((image, count)) if count >= 3 => image.to_string(),
+            _ => format!("{base}/feeds/{}.png", show.slug),
+        }
+    };
 
     let mut items = String::new();
     for e in eps {
@@ -1175,6 +1188,42 @@ mod tests {
             Some("https://omocoro.jp/assets/uploads/banner.png")
         );
         assert_eq!(extract_image("<p>画像なし</p>"), None);
+    }
+
+    #[test]
+    fn test_channel_artwork() {
+        let make_ep = |id: u64, image: Option<&str>| Episode {
+            id,
+            show: Some("tokumei".to_string()),
+            title: format!("回{id}"),
+            link: format!("https://omocoro.jp/radio/{id}/"),
+            mp3: Some("https://omocoro.heteml.net/radio/tokumei/x.mp3".to_string()),
+            published: Some("2026-01-01T00:00:00+09:00".to_string()),
+            description: None,
+            image: image.map(str::to_string),
+            length: None,
+            duration_secs: None,
+        };
+        // 同じバナー画像が3件以上あればチャンネル画像に使う
+        let eps = vec![
+            make_ep(1, Some("https://omocoro.jp/assets/uploads/banner.png")),
+            make_ep(2, Some("https://omocoro.jp/assets/uploads/banner.png")),
+            make_ep(3, Some("https://omocoro.jp/assets/uploads/banner.png")),
+            make_ep(4, Some("https://omocoro.jp/assets/uploads/photo.jpg")),
+        ];
+        let xml = build_feed(&SHOWS[0], &eps, "https://user.github.io/repo");
+        assert!(
+            xml.contains("<itunes:image href=\"https://omocoro.jp/assets/uploads/banner.png\"/>")
+        );
+        // 画像が少なければ自作カバー画像
+        let eps = vec![make_ep(
+            1,
+            Some("https://omocoro.jp/assets/uploads/photo.jpg"),
+        )];
+        let xml = build_feed(&SHOWS[0], &eps, "https://user.github.io/repo");
+        assert!(
+            xml.contains("<itunes:image href=\"https://user.github.io/repo/feeds/tokumei.png\"/>")
+        );
     }
 
     #[test]
