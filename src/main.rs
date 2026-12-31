@@ -995,9 +995,7 @@ fn sync_missing_parts(episodes: &mut Vec<Episode>, post: &Post) -> usize {
                 + 1;
             part.title = format!(
                 "{}{}",
-                part.title
-                    .trim_end_matches(&part_suffix("", part.part, 0))
-                    .to_string(),
+                part.title.trim_end_matches(&part_suffix("", part.part, 0)),
                 part_suffix("", next, 0)
             );
             part.part = next;
