@@ -76,8 +76,8 @@ const SHOWS: &[Show] = &[
         slug: "kamamiku",
         title: "かまみく",
         author: "かまど / みくのしん",
-        description: "かまどとみくのしんのかまみく（前身のかまってみくのしんを含む）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
-        keywords: &["かまみく", "かまってみくのしん"],
+        description: "かまどとみくのしんのかまみく（前身のかまってみくのしん、ながみくを含む）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
+        keywords: &["かまみく", "かまってみくのしん", "ながみく"],
     },
     // ---- 終了した番組 ----
     Show {
@@ -128,13 +128,6 @@ const SHOWS: &[Show] = &[
         author: "オモコロ",
         description: "ソルジャーラジオ（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["ソルジャーラジオ"],
-    },
-    Show {
-        slug: "nagamiku",
-        title: "ながみく",
-        author: "永田 / みくのしん",
-        description: "ながみく（ながみく∞を含む、終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
-        keywords: &["ながみく"],
     },
     Show {
         slug: "noda-ramu",
@@ -903,7 +896,7 @@ mod tests {
             classify("ラジオ漫画犬漂流編24「x」"),
             Some("radio-mangaken")
         );
-        assert_eq!(classify("【01】ながみく∞「x」"), Some("nagamiku"));
+        assert_eq!(classify("【01】ながみく∞「x」"), Some("kamamiku"));
         assert_eq!(
             classify("【スペシャルウィーク】凸ノ・セブ山のシャッフルコンビラジオ"),
             Some("sonota")

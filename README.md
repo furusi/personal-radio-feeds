@@ -27,7 +27,7 @@ RSSフィード生成ツールです。
 | `feeds/mongol-night-fever.xml` | ラジオ・モンゴルナイトフィーバー |
 | `feeds/omocoro-watch.xml` | ニュース！オモコロウォッチ！ |
 | `feeds/ariccha-ari.xml` | ありっちゃありシリーズ（アワー／スパーク／梵／YEAH！） |
-| `feeds/kamamiku.xml` | かまみく（前身のかまってみくのしんを含む） |
+| `feeds/kamamiku.xml` | かまみく（かまってみくのしん、ながみくを含む） |
 | `feeds/iuteruma.xml` | 長島・加藤のイうてるマにイっちゃってる（終了） |
 | `feeds/radio-mangaken.xml` | ラジオ漫画犬（終了） |
 | `feeds/furakoto.xml` | 店長・リックェのフラコト（終了） |
@@ -35,7 +35,6 @@ RSSフィード生成ツールです。
 | `feeds/radio-kgb.xml` | 加藤・ギャラクシーのラジオKGB（終了） |
 | `feeds/shimoda-tetsuya.xml` | シモダテツヤと私（終了） |
 | `feeds/soldier-radio.xml` | ソルジャーラジオ（終了） |
-| `feeds/nagamiku.xml` | ながみく（終了） |
 | `feeds/noda-ramu.xml` | 野田せいぞとらむ屋敷のラジオ（一般公開分） |
 | `feeds/sonota.xml` | その他・単発ラジオ |
 
