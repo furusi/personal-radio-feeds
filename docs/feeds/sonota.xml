@@ -8,7 +8,7 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/sonota.xml" rel="self" type="application/rss+xml"/>
     <description>シャッフルコンビや感想ラジオなど、単発・特別回のまとめ。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:02:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:08:03 +0000</lastBuildDate>
     <itunes:author>オモコロ</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
@@ -124,6 +124,60 @@
       <description>オモコロラジオイベントの「パーソナリティシャッフル企画」にて、 『匿名ラジオ』のARuFaと、『KGB』の加藤がコンビを組んで、一夜限りのラジオを収録することになりました。   テーマは、「徹底討論！『星のカー […]
 公式記事ページ: https://omocoro.jp/radio/121090/</description>
       <enclosure url="https://omocoro.heteml.net/radio/sp2/pepopepo_radio.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>【スペシャルウィーク】恐山・かまどのシャッフルコンビラジオ</title>
+      <link>https://omocoro.jp/rensai/120885/</link>
+      <guid isPermaLink="false">omocoro-radio-120885</guid>
+      <pubDate>Sun, 01 Oct 2017 15:00:12 +0000</pubDate>
+      <description>(BGM Prod. by Mr.Kimy)   ※ダウンロードはこちらから   ※声に若干の違和感がありますが、これは恐山が「自分の声を聞きたくないから」という理由でピッチを高くして編集し、あとから [&amp;hellip;]
+公式記事ページ: https://omocoro.jp/rensai/120885/</description>
+      <enclosure url="https://omocoro.heteml.net/radio/sp2/kamado_osorezan.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>【スペシャルウィーク】凸ノ・カメントツのシャッフルコンビラジオ</title>
+      <link>https://omocoro.jp/rensai/90153/</link>
+      <guid isPermaLink="false">omocoro-radio-90153</guid>
+      <pubDate>Thu, 01 Sep 2016 15:00:02 +0000</pubDate>
+      <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、水曜「ラジオ漫画犬」の凸ノとカメントツがそのままパートナーとなり、そのまま収録することになりました。 なんじゃそりゃ。 そこ [&amp;hellip;]
+公式記事ページ: https://omocoro.jp/rensai/90153/</description>
+      <enclosure url="https://omocoro.heteml.net/radio/sp/mangainu.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>【スペシャルウィーク】セブ山・おおきちのシャッフルコンビラジオ</title>
+      <link>https://omocoro.jp/rensai/90085/</link>
+      <guid isPermaLink="false">omocoro-radio-90085</guid>
+      <pubDate>Wed, 31 Aug 2016 15:00:05 +0000</pubDate>
+      <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、金曜「最高ラジオ」のセブ山と、火曜「大仲良しラジオ」のおおきちがパートナーとなり、収録することになりました。 性格の悪いふた [&amp;hellip;]
+公式記事ページ: https://omocoro.jp/rensai/90085/</description>
+      <enclosure url="https://omocoro.heteml.net/radio/sp/DB.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>【スペシャルウィーク】みくのしん・原宿のシャッフルコンビラジオ</title>
+      <link>https://omocoro.jp/rensai/90010/</link>
+      <guid isPermaLink="false">omocoro-radio-90010</guid>
+      <pubDate>Tue, 30 Aug 2016 15:00:02 +0000</pubDate>
+      <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、火曜「大仲良しラジオ」のみくのしんと、月曜「ありっちゃありアワー」の原宿がパートナーとなり、収録することになりました。 &amp;n [&amp;hellip;]
+公式記事ページ: https://omocoro.jp/rensai/90010/</description>
+      <enclosure url="https://omocoro.heteml.net/radio/sp/haramiku.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>【スペシャルウィーク】室木おすし・恐山のシャッフルコンビラジオ</title>
+      <link>https://omocoro.jp/rensai/89981/</link>
+      <guid isPermaLink="false">omocoro-radio-89981</guid>
+      <pubDate>Mon, 29 Aug 2016 15:00:21 +0000</pubDate>
+      <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、月曜「ありっちゃありアワー」の室木おすしと、木曜「匿名ラジオ」の恐山がパートナーとなり、収録することになりました。 ふたりと [&amp;hellip;]
+公式記事ページ: https://omocoro.jp/rensai/89981/</description>
+      <enclosure url="https://omocoro.heteml.net/radio/sp/osusirezan.mp3" length="0" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>【スペシャルウィーク】ARuFa・永田のシャッフルコンビラジオ</title>
+      <link>https://omocoro.jp/rensai/89893/</link>
+      <guid isPermaLink="false">omocoro-radio-89893</guid>
+      <pubDate>Sun, 28 Aug 2016 15:00:05 +0000</pubDate>
+      <description>先日開催されたオモコロラジオイベントにて、『ラジオパートナーシャッフル企画』があり、 その結果、木曜「匿名ラジオ」のARuFaと、金曜「最高ラジオ」の永田がパートナーとなり、収録することになりました。   …し [&amp;hellip;]
+公式記事ページ: https://omocoro.jp/rensai/89893/</description>
+      <enclosure url="https://omocoro.heteml.net/radio/sp/arunaga01.mp3" length="0" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
