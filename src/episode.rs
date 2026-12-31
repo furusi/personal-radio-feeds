@@ -1,0 +1,33 @@
+//! エピソードのデータ型（キャッシュ形式）。
+
+use serde::{Deserialize, Serialize};
+
+/// キャッシュ（data/episodes.json）の1件。Python版と互換の形式。
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub(crate) struct Episode {
+    pub(crate) id: u64,
+    pub(crate) show: Option<String>,
+    pub(crate) title: String,
+    pub(crate) link: String,
+    pub(crate) mp3: Option<String>,
+    #[serde(default)]
+    pub(crate) published: Option<String>,
+    #[serde(default)]
+    pub(crate) description: Option<String>,
+    #[serde(default)]
+    pub(crate) image: Option<String>,
+    #[serde(default)]
+    pub(crate) length: Option<u64>,
+    #[serde(default)]
+    pub(crate) duration_secs: Option<u64>,
+    /// 記事ページのヘッダー画像（og:image等）。APIには無いため記事HTMLから取得する。
+    #[serde(default)]
+    pub(crate) header_image: Option<String>,
+    /// 1記事に複数音声がある場合の分割番号（1始まり）
+    #[serde(default = "default_part")]
+    pub(crate) part: u32,
+}
+
+fn default_part() -> u32 {
+    1
+}

@@ -100,6 +100,6 @@ cargo run --release -- --pages 0 --base-url https://<user>.github.io/<repo>
 
 ## 番組を追加・変更する
 
-`src/main.rs` の `SHOWS` に、タイトルの判定キーワードと番組情報を追加してください。
+`src/shows.rs` の `SHOWS` に、タイトルの判定キーワードと番組情報を追加してください。
 番組を追加したら、カバー画像 `docs/feeds/<slug>.png` も用意してください。判定に一致しなかったエピソードは、実行ログの末尾に
 `? タイトル` の形で表示されます。
