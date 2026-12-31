@@ -871,6 +871,37 @@ fn save_state(path: &Path, episodes: &[Episode]) -> std::io::Result<()> {
     std::fs::write(path, text)
 }
 
+/// 「音声リンクなし」として記録済みの記事を再チェックする。
+/// 公開後に音声リンクが追加されることがあるため、走査のたびに確認し、
+/// 見つかればエピソードとして復活させる。戻り値は復活したかどうか。
+fn recheck_no_audio(episode: &mut Episode, post: &Post) -> bool {
+    if episode.mp3.is_some() {
+        return false;
+    }
+    // 日付や画像などの欠けも補完する
+    if episode.published.is_none() {
+        episode.published = post.date_gmt.as_ref().map(|gmt| format!("{gmt}+00:00"));
+    }
+    if episode.image.is_none() {
+        episode.image = extract_image(&post.content.rendered);
+    }
+    match parse_post(post) {
+        Some(parsed) => {
+            episode.show = parsed.show;
+            episode.title = parsed.title;
+            episode.link = parsed.link;
+            episode.mp3 = parsed.mp3;
+            episode.published = parsed.published;
+            episode.description = parsed.description;
+            if episode.image.is_none() {
+                episode.image = parsed.image;
+            }
+            true
+        }
+        None => false,
+    }
+}
+
 /// カテゴリを新しい順に走査し、未取得の記事をキャッシュに追加する。
 /// `only_configured_shows` が true の場合は、対象番組のタイトルに一致する記事だけを取り込む
 /// （「連載」カテゴリにはラジオ以外の記事も多いため）。
@@ -903,10 +934,19 @@ fn scan_category(
         let mut new_on_page = 0usize;
         for post in &posts {
             if known.contains(&post.id) {
-                // 取得済みでも画像が無ければ本文から補完する（追加リクエストなし）
                 if let Some(ep) = episodes.iter_mut().find(|e| e.id == post.id) {
+                    // 取得済みでも画像が無ければ本文から補完する（追加リクエストなし）
                     if ep.image.is_none() {
                         ep.image = extract_image(&post.content.rendered);
+                    }
+                    // 「音声リンクなし」記録は、後からリンクが追加されていないか再チェック
+                    if recheck_no_audio(ep, post) {
+                        println!(
+                            "  + [{}] {} (音声リンク追加を検出)",
+                            ep.show.as_deref().unwrap_or("other"),
+                            ep.title
+                        );
+                        new_on_page += 1;
                     }
                 }
                 continue;
@@ -1312,6 +1352,43 @@ mod tests {
             Some("https://omocoro.jp/assets/uploads/bg.jpg")
         );
         assert_eq!(parse_header_image("<html>no image</html>"), None);
+    }
+
+    #[test]
+    fn test_recheck_no_audio() {
+        let mut ep = Episode {
+            id: 604275,
+            show: Some("onsei-hoso".to_string()),
+            title: "【359】マンスーン・ヤスミノの音声放送「x」".to_string(),
+            link: "https://omocoro.jp/radio/604275/".to_string(),
+            mp3: None,
+            published: None,
+            description: None,
+            image: None,
+            length: None,
+            duration_secs: None,
+            header_image: None,
+        };
+        // 音声リンクがまだ無い場合
+        let post: Post = serde_json::from_str(
+            r#"{"id":604275,"date":"2026-12-29T06:30:26","date_gmt":"2026-12-28T21:30:26",
+                "link":"https://omocoro.jp/radio/604275/",
+                "title":{"rendered":"【359】マンスーン・ヤスミノの音声放送「x」"},
+                "content":{"rendered":"<p>YouTube埋め込みのみ</p>"}}"#,
+        )
+        .unwrap();
+        assert!(!recheck_no_audio(&mut ep, &post));
+        assert_eq!(ep.published.as_deref(), Some("2026-12-28T21:30:26+00:00"));
+        // 音声リンクが追加された場合
+        let post: Post = serde_json::from_str(
+            r#"{"id":604275,"date":"2026-12-29T06:30:26","date_gmt":"2026-12-28T21:30:26",
+                "link":"https://omocoro.jp/radio/604275/",
+                "title":{"rendered":"【359】マンスーン・ヤスミノの音声放送「x」"},
+                "content":{"rendered":"<p><a href=\"https://omocoro.heteml.net/radio/onsei/359.mp3\">音声だけ聴くときはこちらから</a></p>"}}"#,
+        )
+        .unwrap();
+        assert!(recheck_no_audio(&mut ep, &post));
+        assert!(ep.mp3.unwrap().ends_with("359.mp3"));
     }
 
     #[test]
