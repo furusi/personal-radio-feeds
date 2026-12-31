@@ -335,24 +335,9 @@ fn extract_mp3(content_html: &str) -> Option<String> {
         .map(|(url, _)| url)
 }
 
-/// 分割エピソードのタイトル接尾辞をアンカーテキストから作る。
-fn part_suffix(anchor: &str, part: u32, total: usize) -> String {
-    // 「500分ラジオその①（01:27:35）」→「その①」
-    if let Some(pos) = anchor.find("その") {
-        let tail: String = anchor[pos..]
-            .chars()
-            .take_while(|c| !matches!(c, '（' | '(' | ' ' | '　'))
-            .collect();
-        if tail.chars().count() > 2 {
-            return format!(" {tail}");
-        }
-    }
-    for keyword in ["前編", "後編"] {
-        if anchor.contains(keyword) {
-            return format!(" {keyword}");
-        }
-    }
-    format!(" （{part}/{total}）")
+/// 分割エピソードのタイトル接尾辞。表記を揃えるため通常の数字を使う。
+fn part_suffix(_anchor: &str, part: u32, _total: usize) -> String {
+    format!(" （その{part}）")
 }
 
 /// 記事本文の最初の画像URLを取り出す（番組バナー／アイキャッチ相当）。
@@ -1468,8 +1453,8 @@ mod tests {
         .unwrap();
         let parts = parse_post_parts(&post);
         assert_eq!(parts.len(), 3);
-        assert!(parts[0].title.ends_with("その①"));
-        assert!(parts[1].title.ends_with("その②"));
+        assert!(parts[0].title.ends_with("（その1）"));
+        assert!(parts[1].title.ends_with("（その2）"));
         assert_eq!(parts[2].part, 3);
         assert!(parts[2].mp3.as_deref().unwrap().ends_with("500no3.mp3"));
 
