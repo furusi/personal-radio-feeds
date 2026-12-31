@@ -1,0 +1,76 @@
+name: Update podcast feeds
+
+on:
+  schedule:
+    # 毎日 00:30 JST (15:30 UTC) — ラジオは原則0時更新のため
+    - cron: "30 15 * * *"
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: "APIを何ページまで遡るか（1ページ=100件。初回の全件取得では 40）"
+        required: false
+        default: "1"
+      skip_length:
+        description: "MP3のファイルサイズ取得(HEAD)を省略する（全件取得時に推奨）"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate artwork (first run only)
+        run: |
+          if [ ! -f docs/feeds/tokumei.png ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq fonts-noto-cjk
+            pip install --quiet pillow
+            python3 make_artwork.py
+          fi
+
+      - name: Generate feeds
+        env:
+          PAGES: ${{ inputs.pages || '1' }}
+          SKIP_LENGTH: ${{ inputs.skip_length || false }}
+        run: |
+          OWNER="${{ github.repository_owner }}"
+          REPO="${{ github.event.repository.name }}"
+          if [ "$REPO" = "$OWNER.github.io" ]; then
+            BASE_URL="https://$OWNER.github.io"
+          else
+            BASE_URL="https://$OWNER.github.io/$REPO"
+          fi
+          echo "base url: $BASE_URL"
+          EXTRA=""
+          if [ "$SKIP_LENGTH" = "true" ]; then
+            EXTRA="--skip-length"
+          fi
+          python3 generate.py --pages "$PAGES" --delay 1.0 \
+            --base-url "$BASE_URL" $EXTRA
+
+      - name: Commit generated feeds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/episodes.json docs/feeds/
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "Update podcast feeds"
+            git push
+          fi

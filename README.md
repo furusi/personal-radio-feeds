@@ -1,0 +1,87 @@
+# 個人用ポッドキャストフィード
+
+[オモコロ](https://omocoro.jp/radio/)で一般公開されているWebラジオを、
+iPhone / Mac のポッドキャストアプリで購読するための、**非公式・個人利用**の
+RSSフィード生成ツールです。
+
+## 方針
+
+- 音声ファイルは一切コピー・再ホストしません。フィードの enclosure は
+  公式MP3へのリンクのみです。
+- フィードにはタイトル・日付・公式記事ページへのリンクだけを入れます。
+- 有料会員限定コンテンツは対象にしません（一般公開のラジオ記事のみ）。
+- `itunes:block` を付け、ポッドキャストディレクトリへの掲載を防ぎます。
+- サイト側には `noindex` と robots.txt を置き、検索に載らないようにします。
+- 取得は公式の WordPress REST API から、1日1回・低頻度で行います。
+  全件取得でも100件ずつ約31リクエストです。
+- 公式RSSフィードの enclosure には前回分の音声を指す不整合があったため使わず、
+  記事本文中のダウンロードリンクを使います。
+- 権利者から停止の要請があった場合は、速やかに公開を停止してください。
+
+## 番組
+
+| フィード | 番組 |
+|---|---|
+| `feeds/tokumei.xml` | ARuFa・恐山の匿名ラジオ |
+| `feeds/onsei-hoso.xml` | マンスーン・ヤスミノの音声放送 |
+| `feeds/mongol-night-fever.xml` | ラジオ・モンゴルナイトフィーバー |
+| `feeds/omocoro-watch.xml` | ニュース！オモコロウォッチ！ |
+| `feeds/ariccha-ari.xml` | ありっちゃありシリーズ（アワー／スパーク／梵／YEAH！） |
+| `feeds/kamamiku.xml` | かまみく（前身のかまってみくのしんを含む） |
+
+各フィードには、その番組の全エピソードが入ります。
+
+## セットアップ（GitHub）
+
+1. 公開リポジトリを作成し、この一式を push する。
+   リポジトリ名は番組名を含まないもの（例: `personal-radio-feeds`）がおすすめ。
+2. リポジトリの **Settings → Pages** で、
+   Source を「Deploy from a branch」、Branch を `main` / `/docs` に設定する。
+3. **Actions** タブ →「Update podcast feeds」→「Run workflow」で初回実行する。
+   - `pages`: `40`（全件取得。1ページ=100件、ラジオ記事は約3000件）
+   - `skip_length`: チェックする（MP3へのHEADリクエストを省略）
+4. 実行が終わると `docs/feeds/*.xml`（と初回のみカバー画像PNG）がコミットされ、Pagesに公開される。
+   以後は毎日 00:30 (JST) に自動で新着分だけが追加される。
+
+## ポッドキャストアプリへの登録
+
+フィードURLは次の形になります。
+
+```
+https://<GitHubユーザー名>.github.io/<リポジトリ名>/feeds/tokumei.xml
+```
+
+- **iPhone（Apple Podcasts）**: ライブラリ → 右上の「…」→「URLで番組をフォロー」
+  → URLを貼り付け
+- **Mac（Apple Podcasts）**: ファイル →「URLで番組をフォロー…」→ URLを貼り付け
+
+全エピソードが入っているので、登録直後に自動ダウンロードが走らないよう、
+番組ごとの設定で「エピソードのダウンロード」を「最新のみ」などに
+しておくのがおすすめです。
+
+## ローカル実行
+
+```sh
+# 新着のみ（直近100件を確認）
+python3 generate.py --base-url https://<user>.github.io/<repo>
+
+# 全件取得
+python3 generate.py --pages 40 --skip-length --base-url https://<user>.github.io/<repo>
+```
+
+取得済みエピソードは `data/episodes.json` にキャッシュされ、再取得しません。
+中断しても、再実行すれば続きから取得します。
+
+カバー画像を作り直す場合（Pillow が必要）:
+
+```sh
+pip install pillow
+python3 make_artwork.py
+```
+
+## 番組を追加・変更する
+
+`generate.py` の `SHOWS` に、タイトルの判定パターンと番組情報を追加してください。
+終了した番組（長島・加藤のイうてるマにイっちゃってる、ラジオ漫画犬など）も
+同じ方法で追加できます。判定に一致しなかったエピソードは、実行ログの末尾に
+`? タイトル` の形で表示されます。
