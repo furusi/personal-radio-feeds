@@ -57,7 +57,7 @@ fn parse_args() -> Args {
         base_url: "https://example.github.io/REPO".to_string(),
         skip_length: false,
         max_new: 0,
-        backfill: 20,
+        backfill: 100,
     };
     let mut iter = std::env::args().skip(1);
     while let Some(arg) = iter.next() {
@@ -67,7 +67,7 @@ fn parse_args() -> Args {
             "--base-url" => args.base_url = iter.next().unwrap_or(args.base_url),
             "--skip-length" => args.skip_length = true,
             "--max-new" => args.max_new = iter.next().and_then(|v| v.parse().ok()).unwrap_or(0),
-            "--backfill" => args.backfill = iter.next().and_then(|v| v.parse().ok()).unwrap_or(20),
+            "--backfill" => args.backfill = iter.next().and_then(|v| v.parse().ok()).unwrap_or(100),
             "--help" | "-h" => {
                 println!(
                     "使い方: personal-radio-feeds [--pages N] [--delay 秒] \

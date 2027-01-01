@@ -42,7 +42,7 @@ jobs:
         env:
           PAGES: ${{ inputs.pages || '1' }}
           SKIP_LENGTH: ${{ inputs.skip_length || false }}
-          BACKFILL: ${{ inputs.backfill || '20' }}
+          BACKFILL: ${{ inputs.backfill || '100' }}
         run: |
           OWNER="${{ github.repository_owner }}"
           REPO="${{ github.event.repository.name }}"
