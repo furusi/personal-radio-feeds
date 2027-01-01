@@ -6,7 +6,8 @@ use serde::Deserialize;
 
 use crate::episode::Episode;
 use crate::html::{
-    extract_image, extract_mp3, extract_mp3s, parse_header_image, part_suffix, strip_tags,
+    clean_description, extract_image, extract_mp3, extract_mp3s, parse_header_image, part_suffix,
+    strip_tags,
 };
 use crate::shows::classify;
 use crate::{RADIO_CATEGORY_ID, SITE, USER_AGENT};
@@ -34,17 +35,21 @@ pub(crate) struct Category {
     pub(crate) name: String,
 }
 
+pub(crate) fn post_published(post: &Post) -> Option<String> {
+    match (&post.date_gmt, &post.date) {
+        (Some(gmt), _) => Some(format!("{gmt}+00:00")),
+        (None, Some(local)) => Some(format!("{local}+09:00")),
+        (None, None) => None,
+    }
+}
+
 pub(crate) fn parse_post(post: &Post) -> Option<Episode> {
     let title = strip_tags(&post.title.rendered);
     let mp3 = extract_mp3(&post.content.rendered)?;
     if title.is_empty() {
         return None;
     }
-    let published = match (&post.date_gmt, &post.date) {
-        (Some(gmt), _) => Some(format!("{gmt}+00:00")),
-        (None, Some(local)) => Some(format!("{local}+09:00")),
-        (None, None) => None,
-    };
+    let published = post_published(post);
     Some(Episode {
         id: post.id,
         show: classify(&title).map(str::to_string),
@@ -58,13 +63,14 @@ pub(crate) fn parse_post(post: &Post) -> Option<Episode> {
         description: post
             .excerpt
             .as_ref()
-            .map(|e| strip_tags(&e.rendered))
+            .map(|e| clean_description(&strip_tags(&e.rendered)))
             .filter(|s| !s.is_empty()),
         image: extract_image(&post.content.rendered),
         length: None,
         duration_secs: None,
         header_image: None,
         part: 1,
+        backfill_attempts: 0,
     })
 }
 

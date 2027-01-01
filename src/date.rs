@@ -101,12 +101,11 @@ pub(crate) fn pub_date_offset(
     format_rfc2822(1_400_000_000 + fallback_id as i64)
 }
 
-pub(crate) fn now_rfc2822() -> String {
-    let secs = SystemTime::now()
+pub(crate) fn now_unix() -> i64 {
+    SystemTime::now()
         .duration_since(UNIX_EPOCH)
         .map(|d| d.as_secs() as i64)
-        .unwrap_or(0);
-    format_rfc2822(secs)
+        .unwrap_or(0)
 }
 
 #[cfg(test)]

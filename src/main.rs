@@ -18,19 +18,22 @@ mod episode;
 mod feed;
 mod html;
 mod shows;
+mod validate;
 
-use std::collections::HashSet;
+use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
 use std::time::Duration;
 
 use api::{
     agent, fetch_category_ids, fetch_header_image, fetch_mp3_metadata, fetch_posts_page,
-    is_http_status, parse_post_parts, Post,
+    is_http_status, parse_post_parts, post_published, Post,
 };
+use date::now_unix;
 use episode::Episode;
 use feed::build_feed;
-use html::{extract_image, part_suffix, strip_tags};
+use html::{clean_description, extract_image, is_image_url, part_suffix, strip_tags};
 use shows::{classify, SHOWS};
+use validate::validate;
 
 pub(crate) const SITE: &str = "https://omocoro.jp";
 /// WordPressカテゴリ「ラジオ」のID
@@ -205,10 +208,13 @@ fn scan_category(
         let mut new_on_page = 0usize;
         for post in &posts {
             if known.contains(&post.id) {
-                // 取得済みでも画像が無ければ本文から補完する（追加リクエストなし）
+                // 取得済みでも画像・公開日時が無ければ補完する（追加リクエストなし）
                 for ep in episodes.iter_mut().filter(|e| e.id == post.id) {
                     if ep.image.is_none() {
                         ep.image = extract_image(&post.content.rendered);
+                    }
+                    if ep.published.is_none() {
+                        ep.published = post_published(post);
                     }
                 }
                 // 「音声リンクなし」記録の再チェックと、分割分の不足追加
@@ -260,13 +266,14 @@ fn scan_category(
                         .clone()
                         .unwrap_or_else(|| format!("{SITE}/radio/{}/", post.id)),
                     mp3: None,
-                    published: post.date_gmt.as_ref().map(|gmt| format!("{gmt}+00:00")),
+                    published: post_published(post),
                     description: None,
                     image: None,
                     length: None,
                     duration_secs: None,
                     header_image: None,
                     part: 1,
+                    backfill_attempts: 0,
                 });
             }
             if args.max_new > 0 && fetched + skipped >= args.max_new {
@@ -304,6 +311,25 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     for ep in &mut episodes {
         if let Some(show) = classify(&ep.title) {
             ep.show = Some(show.to_string());
+        } else if ep.mp3.is_some() {
+            // 未分類のエピソード（新番組など）を静かに落とさず、
+            // 「その他・単発」に入れる。警告としても報告される。
+            ep.show = Some("sonota".to_string());
+        }
+        // 既存キャッシュの説明文も整形し、画像でないURLは捨てる
+        if let Some(description) = &ep.description {
+            let cleaned = clean_description(description);
+            ep.description = if cleaned.is_empty() {
+                None
+            } else {
+                Some(cleaned)
+            };
+        }
+        if ep.image.as_deref().is_some_and(|u| !is_image_url(u)) {
+            ep.image = None;
+        }
+        if ep.header_image.as_deref().is_some_and(|u| !is_image_url(u)) {
+            ep.header_image = None;
         }
     }
     let mut known: HashSet<u64> = episodes.iter().map(|e| e.id).collect();
@@ -352,8 +378,20 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         );
 
         // 再生時間・ファイルサイズの漸進バックフィル。
-        // 負荷をかけないよう、1回の実行で args.backfill 件まで（新しい順）。
+        // 負荷をかけないよう、1回の実行で args.backfill 件まで。
+        // 試行回数の少ない順（同数なら新しい順）に処理し、
+        // 取得に失敗し続ける回が枠を占有しないようにする。
         if args.backfill > 0 {
+            // 分割回は同じ記事なので、取得済みのヘッダー画像を共有する
+            let headers: HashMap<u64, String> = episodes
+                .iter()
+                .filter_map(|e| e.header_image.clone().map(|h| (e.id, h)))
+                .collect();
+            for ep in &mut episodes {
+                if ep.header_image.is_none() {
+                    ep.header_image = headers.get(&ep.id).cloned();
+                }
+            }
             let mut targets: Vec<usize> = episodes
                 .iter()
                 .enumerate()
@@ -362,10 +400,18 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 })
                 .map(|(i, _)| i)
                 .collect();
-            targets.sort_by(|&a, &b| episodes[b].published.cmp(&episodes[a].published));
+            targets.sort_by(|&a, &b| {
+                episodes[a]
+                    .backfill_attempts
+                    .cmp(&episodes[b].backfill_attempts)
+                    .then_with(|| episodes[b].published.cmp(&episodes[a].published))
+            });
             let remaining = targets.len();
             let mut done = 0usize;
+            // 同じ記事のヘッダー画像を1回の実行で何度も取りに行かない
+            let mut header_cache: HashMap<u64, Option<String>> = HashMap::new();
             for index in targets.into_iter().take(args.backfill) {
+                episodes[index].backfill_attempts += 1;
                 let mut progressed = false;
                 if episodes[index].duration_secs.is_none() {
                     let mp3 = episodes[index].mp3.clone().unwrap_or_default();
@@ -378,12 +424,22 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     std::thread::sleep(Duration::from_secs_f64(args.delay));
                 }
                 if episodes[index].header_image.is_none() {
-                    let link = episodes[index].link.clone();
-                    if let Some(image) = fetch_header_image(&agent, &link) {
+                    let id = episodes[index].id;
+                    let image = match header_cache.get(&id) {
+                        Some(cached) => cached.clone(),
+                        None => {
+                            let link = episodes[index].link.clone();
+                            let fetched =
+                                fetch_header_image(&agent, &link).filter(|u| is_image_url(u));
+                            std::thread::sleep(Duration::from_secs_f64(args.delay));
+                            header_cache.insert(id, fetched.clone());
+                            fetched
+                        }
+                    };
+                    if let Some(image) = image {
                         episodes[index].header_image = Some(image);
                         progressed = true;
                     }
-                    std::thread::sleep(Duration::from_secs_f64(args.delay));
                 }
                 if progressed {
                     done += 1;
@@ -418,18 +474,49 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         println!("feed: {}.xml ({count} episodes)", show.slug);
     }
 
-    let other: Vec<&Episode> = episodes
+    // 検証: 警告を前回分と比較し、新しく増えたものだけ通知対象にする
+    // （GitHub Actions が new_warnings.txt を見て Issue を作る）。
+    let warnings = validate(&episodes, now_unix());
+    let known_file = root.join("data/known_warnings.json");
+    let known: Vec<String> = std::fs::read_to_string(&known_file)
+        .ok()
+        .and_then(|text| serde_json::from_str(&text).ok())
+        .unwrap_or_default();
+    let new_warnings: Vec<&String> = warnings.iter().filter(|w| !known.contains(w)).collect();
+    for warning in &warnings {
+        let mark = if new_warnings.contains(&warning) {
+            "NEW"
+        } else {
+            "known"
+        };
+        println!("warning [{mark}]: {warning}");
+    }
+    let missing_duration = playable
         .iter()
-        .filter(|e| e.mp3.is_some() && e.show.is_none())
-        .collect();
-    if !other.is_empty() {
-        println!(
-            "note: {} episodes did not match any configured show",
-            other.len()
-        );
-        for e in other.iter().take(20) {
-            println!("  ? {}", e.title);
-        }
+        .filter(|e| e.duration_secs.is_none())
+        .count();
+    println!(
+        "validation: {} warnings ({} new), {missing_duration} episodes without duration yet",
+        warnings.len(),
+        new_warnings.len()
+    );
+    std::fs::write(
+        &known_file,
+        format!("{}\n", serde_json::to_string_pretty(&warnings)?),
+    )?;
+    let new_warnings_file = root.join("new_warnings.txt");
+    if new_warnings.is_empty() {
+        let _ = std::fs::remove_file(&new_warnings_file);
+    } else {
+        let body = new_warnings
+            .iter()
+            .map(|w| format!("- {w}"))
+            .collect::<Vec<_>>()
+            .join("\n");
+        std::fs::write(
+            &new_warnings_file,
+            format!("フィード生成で新しい警告が見つかりました。\n\n{body}\n"),
+        )?;
     }
     Ok(())
 }

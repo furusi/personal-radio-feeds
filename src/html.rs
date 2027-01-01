@@ -59,6 +59,88 @@ fn is_official_mp3(url: &str) -> bool {
     url.contains("omocoro.heteml.net") || url.contains("omocoro.jp")
 }
 
+/// URLが画像ファイルを指しているか（クエリ文字列は無視する）。
+pub(crate) fn is_image_url(url: &str) -> bool {
+    let path = url.split(['?', '#']).next().unwrap_or(url).to_lowercase();
+    [".jpg", ".jpeg", ".png", ".webp", ".gif"]
+        .iter()
+        .any(|ext| path.ends_with(ext))
+}
+
+/// 説明文（APIの自動抜粋）を整形する。
+/// ダウンロード案内などの定型文、BOM、nbsp、末尾の「[…]」を取り除く。
+/// 抜粋が定型文の途中で切れている場合（末尾が定型文の接頭辞）も落とす。
+pub(crate) fn clean_description(raw: &str) -> String {
+    const BOILERPLATE: &[&str] = &[
+        "※ラジオ音声版ダウンロードはこちらから",
+        "ラジオ音声版ダウンロードはこちらから",
+        "※ダウンロードはこちらから",
+        "※ダウンロードはこちら",
+        "ダウンロードはこちらから",
+        "ダウンロードはこちら",
+        "音声だけ聴くときはこちらから",
+        "※Youtube版では話題に合わせて画像が表示されることがあります。",
+        "※YouTube版では話題に合わせて画像が表示されることがあります。",
+        "Youtube版では話題に合わせて画像が表示されることがあります。",
+        "YouTube版では話題に合わせて画像が表示されることがあります。",
+    ];
+    // BOMと、XMLに入れられない制御文字（\x08等）を落とす
+    let mut text: String = raw
+        .chars()
+        .filter(|c| *c != '\u{feff}' && (!c.is_control() || matches!(c, '\n' | '\t')))
+        .collect();
+    text = text.replace('\u{a0}', " ");
+    // 「音声だけ聴くときは↓のリンク①～⑦からどうぞ！」形式
+    if let Some(start) = text.find("音声だけ聴く") {
+        if let Some(end) = text[start..].find("どうぞ！") {
+            let end = start + end + "どうぞ！".len();
+            text.replace_range(start..end, " ");
+        }
+    }
+    for phrase in BOILERPLATE {
+        text = text.replace(phrase, " ");
+    }
+    text = text.replace("[…]", " ").replace("[...]", " ");
+    // 空白を1つに潰す（全角スペースも含む）
+    let mut text = text.split_whitespace().collect::<Vec<_>>().join(" ");
+    // 末尾で切れた定型文の断片（例: 「… ※ラ」）を落とす
+    loop {
+        let trimmed = text.trim_end_matches([' ', '&', '※', '↓']).to_string();
+        let mut stripped = false;
+        for phrase in BOILERPLATE.iter().filter(|p| p.starts_with('※')) {
+            // 定型文の接頭辞で終わっていたら、その分を落とす
+            // （「※ラ」のような2文字の断片も対象。※無しの定型文は
+            // 「ラジオ」のような通常の語尾と区別できないため対象外）
+            let chars: Vec<(usize, char)> = phrase.char_indices().collect();
+            for (char_count, &(byte_pos, _)) in chars.iter().enumerate().skip(2).rev() {
+                let prefix = &phrase[..byte_pos];
+                // 英字だけの短い接頭辞（"You"等）で誤って落とさない
+                if char_count < 3 && !prefix.starts_with('※') {
+                    continue;
+                }
+                if !prefix.chars().any(|c| c as u32 > 0x2000) {
+                    continue;
+                }
+                if trimmed.ends_with(prefix) {
+                    text = trimmed[..trimmed.len() - prefix.len()].to_string();
+                    stripped = true;
+                    break;
+                }
+            }
+            if stripped {
+                break;
+            }
+        }
+        if !stripped {
+            text = trimmed;
+            break;
+        }
+    }
+    text.trim_start_matches([' ', '※', '↓', '&'])
+        .trim_end_matches([' ', '&'])
+        .to_string()
+}
+
 /// 記事本文から公式MP3へのリンクを取り出す。
 /// 「ダウンロード」「音声」等の文言のアンカーを優先し、無ければ最初のMP3リンク。
 /// 記事本文から公式MP3リンクをすべて取り出す（文書順、重複除去）。
@@ -160,6 +242,7 @@ pub(crate) fn extract_image(content_html: &str) -> Option<String> {
         let Some(end) = after.find('"') else { break };
         let url = decode_entities(&after[..end]);
         if (url.contains("omocoro.jp") || url.contains("omocoro.heteml.net"))
+            && is_image_url(&url)
             && !url.contains("emoji")
             && !url.contains("gravatar")
         {
@@ -240,6 +323,57 @@ mod tests {
             Some("https://omocoro.jp/assets/uploads/banner.png")
         );
         assert_eq!(extract_image("<p>画像なし</p>"), None);
+    }
+
+    #[test]
+    fn test_clean_description() {
+        // 定型文・BOM・nbsp・[…] の除去
+        assert_eq!(
+            clean_description(
+                "\u{feff}\u{feff} ※ダウンロードはこちらから \u{a0} モンフィー本日のメニュー ★お題 […]"
+            ),
+            "モンフィー本日のメニュー ★お題"
+        );
+        assert_eq!(
+            clean_description(
+                "音声だけ聴くときはこちらから ※Youtube版では話題に合わせて画像が表示されることがあります。 \u{a0} 第548回はテストです。 […]"
+            ),
+            "第548回はテストです。"
+        );
+        // 文中・文末の定型文、途中で切れた定型文
+        assert_eq!(
+            clean_description(
+                "第55回「草むしり」\u{a0} ※ダウンロードはこちらから \u{a0} ◆電子おはがき◆"
+            ),
+            "第55回「草むしり」 ◆電子おはがき◆"
+        );
+        assert_eq!(
+            clean_description("雨、凄いです。 ※ラ […]"),
+            "雨、凄いです。"
+        );
+        assert_eq!(
+            clean_description("音声だけ聴くときは↓のリンク①～⑦からどうぞ！ 500分ラジオ […]"),
+            "500分ラジオ"
+        );
+        // 通常の文はそのまま（冪等）
+        let once = clean_description("  普通の　説明文です。  ");
+        assert_eq!(once, "普通の 説明文です。");
+        assert_eq!(clean_description(&once), once);
+        assert_eq!(clean_description("※ダウンロードはこちらから […]"), "");
+        // XMLに入れられない制御文字
+        assert_eq!(
+            clean_description("2021年10月8日\u{8}（金）"),
+            "2021年10月8日（金）"
+        );
+    }
+
+    #[test]
+    fn test_is_image_url() {
+        assert!(is_image_url("https://omocoro.jp/assets/uploads/a.jpg"));
+        assert!(is_image_url("https://omocoro.jp/assets/uploads/a.PNG?v=1"));
+        assert!(!is_image_url(
+            "https://omocoro.heteml.net/radio/gohoukoku.mp3?_=69"
+        ));
     }
 
     #[test]

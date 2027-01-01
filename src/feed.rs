@@ -1,11 +1,17 @@
 //! ポッドキャストRSSフィードの生成。
 
-use crate::date::{now_rfc2822, pub_date_offset};
+use crate::date::{format_rfc2822, parse_iso_to_unix, pub_date_offset};
 use crate::episode::Episode;
+use crate::html::clean_description;
 use crate::shows::Show;
 use crate::SITE;
 
 fn escape_xml(text: &str) -> String {
+    // XML 1.0 で使えない制御文字を落としてからエスケープする
+    let text: String = text
+        .chars()
+        .filter(|c| !c.is_control() || matches!(c, '\n' | '\t' | '\r'))
+        .collect();
     text.replace('&', "&amp;")
         .replace('<', "&lt;")
         .replace('>', "&gt;")
@@ -35,14 +41,13 @@ pub(crate) fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> S
         .unwrap_or_else(|| format!("{base}/feeds/{}.png", show.slug));
 
     let mut items = String::new();
-    for e in eps {
-        let desc = format!(
-            "{}\n公式記事ページ: {}",
-            e.description.as_deref().unwrap_or(""),
-            e.link
-        )
-        .trim()
-        .to_string();
+    for e in &eps {
+        let cleaned = clean_description(e.description.as_deref().unwrap_or(""));
+        let desc = if cleaned.is_empty() {
+            format!("公式記事ページ: {}", e.link)
+        } else {
+            format!("{cleaned}\n公式記事ページ: {}", e.link)
+        };
         let duration_tag = match e.duration_secs {
             Some(secs) => format!(
                 "\n      <itunes:duration>{}:{:02}:{:02}</itunes:duration>",
@@ -74,6 +79,16 @@ pub(crate) fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> S
         ));
     }
 
+    // lastBuildDate は最新エピソードの公開日時に固定する。
+    // 現在時刻にすると新着が無くても毎日フィードが変わり、
+    // 無駄なコミットとアプリ側の再取得が発生するため。
+    let last_build = eps
+        .iter()
+        .filter_map(|e| e.published.as_deref().and_then(parse_iso_to_unix))
+        .max()
+        .map(format_rfc2822)
+        .unwrap_or_else(|| format_rfc2822(0));
+
     format!(
         r#"<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
@@ -102,7 +117,7 @@ pub(crate) fn build_feed(show: &Show, episodes: &[Episode], base_url: &str) -> S
         SITE,
         escape_xml(&feed_url),
         escape_xml(show.description),
-        now_rfc2822(),
+        last_build,
         escape_xml(show.author),
         escape_xml(&artwork),
         escape_xml(&artwork),
@@ -133,6 +148,7 @@ mod tests {
                 duration_secs: None,
                 header_image: header.map(str::to_string),
                 part: 1,
+                backfill_attempts: 0,
             };
         // チャンネル画像は最新エピソードのヘッダー画像
         let eps = vec![
@@ -175,6 +191,7 @@ mod tests {
                 duration_secs: Some(3723),
                 header_image: None,
                 part: 1,
+                backfill_attempts: 0,
             },
             Episode {
                 id: 1,
@@ -189,6 +206,7 @@ mod tests {
                 duration_secs: None,
                 header_image: None,
                 part: 1,
+                backfill_attempts: 0,
             },
         ];
         let xml = build_feed(&SHOWS[0], &episodes, "https://user.github.io/repo");

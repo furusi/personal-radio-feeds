@@ -18,10 +18,11 @@ on:
       backfill:
         description: "再生時間を補完する件数（1件=先頭64KBのRangeリクエスト）"
         required: false
-        default: "20"
+        default: "100"
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: update-feeds
@@ -37,6 +38,9 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
 
       - uses: Swatinem/rust-cache@v2
+
+      - name: Run tests
+        run: cargo test --release
 
       - name: Generate feeds
         env:
@@ -59,11 +63,21 @@ jobs:
           cargo run --release -- --pages "$PAGES" --delay 1.0 \
             --base-url "$BASE_URL" --backfill "$BACKFILL" $EXTRA
 
+      - name: Report new warnings
+        if: hashFiles('new_warnings.txt') != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "フィード生成の新しい警告 ($(date -u +%Y-%m-%d))" \
+            --body-file new_warnings.txt
+
       - name: Commit generated feeds
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/episodes.json docs/feeds/
+          git add data/episodes.json data/known_warnings.json docs/feeds/
           if git diff --cached --quiet; then
             echo "no changes"
           else

@@ -26,6 +26,14 @@ pub(crate) struct Episode {
     /// 1記事に複数音声がある場合の分割番号（1始まり）
     #[serde(default = "default_part")]
     pub(crate) part: u32,
+    /// 再生時間・ヘッダー画像の補完を試みた回数。
+    /// 失敗し続ける回が補完枠を占有しないよう、回数の少ない順に処理する。
+    #[serde(default, skip_serializing_if = "is_zero")]
+    pub(crate) backfill_attempts: u32,
+}
+
+fn is_zero(value: &u32) -> bool {
+    *value == 0
 }
 
 fn default_part() -> u32 {
