@@ -149,6 +149,8 @@ mod tests {
                 header_image: header.map(str::to_string),
                 part: 1,
                 backfill_attempts: 0,
+                modified_gmt: None,
+                tags: Vec::new(),
             };
         // チャンネル画像は最新エピソードのヘッダー画像
         let eps = vec![
@@ -192,6 +194,8 @@ mod tests {
                 header_image: None,
                 part: 1,
                 backfill_attempts: 0,
+                modified_gmt: None,
+                tags: Vec::new(),
             },
             Episode {
                 id: 1,
@@ -207,6 +211,8 @@ mod tests {
                 header_image: None,
                 part: 1,
                 backfill_attempts: 0,
+                modified_gmt: None,
+                tags: Vec::new(),
             },
         ];
         let xml = build_feed(&SHOWS[0], &episodes, "https://user.github.io/repo");

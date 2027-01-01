@@ -30,6 +30,12 @@ pub(crate) struct Episode {
     /// 失敗し続ける回が補完枠を占有しないよう、回数の少ない順に処理する。
     #[serde(default, skip_serializing_if = "is_zero")]
     pub(crate) backfill_attempts: u32,
+    /// 記事の最終更新日時（APIの modified_gmt）。更新検知に使う。
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub(crate) modified_gmt: Option<String>,
+    /// 記事に付いているタグID。番組タグによる判定に使う。
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub(crate) tags: Vec<u64>,
 }
 
 fn is_zero(value: &u32) -> bool {

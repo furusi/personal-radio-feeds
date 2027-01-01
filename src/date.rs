@@ -101,6 +101,25 @@ pub(crate) fn pub_date_offset(
     format_rfc2822(1_400_000_000 + fallback_id as i64)
 }
 
+/// Unix時刻（秒, UTC）を日本時間のISO形式にする。例: "2027-01-01T21:00:00"
+/// WordPress APIの modified_after はサイトのローカル時刻（JST）として
+/// 解釈されるため、絞り込み指定にはこちらを使う。
+pub(crate) fn format_iso_jst(unix_secs: i64) -> String {
+    let jst = unix_secs + 9 * 3600;
+    let days = jst.div_euclid(86400);
+    let secs = jst.rem_euclid(86400);
+    let (year, month, day) = civil_from_days(days);
+    format!(
+        "{:04}-{:02}-{:02}T{:02}:{:02}:{:02}",
+        year,
+        month,
+        day,
+        secs / 3600,
+        (secs % 3600) / 60,
+        secs % 60
+    )
+}
+
 pub(crate) fn now_unix() -> i64 {
     SystemTime::now()
         .duration_since(UNIX_EPOCH)
@@ -124,5 +143,8 @@ mod tests {
             "Wed, 30 Dec 2026 15:00:40 +0000"
         );
         assert_eq!(format_rfc2822(0), "Thu, 01 Jan 1970 00:00:00 +0000");
+        // 2026-12-30T15:00:40Z は JST で 2026-12-31 00:00:40
+        let unix = parse_iso_to_unix("2026-12-30T15:00:40+00:00").unwrap();
+        assert_eq!(format_iso_jst(unix), "2026-12-31T00:00:40");
     }
 }

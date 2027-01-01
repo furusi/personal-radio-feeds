@@ -7,7 +7,7 @@ use std::collections::{HashMap, HashSet};
 use crate::date::parse_iso_to_unix;
 use crate::episode::Episode;
 use crate::html::is_image_url;
-use crate::shows::classify;
+use crate::shows::classify_episode;
 
 /// タイトルに回数らしい表記があるか（【548】、第548回、ウォッチ！201「…」など）。
 /// イベント告知など、音声が無くて当然の記事と区別するために使う。
@@ -89,7 +89,7 @@ pub(crate) fn validate(episodes: &[Episode], now_unix: i64) -> Vec<String> {
             }
         }
         // 番組判定に一致しない（sonotaフィードへフォールバックする）
-        if ep.mp3.is_some() && classify(&ep.title).is_none() {
+        if ep.mp3.is_some() && classify_episode(&ep.tags, &ep.title).is_none() {
             warnings.push(format!(
                 "番組判定に一致しないため「その他・単発」に入れました: 「{}」{}",
                 ep.title, ep.link
@@ -152,6 +152,8 @@ mod tests {
             header_image: None,
             part: 1,
             backfill_attempts: 0,
+            modified_gmt: None,
+            tags: Vec::new(),
         }
     }
 

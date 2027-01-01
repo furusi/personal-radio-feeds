@@ -9,7 +9,7 @@ use crate::html::{
     clean_description, extract_image, extract_mp3, extract_mp3s, parse_header_image, part_suffix,
     strip_tags,
 };
-use crate::shows::classify;
+use crate::shows::classify_episode;
 use crate::{RADIO_CATEGORY_ID, SITE, USER_AGENT};
 
 #[derive(Debug, Deserialize)]
@@ -26,6 +26,20 @@ pub(crate) struct Post {
     pub(crate) title: Rendered,
     pub(crate) content: Rendered,
     pub(crate) excerpt: Option<Rendered>,
+    #[serde(default)]
+    pub(crate) modified_gmt: Option<String>,
+    #[serde(default)]
+    pub(crate) tags: Vec<u64>,
+}
+
+/// 軽量走査用（タグ・更新日時の補完のみ。本文は取得しない）。
+#[derive(Debug, Deserialize)]
+pub(crate) struct LightPost {
+    pub(crate) id: u64,
+    #[serde(default)]
+    pub(crate) modified_gmt: Option<String>,
+    #[serde(default)]
+    pub(crate) tags: Vec<u64>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -52,7 +66,7 @@ pub(crate) fn parse_post(post: &Post) -> Option<Episode> {
     let published = post_published(post);
     Some(Episode {
         id: post.id,
-        show: classify(&title).map(str::to_string),
+        show: classify_episode(&post.tags, &title).map(str::to_string),
         title,
         link: post
             .link
@@ -71,6 +85,8 @@ pub(crate) fn parse_post(post: &Post) -> Option<Episode> {
         header_image: None,
         part: 1,
         backfill_attempts: 0,
+        modified_gmt: post.modified_gmt.clone(),
+        tags: post.tags.clone(),
     })
 }
 
@@ -119,30 +135,74 @@ pub(crate) fn fetch_category_ids(
     Ok(ids)
 }
 
-/// ラジオ記事を1ページ分（100件）取得する。戻り値は (投稿リスト, 総ページ数)。
-pub(crate) fn fetch_posts_page(
-    agent: &ureq::Agent,
-    category_ids: &[u64],
-    page: u32,
-) -> Result<(Vec<Post>, u32), Box<dyn std::error::Error>> {
-    let categories = category_ids
+fn categories_param(category_ids: &[u64]) -> String {
+    category_ids
         .iter()
         .map(u64::to_string)
         .collect::<Vec<_>>()
-        .join(",");
-    let url = format!(
-        "{SITE}/wp-json/wp/v2/posts?categories={categories}&per_page=100&page={page}\
-         &orderby=date&order=desc&_fields=id,date,date_gmt,link,title,content,excerpt"
-    );
-    let mut response = agent.get(&url).call()?;
+        .join(",")
+}
+
+fn fetch_page<T: serde::de::DeserializeOwned>(
+    agent: &ureq::Agent,
+    url: &str,
+    page: u32,
+) -> Result<(Vec<T>, u32), Box<dyn std::error::Error>> {
+    let mut response = agent.get(url).call()?;
     let total_pages = response
         .headers()
         .get("x-wp-totalpages")
         .and_then(|v| v.to_str().ok())
         .and_then(|v| v.parse().ok())
         .unwrap_or(page);
-    let posts: Vec<Post> = response.body_mut().read_json()?;
+    let posts: Vec<T> = response.body_mut().read_json()?;
     Ok((posts, total_pages))
+}
+
+const POST_FIELDS: &str = "id,date,date_gmt,modified_gmt,link,title,content,excerpt,tags";
+
+/// ラジオ記事を1ページ分（100件）取得する。戻り値は (投稿リスト, 総ページ数)。
+pub(crate) fn fetch_posts_page(
+    agent: &ureq::Agent,
+    category_ids: &[u64],
+    page: u32,
+) -> Result<(Vec<Post>, u32), Box<dyn std::error::Error>> {
+    let url = format!(
+        "{SITE}/wp-json/wp/v2/posts?categories={}&per_page=100&page={page}\
+         &orderby=date&order=desc&_fields={POST_FIELDS}",
+        categories_param(category_ids)
+    );
+    fetch_page(agent, &url, page)
+}
+
+/// 指定日時（JSTローカル時刻のISO形式）以降に更新された記事を1ページ分取得する。
+/// modified_after はサイトのローカル時刻として解釈される。
+pub(crate) fn fetch_modified_page(
+    agent: &ureq::Agent,
+    category_ids: &[u64],
+    since_jst: &str,
+    page: u32,
+) -> Result<(Vec<Post>, u32), Box<dyn std::error::Error>> {
+    let url = format!(
+        "{SITE}/wp-json/wp/v2/posts?categories={}&modified_after={since_jst}\
+         &per_page=100&page={page}&orderby=modified&order=desc&_fields={POST_FIELDS}",
+        categories_param(category_ids)
+    );
+    fetch_page(agent, &url, page)
+}
+
+/// タグと更新日時だけを1ページ分取得する（本文なしの軽量走査用）。
+pub(crate) fn fetch_light_page(
+    agent: &ureq::Agent,
+    category_ids: &[u64],
+    page: u32,
+) -> Result<(Vec<LightPost>, u32), Box<dyn std::error::Error>> {
+    let url = format!(
+        "{SITE}/wp-json/wp/v2/posts?categories={}&per_page=100&page={page}\
+         &orderby=date&order=desc&_fields=id,modified_gmt,tags",
+        categories_param(category_ids)
+    );
+    fetch_page(agent, &url, page)
 }
 
 /// MP3の先頭部分（ID3タグ＋最初のフレーム）から再生時間を求める。

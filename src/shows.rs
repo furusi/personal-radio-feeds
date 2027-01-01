@@ -7,6 +7,8 @@ pub(crate) struct Show {
     pub(crate) description: &'static str,
     /// タイトルに含まれるキーワードで判定する。改名した番組は前身も同じ番組として扱う。
     pub(crate) keywords: &'static [&'static str],
+    /// 番組タグのID。タグ判定をタイトル判定より優先する。
+    pub(crate) tag_ids: &'static [u64],
 }
 
 pub(crate) const SHOWS: &[Show] = &[
@@ -16,6 +18,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "ARuFa / ダ・ヴィンチ・恐山",
         description: "ARuFaとダ・ヴィンチ・恐山の匿名ラジオ。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["匿名ラジオ"],
+        tag_ids: &[472],
     },
     Show {
         slug: "onsei-hoso",
@@ -23,6 +26,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "マンスーン / ヤスミノ",
         description: "マンスーンとヤスミノの音声放送。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["音声放送"],
+        tag_ids: &[2470],
     },
     Show {
         slug: "mongol-night-fever",
@@ -30,6 +34,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "モンゴルナイフ / 山口むつお / ヤスミノ",
         description: "ラジオ・モンゴルナイトフィーバー。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["モンゴルナイトフィーバー"],
+        tag_ids: &[902],
     },
     Show {
         slug: "omocoro-watch",
@@ -37,6 +42,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "永田 / 原宿 / ダ・ヴィンチ・恐山",
         description: "ニュース！オモコロウォッチ！。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["オモコロウォッチ"],
+        tag_ids: &[2543],
     },
     Show {
         slug: "ariccha-ari",
@@ -44,6 +50,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "原宿 / 室木おすし",
         description: "原宿と室木おすしのありっちゃありシリーズ（アワー／スパーク／スパーク・梵／スパークYEAH！）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["ありっちゃあり"],
+        tag_ids: &[449, 1089],
     },
     Show {
         slug: "kamamiku",
@@ -51,6 +58,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "かまど / みくのしん",
         description: "かまどとみくのしんのかまみく（前身のかまってみくのしん、ながみくを含む）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["かまみく", "かまってみくのしん", "ながみく"],
+        tag_ids: &[2760, 670, 2731],
     },
     // ---- 終了した番組 ----
     Show {
@@ -59,6 +67,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "長島 / 加藤",
         description: "長島と加藤のイうてるマにイっちゃってる（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["イうてるマにイっちゃってる"],
+        tag_ids: &[809],
     },
     Show {
         slug: "radio-mangaken",
@@ -66,6 +75,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "オモコロ",
         description: "ラジオ漫画犬（漂流編／血道編／咆哮編、終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["ラジオ漫画犬"],
+        tag_ids: &[450],
     },
     Show {
         slug: "furakoto",
@@ -73,6 +83,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "店長 / リックェ",
         description: "店長とリックェのフラコト（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["店長・リックェ"],
+        tag_ids: &[2615],
     },
     Show {
         slug: "pakupaku",
@@ -80,6 +91,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "たかや / マンスーン",
         description: "たかやとマンスーンのパクパクラジオ（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["パクパクラジオ", "パクｐ"],
+        tag_ids: &[779],
     },
     Show {
         slug: "radio-kgb",
@@ -87,6 +99,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "加藤 / ギャラクシー",
         description: "加藤とギャラクシーのラジオKGB（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["ラジオKGB"],
+        tag_ids: &[605],
     },
     Show {
         slug: "shimoda-tetsuya",
@@ -94,6 +107,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "シモダテツヤ / ヨッピー / 地獄のミサワ",
         description: "シモダテツヤと私（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["シモダテツヤと私"],
+        tag_ids: &[728, 527],
     },
     Show {
         slug: "soldier-radio",
@@ -101,6 +115,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "オモコロ",
         description: "ソルジャーラジオ（終了）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["ソルジャーラジオ"],
+        tag_ids: &[2570],
     },
     Show {
         slug: "noda-ramu",
@@ -108,6 +123,7 @@ pub(crate) const SHOWS: &[Show] = &[
         author: "野田せいぞ / らむ屋敷",
         description: "野田せいぞとらむ屋敷のラジオ（一般公開された記念回など）。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/",
         keywords: &["野田せいぞとらむ屋敷のラジオ"],
+        tag_ids: &[2490],
     },
     Show {
         slug: "sonota",
@@ -125,8 +141,34 @@ pub(crate) const SHOWS: &[Show] = &[
             "ご報告",
             "スーちゃんミーちゃんシーちゃん",
         ],
+        tag_ids: &[224],
     },
 ];
+
+/// タグIDで番組を判定する。複数番組のタグが付いている場合は判定しない
+/// （タイトル判定に委ねる）。
+pub(crate) fn classify_by_tags(tags: &[u64]) -> Option<&'static str> {
+    let mut matched: Option<&'static str> = None;
+    for show in SHOWS {
+        if show.tag_ids.iter().any(|id| tags.contains(id)) {
+            if matched.is_some() {
+                return None;
+            }
+            matched = Some(show.slug);
+        }
+    }
+    matched
+}
+
+/// タグとタイトルから番組を判定する。タグ判定を優先するが、
+/// シャッフルコンビは公式タグがホスト番組名で付いていても
+/// 単発企画として「その他・単発」に残す。
+pub(crate) fn classify_episode(tags: &[u64], title: &str) -> Option<&'static str> {
+    if title.contains("シャッフルコンビ") {
+        return Some("sonota");
+    }
+    classify_by_tags(tags).or_else(|| classify(title))
+}
 
 pub(crate) fn classify(title: &str) -> Option<&'static str> {
     SHOWS
@@ -138,6 +180,29 @@ pub(crate) fn classify(title: &str) -> Option<&'static str> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn test_classify_by_tags() {
+        assert_eq!(classify_by_tags(&[462, 472]), Some("tokumei"));
+        assert_eq!(classify_by_tags(&[670, 2760, 462]), Some("kamamiku"));
+        assert_eq!(classify_by_tags(&[449, 1089, 462]), Some("ariccha-ari"));
+        // 複数番組のタグが付いている場合はタイトル判定に委ねる
+        assert_eq!(classify_by_tags(&[472, 2543]), None);
+        assert_eq!(classify_by_tags(&[462]), None);
+        assert_eq!(classify_by_tags(&[]), None);
+        // シャッフルコンビはホスト番組のタグが付いていても「その他」
+        assert_eq!(
+            classify_episode(
+                &[525, 450, 267],
+                "【スペシャルウィーク】シャッフルコンビラジオ"
+            ),
+            Some("sonota")
+        );
+        assert_eq!(
+            classify_episode(&[809, 462], "【088】イうてるマにイっちゃってる"),
+            Some("iuteruma")
+        );
+    }
 
     #[test]
     fn test_classify() {
