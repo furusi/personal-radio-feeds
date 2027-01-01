@@ -8,16 +8,27 @@
     <atom:link href="https://furusi.github.io/personal-radio-feeds/feeds/mongol-night-fever.xml" rel="self" type="application/rss+xml"/>
     <description>ラジオ・モンゴルナイトフィーバー。非公式・個人利用のフィードです。公式ページ: https://omocoro.jp/radio/</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:00:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:01:29 +0000</lastBuildDate>
     <itunes:author>モンゴルナイフ / 山口むつお / ヤスミノ</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <itunes:image href="https://omocoro.jp/assets/uploads/2026/12/179820264838rvq.jpg"/>
+    <itunes:image href="https://omocoro.jp/assets/uploads/2027/01/17987789589vk8l.jpg"/>
     <image>
-      <url>https://omocoro.jp/assets/uploads/2026/12/179820264838rvq.jpg</url>
+      <url>https://omocoro.jp/assets/uploads/2027/01/17987789589vk8l.jpg</url>
       <title>ラジオ・モンゴルナイトフィーバー</title>
       <link>https://omocoro.jp/radio/</link>
     </image>
+    <item>
+      <title>【345】ラジオ・モンゴルナイトフィーバー  「深夜の歩道橋で仁王立ちして見た、まんまるの月」</title>
+      <link>https://omocoro.jp/radio/604225/</link>
+      <guid isPermaLink="false">omocoro-radio-604225</guid>
+      <pubDate>Fri, 01 Jan 2027 15:01:29 +0000</pubDate>
+      <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・あけまして！ ・続：コーヒーと羊羹 ・「血のクリスマス」を起こすのにふさわしい駅 ・ラッパーからの素敵な返し ・電 [&amp;hellip;]
+公式記事ページ: https://omocoro.jp/radio/604225/</description>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/345/20270102.mp3" length="61118385" type="audio/mpeg"/>
+      <itunes:duration>0:42:25</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2027/01/17987789589vk8l.jpg"/>
+    </item>
     <item>
       <title>【344】ラジオ・モンゴルナイトフィーバー  「キャンプ場でコーヒーを飲もうや」</title>
       <link>https://omocoro.jp/radio/604122/</link>
@@ -750,8 +761,9 @@
       <pubDate>Fri, 19 Sep 2025 15:00:42 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・だってばよ！ ・キレた話していい？ ・〇〇したコミュニケーションはやめて下さいよ ・うちは マ
 公式記事ページ: https://omocoro.jp/radio/536806/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/279/20250920.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/279/20250920.mp3" length="65947469" type="audio/mpeg"/>
+      <itunes:duration>0:45:46</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/09/17582914889dxxt.jpg"/>
     </item>
     <item>
       <title>【278】ラジオ・モンゴルナイトフィーバー 「あれも宮沢賢治なの？！」</title>
@@ -760,8 +772,9 @@
       <pubDate>Fri, 12 Sep 2025 15:01:19 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・先週はすみませんでした（謙譲語について） ・浮ついて寿司を食べました ・親戚の集まりにSOL（
 公式記事ページ: https://omocoro.jp/radio/535413/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/278/20250913.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/278/20250913.mp3" length="74164090" type="audio/mpeg"/>
+      <itunes:duration>0:51:29</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/09/17576781446t3ff.jpg"/>
     </item>
     <item>
       <title>【277】ラジオ・モンゴルナイトフィーバー 「現代のたまごっちを知ろうや！」</title>
@@ -770,8 +783,9 @@
       <pubDate>Fri, 05 Sep 2025 15:00:05 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・外暑く、中寒い ・エアコンの風がまくら ・ジャージの理由 ・真面目な仕事をした反動がひどい ・弱く
 公式記事ページ: https://omocoro.jp/radio/534513/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/277/20250906.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/277/20250906.mp3" length="62936111" type="audio/mpeg"/>
+      <itunes:duration>0:43:41</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/09/1757074333cs273.jpg"/>
     </item>
     <item>
       <title>【276】ラジオ・モンゴルナイトフィーバー 「我々の生前葬を企画するぞ！」</title>
@@ -780,8 +794,9 @@
       <pubDate>Fri, 29 Aug 2025 15:01:57 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・ヤスミノの疑問 ・でっかいウンコ ・サンドロビッチ・ヤバ子先生が描くダークボクシング ・鳥人間コンテ
 公式記事ページ: https://omocoro.jp/radio/532784/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/276/20250830.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/276/20250830.mp3" length="55928458" type="audio/mpeg"/>
+      <itunes:duration>0:38:49</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/08/17564727584ydt4.jpg"/>
     </item>
     <item>
       <title>【275】ラジオ・モンゴルナイトフィーバー 「夏休みなので読書感想文を発表します」</title>
@@ -790,8 +805,9 @@
       <pubDate>Fri, 22 Aug 2025 15:01:44 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・課題図書「目がイってるだけの普通の女」 ・モンゴルナイフの読書感想文 ・山口の読書感想文 ・ヤスミノの
 公式記事ページ: https://omocoro.jp/radio/531892/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/275/20250823.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/275/20250823.mp3" length="56234045" type="audio/mpeg"/>
+      <itunes:duration>0:39:02</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/08/17558648263srx8.jpg"/>
     </item>
     <item>
       <title>【274】ラジオ・モンゴルナイトフィーバー 「衝撃のひとりごと、だが興味ないね」</title>
@@ -800,8 +816,9 @@
       <pubDate>Fri, 15 Aug 2025 15:00:20 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・声が枯れてしまった山口 ・少し不思議な声 ・話し方が変わる？ ・セルの巻き舌 ・モンフィー今後のスケジュ
 公式記事ページ: https://omocoro.jp/radio/531341/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/274/20250816.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/274/20250816.mp3" length="50814998" type="audio/mpeg"/>
+      <itunes:duration>0:35:16</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/08/1755266166azixi.jpg"/>
     </item>
     <item>
       <title>【273】ラジオ・モンゴルナイトフィーバー 「大丸、段ボール、そしてSNK」</title>
@@ -810,8 +827,9 @@
       <pubDate>Fri, 08 Aug 2025 15:01:42 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・モンゴルナイフ、大丸のトークイベントに出る ・トリビアの泉「最近の電灯って」 ・この時代に「のろま」って言
 公式記事ページ: https://omocoro.jp/radio/530613/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/273/20250809.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/273/20250809.mp3" length="63280250" type="audio/mpeg"/>
+      <itunes:duration>0:43:55</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/08/175463332234qzq.jpg"/>
     </item>
     <item>
       <title>【272】ラジオ・モンゴルナイトフィーバー 「バンコク食い倒れメモリー」</title>
@@ -820,8 +838,9 @@
       <pubDate>Fri, 01 Aug 2025 15:01:17 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・実は先週・・・ ・バンコクの思い出語ろう〜〜〜〜〜！ ・タイティ〜タイティ〜 ・お腹冷えすぎて ・美味しいご飯
 公式記事ページ: https://omocoro.jp/radio/529364/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/272/20250802.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/272/20250802.mp3" length="84525822" type="audio/mpeg"/>
+      <itunes:duration>0:58:41</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/08/1754034126dbxgm.jpg"/>
     </item>
     <item>
       <title>【271】ラジオ・モンゴルナイトフィーバー 「スーパー・マッシブ・ショート・レイディオ」</title>
@@ -830,8 +849,9 @@
       <pubDate>Fri, 25 Jul 2025 15:01:12 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・10分しかない！！！！！！！ ・水10って… ・ｴｯﾎｴｯﾎ CHINARAだって伝えなきゃ ・今年の健康診断の話
 公式記事ページ: https://omocoro.jp/radio/528304/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/270/20250719.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/270/20250719.mp3" length="66530530" type="audio/mpeg"/>
+      <itunes:duration>0:46:11</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/07/1753415197epifo.jpg"/>
     </item>
     <item>
       <title>【270】ラジオ・モンゴルナイトフィーバー 「怒涛のこれって私だけかも」</title>
@@ -840,8 +860,9 @@
       <pubDate>Fri, 18 Jul 2025 15:01:37 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・久しぶりのカントリーマアム ・富岡製糸場のミルクシルク ・美味すぎ ・こんにゃくパークの仕組みすごすぎる ・ハウステ
 公式記事ページ: https://omocoro.jp/radio/527653/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/270/20250719.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/270/20250719.mp3" length="66530530" type="audio/mpeg"/>
+      <itunes:duration>0:46:11</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/07/17528166987cnm2.jpg"/>
     </item>
     <item>
       <title>【269】ラジオ・モンゴルナイトフィーバー 「お水ミステリー映画化キボンヌ」</title>
@@ -850,8 +871,9 @@
       <pubDate>Fri, 11 Jul 2025 15:00:41 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・『これって私だけかも委員会』延期…… ・最近どう？ ・”ごんじり”を知っているか ・フルーツが大好き ・ビクーニャって
 公式記事ページ: https://omocoro.jp/radio/526157/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/269/20250711.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/269/20250711.mp3" length="39542281" type="audio/mpeg"/>
+      <itunes:duration>0:41:11</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/07/1752239323ai7tt.jpg"/>
     </item>
     <item>
       <title>【268】ラジオ・モンゴルナイトフィーバー 「おもしろい漢字を教えてください！？」</title>
@@ -860,8 +882,9 @@
       <pubDate>Fri, 04 Jul 2025 15:00:14 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・オモコロチャンネルイベントのアーカイブ明日まで！ ・あれからフェンシングを ・気になる言葉のコーナー ・無限遠点 ・鳩に
 公式記事ページ: https://omocoro.jp/radio/525060/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/268/20250705.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/17484876461lfwp.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/268/20250705.mp3" length="52049658" type="audio/mpeg"/>
+      <itunes:duration>0:36:08</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/07/1751612051eda0l.jpg"/>
     </item>
     <item>
       <title>【267】ラジオ・モンゴルナイトフィーバー 「華やかなイベントの後の地味な話」</title>
@@ -870,8 +893,9 @@
       <pubDate>Fri, 27 Jun 2025 15:00:56 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・イベント終了！山口さんお疲れ様！ ・命を装填 ・座席の下を這い回っていたネズミ ・ダンサーがいた方がいい？ ・ドリカムみた
 公式記事ページ: https://omocoro.jp/radio/523932/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/267/20250628.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/17484876461lfwp.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/267/20250628.mp3" length="51034438" type="audio/mpeg"/>
+      <itunes:duration>0:35:25</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/06/17510012242pn8q.jpg"/>
     </item>
     <item>
       <title>【266】ラジオ・モンゴルナイトフィーバー 「信じてください！これは違うんです！」</title>
@@ -880,8 +904,9 @@
       <pubDate>Fri, 20 Jun 2025 15:01:51 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・梅雨前線消滅てまじ！？ ・そう言ってからが野球拳！ ・スクールバス作りたい ・車で結界を突き破る ・荒廃のイメージ ・神戸動
 公式記事ページ: https://omocoro.jp/radio/523223/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/266/20250621.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2025/05/17484876461lfwp.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/266/20250621.mp3" length="56040814" type="audio/mpeg"/>
+      <itunes:duration>0:38:54</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/06/1750398249bzqwt.jpg"/>
     </item>
     <item>
       <title>【265】ラジオ・モンゴルナイトフィーバー 「幼少の記憶がリバイバル、最近の記憶消えまくる」</title>
@@ -890,8 +915,9 @@
       <pubDate>Fri, 13 Jun 2025 15:00:44 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・今日はラジオtake2 ・学校のシステムが違いすぎる ・急に子どもの頃
 公式記事ページ: https://omocoro.jp/radio/521279/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/265/20250614.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/265/20250614.mp3" length="64760407" type="audio/mpeg"/>
+      <itunes:duration>0:44:57</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/06/1749819330auy5j.jpg"/>
     </item>
     <item>
       <title>【264】ラジオ・モンゴルナイトフィーバー 「緊急収録！本当にバズってしまうキャラクター誕生」</title>
@@ -900,8 +926,9 @@
       <pubDate>Fri, 06 Jun 2025 15:00:57 +0000</pubDate>
       <description>モンフィー本日のメニュー ★お尻とお口のお友達 ・緊急収録！ ・モンゴルナイフも夢業界へ ・バズる商品の夢を見た ・大人気
 公式記事ページ: https://omocoro.jp/radio/519684/</description>
-      <enclosure url="https://omocoro.heteml.net/radio/mongol/264/20250607.mp3" length="0" type="audio/mpeg"/>
-      <itunes:image href="https://omocoro.jp/assets/uploads/2024/05/1715926951cyhko-800x450.jpg"/>
+      <enclosure url="https://omocoro.heteml.net/radio/mongol/264/20250607.mp3" length="36501524" type="audio/mpeg"/>
+      <itunes:duration>0:25:20</itunes:duration>
+      <itunes:image href="https://omocoro.jp/assets/uploads/2025/06/1749186935dy52n.jpg"/>
     </item>
     <item>
       <title>【263】ラジオ・モンゴルナイトフィーバー 「山口家で起こったバタフライエフェクト」</title>
